@@ -1,0 +1,778 @@
+{
+ "episode": 22,
+ "series": "PAUSE & DECIDE · #11",
+ "hook": "One wrong press, and they're through.",
+ "voice": "../voices/ep22.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep22_pd11_striker_press.mp4",
+ "music_vol": 0,
+ "lines": [
+  "One wrong press, and they're through.",
+  "You're the striker. One-nil up, eighty-five minutes in.",
+  "Their centre-back has the ball. Their keeper is behind him.",
+  "Their defensive midfielder is free in the middle.",
+  "Pause. What do you do?",
+  "A. Sprint straight at the centre-back.",
+  "B. Go and press the keeper.",
+  "C. Curve your run and block the pass into midfield.",
+  "Comment your answer.",
+  "I'd go C.",
+  "Run straight at him, and he just plays it into midfield.",
+  "Curve your run, and your shadow covers that pass.",
+  "Now he can only go wide or long. That's where your team wins it back.",
+  "No perfect answer. If his first touch is bad, jump on him.",
+  "But late in the game, pressing smart saves your legs and the lead.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 580,
+     "size": 120,
+     "segs": [
+      [
+       "ONE WRONG",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 740,
+     "size": 140,
+     "segs": [
+      [
+       "PRESS",
+       "r"
+      ]
+     ],
+     "dt": -0.1,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 900,
+     "size": 100,
+     "segs": [
+      [
+       "AND THEY'RE",
+       "dark"
+      ]
+     ],
+     "dt": 0.3,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1030,
+     "size": 100,
+     "segs": [
+      [
+       "THROUGH.",
+       "dark"
+      ]
+     ],
+     "dt": 0.5,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1230,
+     "text": "Strikers, watch this",
+     "fill": "dark",
+     "color": "y",
+     "size": 48,
+     "dt": 0.7
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "scoreboard",
+     "at": 1,
+     "y": 210,
+     "home": "YOU",
+     "away": "THEM",
+     "score": "1-0",
+     "minute": "85'"
+    },
+    {
+     "type": "pitch",
+     "at": 1,
+     "dt": 0.1,
+     "y": 470,
+     "h": 960,
+     "players": [
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.3,
+       "y": 0.28,
+       "label": "CB"
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.7,
+       "y": 0.27
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.04,
+       "label": "GK"
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.52,
+       "y": 0.52,
+       "label": "DM"
+      },
+      {
+       "id": "fl",
+       "team": "them",
+       "x": 0.08,
+       "y": 0.42
+      },
+      {
+       "id": "fr",
+       "team": "them",
+       "x": 0.92,
+       "y": 0.42
+      },
+      {
+       "id": "m1",
+       "team": "us",
+       "x": 0.3,
+       "y": 0.82
+      },
+      {
+       "id": "m2",
+       "team": "us",
+       "x": 0.66,
+       "y": 0.84
+      },
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.66,
+       "y": 0.6,
+       "label": "YOU"
+      }
+     ],
+     "ball": {
+      "with": "cb"
+     },
+     "arrows": [
+      {
+       "from": [
+        0.31,
+        0.3
+       ],
+       "to": [
+        0.5,
+        0.5
+       ],
+       "color": "r",
+       "at": 3,
+       "dt": 0.1,
+       "dashed": true
+      }
+     ],
+     "pause": {
+      "at": 4
+     }
+    },
+    {
+     "type": "chip",
+     "at": 3,
+     "y": 1500,
+     "text": "Their DM is free",
+     "fill": "y",
+     "color": "dark",
+     "size": 40,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "at": 5,
+     "y": 500,
+     "size": 70,
+     "segs": [
+      [
+       "1-0 up, ",
+       "w"
+      ],
+      [
+       "85'",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "options",
+     "at": 5,
+     "y": 640,
+     "items": [
+      {
+       "key": "A",
+       "text": "Sprint at the centre-back",
+       "at": 5
+      },
+      {
+       "key": "B",
+       "text": "Press the keeper",
+       "at": 6
+      },
+      {
+       "key": "C",
+       "text": "Curve, block the pass",
+       "at": 7
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 8,
+     "y": 1250,
+     "size": 66,
+     "segs": [
+      [
+       "Comment ",
+       "w"
+      ],
+      [
+       "A, B or C",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "countdown",
+     "at": 8,
+     "dt": 0.2,
+     "y": 1500,
+     "n": 3,
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "at": 9,
+     "y": 500,
+     "size": 70,
+     "segs": [
+      [
+       "1-0 up, ",
+       "w"
+      ],
+      [
+       "85'",
+       "y"
+      ]
+     ],
+     "dt": -0.2
+    },
+    {
+     "type": "options",
+     "at": 9,
+     "y": 640,
+     "items": [
+      {
+       "key": "A",
+       "text": "Sprint at the centre-back",
+       "at": 9,
+       "dt": -0.2
+      },
+      {
+       "key": "B",
+       "text": "Press the keeper",
+       "at": 9,
+       "dt": -0.2
+      },
+      {
+       "key": "C",
+       "text": "Curve, block the pass",
+       "at": 9,
+       "dt": -0.2
+      }
+     ],
+     "reveal": {
+      "at": 9,
+      "dt": 0.15,
+      "correct": "C"
+     }
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1250,
+     "size": 96,
+     "segs": [
+      [
+       "C. ",
+       "y"
+      ],
+      [
+       "Curve it.",
+       "w"
+      ]
+     ],
+     "dt": 0.3
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 10,
+     "y": 260,
+     "text": "Straight at him?",
+     "fill": "r",
+     "color": "w",
+     "size": 44
+    },
+    {
+     "type": "pitch",
+     "at": 10,
+     "dt": -0.1,
+     "y": 440,
+     "h": 960,
+     "players": [
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.3,
+       "y": 0.28,
+       "label": "CB"
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.7,
+       "y": 0.27
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.04,
+       "label": "GK"
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.52,
+       "y": 0.52,
+       "label": "DM"
+      },
+      {
+       "id": "fl",
+       "team": "them",
+       "x": 0.08,
+       "y": 0.42
+      },
+      {
+       "id": "fr",
+       "team": "them",
+       "x": 0.92,
+       "y": 0.42
+      },
+      {
+       "id": "m1",
+       "team": "us",
+       "x": 0.3,
+       "y": 0.82
+      },
+      {
+       "id": "m2",
+       "team": "us",
+       "x": 0.66,
+       "y": 0.84
+      },
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.66,
+       "y": 0.6,
+       "label": "YOU",
+       "path": [
+        {
+         "to": [
+          0.38,
+          0.35
+         ],
+         "at": 10,
+         "dt": 0.1,
+         "dur": 1.0
+        }
+       ]
+      }
+     ],
+     "ball": {
+      "with": "cb",
+      "path": [
+       {
+        "with": "dm",
+        "at": 10,
+        "dt": 1.2,
+        "dur": 0.5
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.31,
+        0.3
+       ],
+       "to": [
+        0.5,
+        0.5
+       ],
+       "color": "r",
+       "at": 10,
+       "dt": 1.1
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1480,
+     "size": 60,
+     "segs": [
+      [
+       "He plays it ",
+       "w"
+      ],
+      [
+       "through you.",
+       "r"
+      ]
+     ],
+     "dt": 1.6
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 11,
+     "y": 260,
+     "text": "Curve your run",
+     "fill": "y",
+     "color": "dark",
+     "size": 44
+    },
+    {
+     "type": "pitch",
+     "at": 11,
+     "dt": -0.1,
+     "y": 440,
+     "h": 960,
+     "players": [
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.3,
+       "y": 0.28,
+       "label": "CB"
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.7,
+       "y": 0.27
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.04,
+       "label": "GK"
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.52,
+       "y": 0.52,
+       "label": "DM"
+      },
+      {
+       "id": "fl",
+       "team": "them",
+       "x": 0.08,
+       "y": 0.42
+      },
+      {
+       "id": "fr",
+       "team": "them",
+       "x": 0.92,
+       "y": 0.42
+      },
+      {
+       "id": "m1",
+       "team": "us",
+       "x": 0.3,
+       "y": 0.82
+      },
+      {
+       "id": "m2",
+       "team": "us",
+       "x": 0.66,
+       "y": 0.84
+      },
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.66,
+       "y": 0.6,
+       "label": "YOU",
+       "path": [
+        {
+         "to": [
+          0.5,
+          0.43
+         ],
+         "at": 11,
+         "dt": 0.1,
+         "dur": 0.6
+        },
+        {
+         "to": [
+          0.4,
+          0.39
+         ],
+         "at": 11,
+         "dt": 0.7,
+         "dur": 0.5
+        }
+       ]
+      }
+     ],
+     "ball": {
+      "with": "cb"
+     },
+     "arrows": [
+      {
+       "from": [
+        0.64,
+        0.57
+       ],
+       "to": [
+        0.42,
+        0.4
+       ],
+       "color": "y",
+       "at": 11,
+       "dt": 0.1,
+       "dashed": true
+      },
+      {
+       "from": [
+        0.28,
+        0.3
+       ],
+       "to": [
+        0.1,
+        0.4
+       ],
+       "color": "y",
+       "at": 12,
+       "dt": 0.1,
+       "dashed": true,
+       "label": "WIDE"
+      },
+      {
+       "from": [
+        0.3,
+        0.32
+       ],
+       "to": [
+        0.3,
+        0.75
+       ],
+       "color": "y",
+       "at": 12,
+       "dt": 0.4,
+       "dashed": true,
+       "label": "LONG"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 1480,
+     "size": 58,
+     "segs": [
+      [
+       "Your shadow ",
+       "w"
+      ],
+      [
+       "covers the pass.",
+       "y"
+      ]
+     ],
+     "dt": 1.0
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1580,
+     "size": 56,
+     "segs": [
+      [
+       "Only wide or long.",
+       "w"
+      ]
+     ],
+     "dt": 0.2
+    }
+   ]
+  },
+  {
+   "from": 13,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 13,
+     "y": 480,
+     "text": "NO PERFECT ANSWER",
+     "fill": "r",
+     "color": "w",
+     "size": 46
+    },
+    {
+     "type": "text",
+     "at": 13,
+     "y": 680,
+     "size": 64,
+     "segs": [
+      [
+       "Bad first touch?",
+       "w"
+      ]
+     ],
+     "dt": 1.0
+    },
+    {
+     "type": "text",
+     "at": 13,
+     "y": 780,
+     "size": 68,
+     "segs": [
+      [
+       "Jump on him.",
+       "y"
+      ]
+     ],
+     "dt": 1.8
+    },
+    {
+     "type": "text",
+     "at": 14,
+     "y": 1000,
+     "size": 72,
+     "segs": [
+      [
+       "Late on: ",
+       "w"
+      ],
+      [
+       "press smart.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 14,
+     "y": 1200,
+     "text": "LEGS + LEAD",
+     "size": 150,
+     "color": "y",
+     "dt": 1.4
+    }
+   ]
+  },
+  {
+   "from": 15,
+   "elements": [
+    {
+     "type": "text",
+     "at": 15,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 15,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}

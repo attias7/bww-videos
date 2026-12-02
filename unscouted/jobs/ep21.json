@@ -1,0 +1,572 @@
+{
+ "episode": 21,
+ "series": "PLAYER BREAKDOWN · PALMER",
+ "hook": "Stop waiting for the perfect chance.",
+ "voice": "../voices/ep21.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep21_bd09_palmer.mp4",
+ "music_vol": 0,
+ "lines": [
+  "Stop waiting for the perfect chance.",
+  "I watched Cole Palmer for a half. Four habits to copy.",
+  "One. He comes to get the ball. He wants it.",
+  "He takes the game on himself, even when it's hard.",
+  "Two. Near the goal, he shoots.",
+  "He had a bad chance and shot anyway. That's the goal that won it.",
+  "Three. His dribble fails? He doesn't get rattled.",
+  "Next ball, he tries again. Same confidence.",
+  "Four. Don't copy this part. He always cuts inside onto his left.",
+  "Do that every time, and defenders learn it.",
+  "Go down the line sometimes. Make them guess.",
+  "So next game, if you're near the goal, hit it.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 560,
+     "size": 115,
+     "segs": [
+      [
+       "STOP WAITING",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 710,
+     "size": 115,
+     "segs": [
+      [
+       "FOR THE",
+       "dark"
+      ]
+     ],
+     "dt": -0.2,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 870,
+     "size": 130,
+     "segs": [
+      [
+       "PERFECT",
+       "r"
+      ]
+     ],
+     "dt": 0.1,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1020,
+     "size": 115,
+     "segs": [
+      [
+       "CHANCE.",
+       "dark"
+      ]
+     ],
+     "dt": 0.3,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1220,
+     "text": "PALMER · 4 HABITS",
+     "fill": "dark",
+     "color": "y",
+     "size": 56,
+     "dt": 0.5
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "at": 1,
+     "y": 560,
+     "size": 90,
+     "segs": [
+      [
+       "Cole Palmer",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 1,
+     "y": 820,
+     "text": "4",
+     "size": 240,
+     "color": "y",
+     "dt": 1.2
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "y": 1010,
+     "size": 64,
+     "segs": [
+      [
+       "habits to copy",
+       "w"
+      ]
+     ],
+     "dt": 1.5
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "at": 2,
+     "y": 320,
+     "size": 66,
+     "segs": [
+      [
+       "1. Come and ",
+       "w"
+      ],
+      [
+       "get the ball.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 2,
+     "y": 480,
+     "h": 900,
+     "zoom": 0.7,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.62,
+       "y": 0.3,
+       "label": "PALMER",
+       "path": [
+        {
+         "to": [
+          0.6,
+          0.55
+         ],
+         "at": 2,
+         "dt": 0.6,
+         "dur": 1.0
+        }
+       ]
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.45,
+       "y": 0.75,
+       "label": "MID"
+      },
+      {
+       "id": "d1",
+       "team": "them",
+       "x": 0.62,
+       "y": 0.22
+      },
+      {
+       "id": "d2",
+       "team": "them",
+       "x": 0.4,
+       "y": 0.4
+      },
+      {
+       "id": "d3",
+       "team": "them",
+       "x": 0.72,
+       "y": 0.45
+      }
+     ],
+     "ball": {
+      "with": "m",
+      "path": [
+       {
+        "with": "p",
+        "at": 2,
+        "dt": 1.7,
+        "dur": 0.6
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.62,
+        0.32
+       ],
+       "to": [
+        0.6,
+        0.52
+       ],
+       "color": "y",
+       "at": 2,
+       "dt": 0.5,
+       "dashed": true
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 3,
+     "y": 1500,
+     "text": "Take the game on yourself",
+     "fill": "y",
+     "color": "dark",
+     "size": 46,
+     "dt": 0.2
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "at": 4,
+     "y": 320,
+     "size": 66,
+     "segs": [
+      [
+       "2. Near goal? ",
+       "w"
+      ],
+      [
+       "Shoot.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 4,
+     "y": 480,
+     "h": 900,
+     "zoom": 0.45,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.62,
+       "y": 0.26,
+       "label": "PALMER"
+      },
+      {
+       "id": "d1",
+       "team": "them",
+       "x": 0.55,
+       "y": 0.18
+      },
+      {
+       "id": "d2",
+       "team": "them",
+       "x": 0.42,
+       "y": 0.15
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.03
+      }
+     ],
+     "ball": {
+      "with": "p",
+      "path": [
+       {
+        "to": [
+         0.4,
+         0.0
+        ],
+        "at": 4,
+        "dt": 1.0,
+        "dur": 0.6
+       }
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "at": 5,
+     "y": 1460,
+     "size": 58,
+     "segs": [
+      [
+       "Bad chance. ",
+       "w"
+      ],
+      [
+       "Shot anyway.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 5,
+     "y": 1580,
+     "text": "That's the goal that won it",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 2.2
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "text",
+     "at": 6,
+     "y": 420,
+     "size": 72,
+     "segs": [
+      [
+       "3. Dribble fails?",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 6,
+     "y": 540,
+     "size": 72,
+     "segs": [
+      [
+       "Don't get rattled.",
+       "y"
+      ]
+     ],
+     "dt": 1.2
+    },
+    {
+     "type": "bignum",
+     "at": 7,
+     "y": 800,
+     "text": "NEXT BALL.",
+     "size": 170,
+     "color": "y"
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 990,
+     "size": 62,
+     "segs": [
+      [
+       "Same confidence.",
+       "w"
+      ]
+     ],
+     "dt": 0.9
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 8,
+     "y": 280,
+     "text": "4. DON'T COPY THIS",
+     "fill": "r",
+     "color": "w",
+     "size": 46
+    },
+    {
+     "type": "pitch",
+     "at": 8,
+     "y": 440,
+     "h": 920,
+     "zoom": 0.6,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.82,
+       "y": 0.4,
+       "label": "PALMER"
+      },
+      {
+       "id": "fb",
+       "team": "them",
+       "x": 0.76,
+       "y": 0.33
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.55,
+       "y": 0.18
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.025
+      }
+     ],
+     "ball": {
+      "with": "p"
+     },
+     "arrows": [
+      {
+       "from": [
+        0.8,
+        0.39
+       ],
+       "to": [
+        0.64,
+        0.31
+       ],
+       "color": "r",
+       "at": 8,
+       "dt": 1.4
+      },
+      {
+       "from": [
+        0.84,
+        0.38
+       ],
+       "to": [
+        0.88,
+        0.12
+       ],
+       "color": "y",
+       "at": 10,
+       "dashed": true,
+       "label": "DOWN THE LINE"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1440,
+     "size": 56,
+     "segs": [
+      [
+       "Every time? ",
+       "w"
+      ],
+      [
+       "They learn it.",
+       "r"
+      ]
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 10,
+     "y": 1570,
+     "text": "Make them guess",
+     "fill": "y",
+     "color": "dark",
+     "size": 44,
+     "dt": 0.8
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 560,
+     "size": 80,
+     "segs": [
+      [
+       "Near the goal?",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 11,
+     "y": 820,
+     "text": "HIT IT.",
+     "size": 220,
+     "color": "y",
+     "dt": 1.0
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "elements": [
+    {
+     "type": "text",
+     "at": 12,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 12,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}
