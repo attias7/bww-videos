@@ -1,0 +1,491 @@
+{
+ "episode": "d044",
+ "series": "KITCHEN & BATH CONTRACTORS",
+ "hook": "Thousands on leads. Zero on closing them.",
+ "accent": [
+  255,
+  128,
+  82
+ ],
+ "voice": "../voices/d044.mp3",
+ "atempo": 1.05,
+ "music_vol": 0,
+ "out": "../out/d044_leads_vs_closing_budget.mp4",
+ "lines": [
+  "Thousands on leads. Zero on closing them.",
+  "Say ads, website and lead services cost two thousand a month.",
+  "Twenty-four thousand a year to make the phone ring.",
+  "Now, what do you spend on the estimate visit?",
+  "For most remodelers, it's a tape measure and a PDF.",
+  "That visit is where the twenty-four thousand pays off, or doesn't.",
+  "Real talk, you need leads. No argument.",
+  "But a better close makes every dollar work harder.",
+  "Two more yeses out of ten, from the same spend.",
+  "Show them their own room, finished, at the visit.",
+  "Our own remodeling company went from three in ten to five or six in ten.",
+  "Your first tour is free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "chip",
+     "y": 420,
+     "text": "KITCHEN & BATH CONTRACTORS",
+     "fill": "dark",
+     "color": "w",
+     "size": 40,
+     "dt": 0.0,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 580,
+     "segs": [
+      [
+       "THOUSANDS",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "ON LEADS.",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 860,
+     "segs": [
+      [
+       "ZERO ON",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1000,
+     "segs": [
+      [
+       "CLOSING THEM.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "y": 560,
+     "segs": [
+      [
+       "ADS + WEBSITE + LEADS",
+       "grey"
+      ]
+     ],
+     "size": 60,
+     "dt": 0.0,
+     "at": 1
+    },
+    {
+     "type": "bignum",
+     "y": 780,
+     "text": "$2,000",
+     "size": 200,
+     "color": "w",
+     "dt": 0.2,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 1000,
+     "segs": [
+      [
+       "A MONTH",
+       "w"
+      ]
+     ],
+     "size": 70,
+     "dt": 0.4,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "$24K",
+     "size": 240,
+     "color": "r",
+     "dt": 0.0,
+     "at": 2
+    },
+    {
+     "type": "text",
+     "y": 940,
+     "segs": [
+      [
+       "A YEAR FOR THE PHONE",
+       "w"
+      ]
+     ],
+     "size": 76,
+     "dt": 0.4,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "ON THE ESTIMATE",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 3
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "VISIT?",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.4,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "A TAPE MEASURE",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "AND A PDF.",
+       "r"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.4,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "WHERE THE $24K",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "PAYS OFF. OR DOESN'T.",
+       "y"
+      ]
+     ],
+     "size": 72,
+     "dt": 0.4,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 560,
+     "text": "REAL TALK",
+     "fill": "w",
+     "color": "dark",
+     "size": 52,
+     "dt": 0.0,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 780,
+     "segs": [
+      [
+       "YOU NEED LEADS.",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.3,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 910,
+     "segs": [
+      [
+       "NO ARGUMENT.",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.5,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "A BETTER CLOSE",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "WORKS EVERY DOLLAR.",
+       "g"
+      ]
+     ],
+     "size": 80,
+     "dt": 0.4,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "+2 / 10",
+     "size": 200,
+     "color": "g",
+     "dt": 0.0,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "y": 940,
+     "segs": [
+      [
+       "SAME SPEND",
+       "w"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.4,
+     "at": 8
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "y": 600,
+     "segs": [
+      [
+       "THEIR OWN ROOM,",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.0,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 750,
+     "segs": [
+      [
+       "FINISHED,",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "AT THE VISIT.",
+       "w"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.6,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "y": 420,
+     "segs": [
+      [
+       "OUR OWN REMODELING COMPANY",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "3 / 10",
+     "size": 200,
+     "color": "w",
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 1050,
+     "text": "5\u20136 / 10",
+     "size": 187,
+     "color": "y",
+     "dt": 1.6,
+     "at": 10
+    },
+    {
+     "type": "text",
+     "y": 1300,
+     "segs": [
+      [
+       "CLOSE RATE",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 1.8,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "FIRST TOUR",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 11
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2,
+     "at": 11
+    },
+    {
+     "type": "chip",
+     "y": 1180,
+     "text": "Link in bio \u00b7 remodelin360.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 48,
+     "dt": 0.6,
+     "at": 11
+    }
+   ]
+  }
+ ]
+}

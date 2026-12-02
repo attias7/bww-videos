@@ -1,0 +1,479 @@
+{
+ "episode": "d040",
+ "series": "KITCHEN & BATH CONTRACTORS",
+ "hook": "They said yes in the kitchen. Then no by email.",
+ "accent": [
+  255,
+  128,
+  82
+ ],
+ "voice": "../voices/d040.mp3",
+ "atempo": 1.05,
+ "music_vol": 0,
+ "out": "../out/d040_yes_in_the_kitchen.mp4",
+ "lines": [
+  "They said yes in the kitchen. Then no by email.",
+  "Standing there, they loved the plan.",
+  "\"Sounds great, send it over.\"",
+  "Two days later: \"We've decided to wait.\"",
+  "Say you get eight of those yeses a month.",
+  "Only four sign. Four jobs lost between the kitchen and the inbox.",
+  "Real talk, some people just say yes to be polite.",
+  "But most lose the picture once you drive away.",
+  "All that's left is the price.",
+  "Leave them their own kitchen, finished, to look at after you go.",
+  "Our own remodeling company went from three in ten to five or six in ten.",
+  "Your first tour is free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "chip",
+     "y": 420,
+     "text": "KITCHEN & BATH CONTRACTORS",
+     "fill": "dark",
+     "color": "w",
+     "size": 40,
+     "dt": 0.0,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 580,
+     "segs": [
+      [
+       "THEY SAID YES",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "IN THE KITCHEN.",
+       "dark"
+      ]
+     ],
+     "size": 103,
+     "dt": 0.0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 860,
+     "segs": [
+      [
+       "THEN NO",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1000,
+     "segs": [
+      [
+       "BY EMAIL.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "STANDING THERE,",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "THEY LOVED IT.",
+       "g"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.4,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "\"SOUNDS GREAT,",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.0,
+     "at": 2
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "SEND IT OVER.\"",
+       "y"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 520,
+     "text": "2 DAYS LATER",
+     "fill": "y",
+     "color": "dark",
+     "size": 54,
+     "dt": 0.0,
+     "at": 3
+    },
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "\"WE'LL WAIT.\"",
+       "r"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "8",
+     "size": 280,
+     "color": "w",
+     "dt": 0.0,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "y": 940,
+     "segs": [
+      [
+       "YESES A MONTH",
+       "w"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.3,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "4",
+     "size": 280,
+     "color": "r",
+     "dt": 0.0,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "y": 940,
+     "segs": [
+      [
+       "ACTUALLY SIGN",
+       "w"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.3,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 560,
+     "text": "REAL TALK",
+     "fill": "w",
+     "color": "dark",
+     "size": 52,
+     "dt": 0.0,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 780,
+     "segs": [
+      [
+       "SOME SAY YES",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.3,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 910,
+     "segs": [
+      [
+       "TO BE POLITE.",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.5,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "THE PICTURE FADES",
+       "w"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.0,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "WHEN YOU DRIVE AWAY.",
+       "y"
+      ]
+     ],
+     "size": 74,
+     "dt": 0.4,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "ALL THAT'S LEFT:",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "THE PRICE.",
+       "r"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.4,
+     "at": 8
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "y": 600,
+     "segs": [
+      [
+       "LEAVE THEM",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 750,
+     "segs": [
+      [
+       "THEIR KITCHEN,",
+       "y"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.3,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FINISHED.",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.5,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "y": 420,
+     "segs": [
+      [
+       "OUR OWN REMODELING COMPANY",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "3 / 10",
+     "size": 200,
+     "color": "w",
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 1050,
+     "text": "5\u20136 / 10",
+     "size": 187,
+     "color": "y",
+     "dt": 1.6,
+     "at": 10
+    },
+    {
+     "type": "text",
+     "y": 1300,
+     "segs": [
+      [
+       "CLOSE RATE",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 1.8,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "FIRST TOUR",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 11
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2,
+     "at": 11
+    },
+    {
+     "type": "chip",
+     "y": 1180,
+     "text": "Link in bio \u00b7 remodelin360.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 48,
+     "dt": 0.6,
+     "at": 11
+    }
+   ]
+  }
+ ]
+}

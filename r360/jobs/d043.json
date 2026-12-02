@@ -1,0 +1,525 @@
+{
+ "episode": "d043",
+ "series": "KITCHEN & BATH CONTRACTORS",
+ "hook": "Better materials are invisible on paper.",
+ "accent": [
+  255,
+  128,
+  82
+ ],
+ "voice": "../voices/d043.mp3",
+ "atempo": 1.05,
+ "music_vol": 0,
+ "out": "../out/d043_materials_on_paper.mp4",
+ "lines": [
+  "Better materials are invisible on paper.",
+  "You quote plywood cabinets and soft-close drawers.",
+  "The other bid quotes particle board.",
+  "Yours is five thousand dollars more.",
+  "On paper, both just say \"kitchen cabinets.\"",
+  "So your five thousand looks like profit, not quality.",
+  "Real talk, some clients only care about price.",
+  "But most would pay for quality they can actually see.",
+  "A spec sheet doesn't show them that.",
+  "Show them their own kitchen, finished, and what the difference looks like.",
+  "Our own remodeling company went from three in ten to five or six in ten.",
+  "Your first tour is free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "chip",
+     "y": 420,
+     "text": "KITCHEN & BATH CONTRACTORS",
+     "fill": "dark",
+     "color": "w",
+     "size": 40,
+     "dt": 0.0,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 580,
+     "segs": [
+      [
+       "BETTER",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "MATERIALS ARE",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 860,
+     "segs": [
+      [
+       "INVISIBLE",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1000,
+     "segs": [
+      [
+       "ON PAPER.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "y": 650,
+     "segs": [
+      [
+       "PLYWOOD CABINETS.",
+       "w"
+      ]
+     ],
+     "size": 88,
+     "dt": 0.0,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 790,
+     "segs": [
+      [
+       "SOFT-CLOSE",
+       "y"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.3,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 930,
+     "segs": [
+      [
+       "DRAWERS.",
+       "y"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.5,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "THE OTHER BID:",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 2
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "PARTICLE BOARD.",
+       "r"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.4,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "text",
+     "y": 560,
+     "segs": [
+      [
+       "YOURS IS",
+       "grey"
+      ]
+     ],
+     "size": 64,
+     "dt": 0.0,
+     "at": 3
+    },
+    {
+     "type": "bignum",
+     "y": 780,
+     "text": "+$5,000",
+     "size": 200,
+     "color": "r",
+     "dt": 0.2,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "y": 560,
+     "segs": [
+      [
+       "ON PAPER, BOTH SAY",
+       "grey"
+      ]
+     ],
+     "size": 60,
+     "dt": 0.0,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "y": 780,
+     "segs": [
+      [
+       "\"KITCHEN",
+       "w"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.2,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "y": 930,
+     "segs": [
+      [
+       "CABINETS.\"",
+       "w"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.4,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "$5K LOOKS LIKE",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "PROFIT.",
+       "r"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "y": 1000,
+     "segs": [
+      [
+       "NOT QUALITY.",
+       "y"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.5,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 560,
+     "text": "REAL TALK",
+     "fill": "w",
+     "color": "dark",
+     "size": 52,
+     "dt": 0.0,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 780,
+     "segs": [
+      [
+       "SOME CLIENTS ONLY",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.3,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 910,
+     "segs": [
+      [
+       "CARE ABOUT PRICE.",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.5,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "MOST PAY FOR",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "WHAT THEY CAN SEE.",
+       "y"
+      ]
+     ],
+     "size": 88,
+     "dt": 0.4,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "A SPEC SHEET",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "WON'T SHOW IT.",
+       "r"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.4,
+     "at": 8
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "y": 600,
+     "segs": [
+      [
+       "THEIR KITCHEN,",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 750,
+     "segs": [
+      [
+       "FINISHED.",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "SEE THE DIFFERENCE.",
+       "w"
+      ]
+     ],
+     "size": 78,
+     "dt": 0.6,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "y": 420,
+     "segs": [
+      [
+       "OUR OWN REMODELING COMPANY",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "3 / 10",
+     "size": 200,
+     "color": "w",
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 1050,
+     "text": "5\u20136 / 10",
+     "size": 187,
+     "color": "y",
+     "dt": 1.6,
+     "at": 10
+    },
+    {
+     "type": "text",
+     "y": 1300,
+     "segs": [
+      [
+       "CLOSE RATE",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 1.8,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "FIRST TOUR",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 11
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2,
+     "at": 11
+    },
+    {
+     "type": "chip",
+     "y": 1180,
+     "text": "Link in bio \u00b7 remodelin360.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 48,
+     "dt": 0.6,
+     "at": 11
+    }
+   ]
+  }
+ ]
+}
