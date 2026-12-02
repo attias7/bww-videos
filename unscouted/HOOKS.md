@@ -27,6 +27,7 @@ One line: *Unscouted helps players outside academies think and play like pros, u
 - Dive in here, and he's gone. ✅ *used: Ep 8 (PD #4, full-back)*
 - Lose it here, and it's a goal. ✅ *used: Ep 14 (PD #7, centre-back)*
 - It's two on one. Don't waste it. ✅ *used: Ep 18 (PD #9, winger overlap)*
+- One wrong press, and they're through. ✅ *used: Ep 22 (PD #11, striker press)*
 
 ### Command / contrarian
 - Losing with five minutes left? Stop passing. ✅ *used: PD #2*
@@ -38,7 +39,8 @@ One line: *Unscouted helps players outside academies think and play like pros, u
 - Stop doing tricks. Change speed instead. ✅ *used: Ep 13 (Foden)*
 - Stop taking three touches before you shoot. ✅ *used: Ep 15 (Dybala)*
 - Stop running where defenders can see you. ✅ *used: Ep 17 (Henry)*
-- Nobody's pressing you. So why pass? ✅ *reserved: spare PD #10 (midfielder carry, built, not queued)*
+- Stop waiting for the perfect chance. ✅ *used: Ep 21 (Palmer)*
+- Nobody's pressing you. So why pass? ✅ *used: Ep 20 (PD #10, midfielder carry)*
 
 ### Curiosity gap (pros vs you)
 - Pros make this decision before the ball even arrives. ✅ *used: PD #3*

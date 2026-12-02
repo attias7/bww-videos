@@ -179,3 +179,40 @@ TT: same / 7 hashtags
 ## Carousel · Ep 18 winger overlap — 2026-10-28 12:00
 IG: 1-1, 60th minute, your full-back is overlapping. 2 v 1. Swipe → / Decide before slide 4. A, B or C? 👇 / Save this for your next game. / reel hashtags
 TT: same / 7 hashtags
+
+## Carousel · Ep 18 winger overlap — 2026-12-03 12:00 (scheduled)
+IG: It's two on one. Don't waste it. Swipe → / 1-1, 60th minute, your full-back is overlapping. Decide before slide 4. A, B or C? 👇 / Save this for your next game. / #winger hashtags
+TT: It's two on one. Don't waste it. Swipe → A, B or C? Decide before slide 4. / 7 hashtags
+
+## Carousel · Ep 17 Henry — 2026-12-04 12:00 (scheduled)
+IG: Stop running where defenders can see you. Swipe → / Henry's four finishing habits: run between full-back and centre-back, open your body and aim far corner, stay calm when the keeper rushes, keep it simple. / Save this for your next game. / #striker hashtags
+TT: same first line / 4 finishing habits from watching Henry. / 7 hashtags
+
+## Carousel · Ep 16 midfield scan — 2026-12-05 12:00 (scheduled)
+IG: You didn't scan. Now he's on you. Swipe → / 0-1, 70th minute, he's right on your back. Decide before slide 4. A, B or C? 👇 / Save this for your next game. / #midfielder hashtags
+TT: same first line / A, B or C? Decide before slide 4. / 7 hashtags
+
+## Ep 20 · PD #10 · Midfielder with space — 2026-12-04 19:00 (scheduled)
+Nobody's pressing you. So why pass?
+You're the central midfielder, 2-2, eighty minutes in. You turn and nobody closes you down. Your striker runs in behind, your number ten is between the lines.
+Long ball, into the ten, or carry it? Comment A, B or C 👇
+Free analysis test in bio.
+#football #soccer #footballtips #footballtraining #soccerplayer #footballiq #midfielder #unscouted
+
+## Ep 21 · PLAYER BREAKDOWN · Palmer — 2026-12-05 19:00 (scheduled)
+Stop waiting for the perfect chance.
+I watched Cole Palmer for a half. Four habits you can copy: come and get the ball, shoot when you're near the goal (even a bad chance), don't get rattled when a dribble fails, and don't always cut inside onto the same foot.
+Which one do you need most? Comment 1, 2, 3 or 4 👇
+Free analysis test in bio.
+#football #soccer #footballtips #footballtraining #soccerplayer #footballiq #shooting #unscouted
+
+## Ep 22 · PD #11 · Striker press — 2026-12-06 19:00 (scheduled)
+One wrong press, and they're through.
+You're the striker, 1-0 up, eighty-five minutes in. Their centre-back has the ball, their keeper behind him, their defensive midfielder free in the middle.
+Sprint at him, press the keeper, or curve your run? Comment A, B or C 👇
+Free analysis test in bio.
+#football #soccer #footballtips #footballtraining #soccerplayer #footballiq #striker #unscouted
+
+## Carousel · Ep 19 Yamal — 2026-12-06 12:00 (scheduled)
+IG: Your defender has a weakness. Find it. Swipe → / Yamal's four habits: study your full-back, cut in and slip the runner, track back with your full-back, keep it simple in your own third. / Save this for your next game. / #winger hashtags
+TT: same first line / 4 habits from watching Yamal. / 7 hashtags
