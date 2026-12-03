@@ -1,0 +1,389 @@
+{
+ "episode": 36,
+ "series": "RANK & RENT \u00b7 BUILD FASTER",
+ "hook": "What happens after they hit submit?",
+ "accent": [
+  64,
+  200,
+  255
+ ],
+ "voice": "../voices/ep36.mp3",
+ "atempo": 1.08,
+ "music_vol": 0,
+ "out": "../out/ep36_after_they_hit_submit.mp4",
+ "lines": [
+  "What happens after they hit submit?",
+  "On most sites? Nothing. The page just sits there.",
+  "Did it send? Is anyone coming?",
+  "So they fill out two more forms on other sites.",
+  "Now the renter is in a race.",
+  "Show a clear message after the form.",
+  "We got it. Here's when you'll hear back.",
+  "Then make sure the renter actually calls back that fast.",
+  "SetToRank sends every quote request straight to email, so nothing sits in a dashboard.",
+  "Speed is the renter's job. Getting it to them is yours.",
+  "Real talk. It builds the site. It doesn't guarantee rankings.",
+  "Build one free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 560,
+     "segs": [
+      [
+       "WHAT HAPPENS",
+       "dark"
+      ]
+     ],
+     "size": 112,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "AFTER THEY HIT",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 890,
+     "segs": [
+      [
+       "SUBMIT?",
+       "w"
+      ]
+     ],
+     "size": 140,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "at": 1,
+     "y": 600,
+     "segs": [
+      [
+       "ON MOST SITES?",
+       "w"
+      ]
+     ],
+     "size": 90,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "y": 750,
+     "segs": [
+      [
+       "NOTHING.",
+       "r"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 2,
+     "y": 960,
+     "segs": [
+      [
+       "DID IT SEND?",
+       "grey"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 2,
+     "y": 1070,
+     "segs": [
+      [
+       "IS ANYONE COMING?",
+       "grey"
+      ]
+     ],
+     "size": 80,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "text",
+     "at": 3,
+     "y": 600,
+     "segs": [
+      [
+       "2 MORE FORMS",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 750,
+     "segs": [
+      [
+       "ON OTHER SITES.",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 4,
+     "y": 980,
+     "segs": [
+      [
+       "NOW IT'S A RACE.",
+       "r"
+      ]
+     ],
+     "size": 90,
+     "dt": 0
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "at": 5,
+     "y": 480,
+     "segs": [
+      [
+       "SHOW A CLEAR MESSAGE",
+       "y"
+      ]
+     ],
+     "size": 72,
+     "dt": 0
+    },
+    {
+     "type": "chip",
+     "at": 6,
+     "y": 700,
+     "text": "We got it.",
+     "fill": "w",
+     "color": "dark",
+     "size": 64,
+     "dt": 0
+    },
+    {
+     "type": "chip",
+     "at": 6,
+     "y": 860,
+     "text": "You'll hear back today.",
+     "fill": "w",
+     "color": "dark",
+     "size": 58,
+     "dt": 0.7
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 1080,
+     "segs": [
+      [
+       "THEN MAKE SURE",
+       "w"
+      ]
+     ],
+     "size": 76,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 1190,
+     "segs": [
+      [
+       "THE RENTER DOES.",
+       "g"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "flow",
+     "at": 8,
+     "y": 520,
+     "gap": 200,
+     "nodes": [
+      {
+       "label": "Quote request",
+       "color": "w",
+       "at": 8,
+       "dt": 0
+      },
+      {
+       "label": "Straight to email",
+       "color": "y",
+       "at": 8,
+       "dt": 1.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1000,
+     "segs": [
+      [
+       "SPEED: THE RENTER'S JOB.",
+       "w"
+      ]
+     ],
+     "size": 62,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1110,
+     "segs": [
+      [
+       "DELIVERY: YOURS.",
+       "g"
+      ]
+     ],
+     "size": 76,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "segs": [
+      [
+       "REAL TALK",
+       "y"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 700,
+     "segs": [
+      [
+       "IT BUILDS THE SITE.",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 900,
+     "segs": [
+      [
+       "IT DOESN'T",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.6
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1020,
+     "segs": [
+      [
+       "GUARANTEE RANKINGS.",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 700,
+     "segs": [
+      [
+       "BUILD ONE",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 850,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2
+    },
+    {
+     "type": "chip",
+     "at": 11,
+     "y": 1150,
+     "text": "Link in bio \u00b7 settorank.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 50,
+     "dt": 0.6
+    }
+   ]
+  }
+ ]
+}

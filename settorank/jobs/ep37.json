@@ -1,0 +1,360 @@
+{
+ "episode": 37,
+ "series": "RANK & RENT \u00b7 BUILD FASTER",
+ "hook": "Your site isn't done on launch day.",
+ "accent": [
+  64,
+  200,
+  255
+ ],
+ "voice": "../voices/ep37.mp3",
+ "atempo": 1.08,
+ "music_vol": 0,
+ "out": "../out/ep37_not_done_on_launch_day.mp4",
+ "lines": [
+  "Your site isn't done on launch day.",
+  "Most people build it, publish it, and walk away.",
+  "Then wonder why it's stuck.",
+  "Once a month, open it up.",
+  "What did callers ask about? Add that answer.",
+  "A service the renter added? Give it a page.",
+  "A town they started driving to? Same thing.",
+  "Small updates. Every month.",
+  "SetToRank builds the first version fast, on your own WordPress.",
+  "The monthly part is yours.",
+  "Real talk. It builds the site. It doesn't guarantee rankings.",
+  "Build one free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 560,
+     "segs": [
+      [
+       "YOUR SITE",
+       "dark"
+      ]
+     ],
+     "size": 124,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "ISN'T DONE ON",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 890,
+     "segs": [
+      [
+       "LAUNCH DAY.",
+       "w"
+      ]
+     ],
+     "size": 116,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "flow",
+     "at": 1,
+     "y": 520,
+     "gap": 180,
+     "nodes": [
+      {
+       "label": "Build",
+       "color": "w",
+       "at": 1,
+       "dt": 0
+      },
+      {
+       "label": "Publish",
+       "color": "w",
+       "at": 1,
+       "dt": 0.6
+      },
+      {
+       "label": "Walk away",
+       "color": "r",
+       "at": 1,
+       "dt": 1.2
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 2,
+     "y": 1150,
+     "segs": [
+      [
+       "THEN: \"WHY IS IT STUCK?\"",
+       "grey"
+      ]
+     ],
+     "size": 66,
+     "dt": 0
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "text",
+     "at": 3,
+     "y": 640,
+     "segs": [
+      [
+       "ONCE A MONTH,",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 790,
+     "segs": [
+      [
+       "OPEN IT UP.",
+       "y"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.5
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "checklist",
+     "at": 4,
+     "y": 480,
+     "items": [
+      {
+       "text": "Answer what callers ask",
+       "ok": true,
+       "at": 4,
+       "dt": 0
+      },
+      {
+       "text": "New service = new page",
+       "ok": true,
+       "at": 5,
+       "dt": 0
+      },
+      {
+       "text": "New town = new page",
+       "ok": true,
+       "at": 6,
+       "dt": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "at": 7,
+     "y": 640,
+     "segs": [
+      [
+       "SMALL UPDATES.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 790,
+     "segs": [
+      [
+       "EVERY MONTH.",
+       "g"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.5
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "flow",
+     "at": 8,
+     "y": 520,
+     "gap": 200,
+     "nodes": [
+      {
+       "label": "First version: fast",
+       "color": "y",
+       "at": 8,
+       "dt": 0
+      },
+      {
+       "label": "Your WordPress",
+       "color": "w",
+       "at": 8,
+       "dt": 1.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1050,
+     "segs": [
+      [
+       "THE MONTHLY PART",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1170,
+     "segs": [
+      [
+       "IS YOURS.",
+       "g"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "segs": [
+      [
+       "REAL TALK",
+       "y"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 700,
+     "segs": [
+      [
+       "IT BUILDS THE SITE.",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 900,
+     "segs": [
+      [
+       "IT DOESN'T",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.6
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1020,
+     "segs": [
+      [
+       "GUARANTEE RANKINGS.",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 700,
+     "segs": [
+      [
+       "BUILD ONE",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 850,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2
+    },
+    {
+     "type": "chip",
+     "at": 11,
+     "y": 1150,
+     "text": "Link in bio \u00b7 settorank.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 50,
+     "dt": 0.6
+    }
+   ]
+  }
+ ]
+}

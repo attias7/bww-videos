@@ -1,0 +1,366 @@
+{
+ "episode": 35,
+ "series": "RANK & RENT \u00b7 BUILD FASTER",
+ "hook": "Build the winter page in the summer.",
+ "accent": [
+  64,
+  200,
+  255
+ ],
+ "voice": "../voices/ep35.mp3",
+ "atempo": 1.08,
+ "music_vol": 0,
+ "out": "../out/ep35_build_the_season_early.mp4",
+ "lines": [
+  "Build the winter page in the summer.",
+  "Furnace repair gets searched when it's cold.",
+  "AC repair when it's hot.",
+  "But a new page can take months to rank.",
+  "Build it when the cold hits, and you're late.",
+  "So build the seasonal pages a season early.",
+  "Snow removal, heating, gutters, pools.",
+  "Let them sit and get found before the rush.",
+  "SetToRank builds a page for every service on the list, the seasonal ones too.",
+  "Add more later from your WordPress.",
+  "Real talk. It builds the site. It doesn't guarantee rankings.",
+  "Build one free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 560,
+     "segs": [
+      [
+       "BUILD THE",
+       "dark"
+      ]
+     ],
+     "size": 124,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "WINTER PAGE",
+       "dark"
+      ]
+     ],
+     "size": 116,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 890,
+     "segs": [
+      [
+       "IN THE SUMMER.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 1,
+     "y": 600,
+     "text": "Furnace repair: searched when it's cold",
+     "fill": "w",
+     "color": "dark",
+     "size": 48,
+     "dt": 0
+    },
+    {
+     "type": "chip",
+     "at": 2,
+     "y": 760,
+     "text": "AC repair: searched when it's hot",
+     "fill": "w",
+     "color": "dark",
+     "size": 48,
+     "dt": 0
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "text",
+     "at": 3,
+     "y": 600,
+     "segs": [
+      [
+       "NEW PAGES CAN TAKE",
+       "w"
+      ]
+     ],
+     "size": 76,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 720,
+     "segs": [
+      [
+       "MONTHS TO RANK.",
+       "y"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 4,
+     "y": 960,
+     "segs": [
+      [
+       "BUILD IT WHEN IT'S COLD?",
+       "w"
+      ]
+     ],
+     "size": 68,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 4,
+     "y": 1070,
+     "segs": [
+      [
+       "YOU'RE LATE.",
+       "r"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "at": 5,
+     "y": 460,
+     "segs": [
+      [
+       "BUILD A SEASON EARLY",
+       "y"
+      ]
+     ],
+     "size": 72,
+     "dt": 0
+    },
+    {
+     "type": "checklist",
+     "at": 6,
+     "y": 600,
+     "items": [
+      {
+       "text": "Snow removal",
+       "ok": true,
+       "at": 6,
+       "dt": 0
+      },
+      {
+       "text": "Heating",
+       "ok": true,
+       "at": 6,
+       "dt": 0.4
+      },
+      {
+       "text": "Gutters",
+       "ok": true,
+       "at": 6,
+       "dt": 0.8
+      },
+      {
+       "text": "Pools",
+       "ok": true,
+       "at": 6,
+       "dt": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "at": 7,
+     "y": 640,
+     "segs": [
+      [
+       "LET THEM GET FOUND",
+       "w"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 770,
+     "segs": [
+      [
+       "BEFORE THE RUSH.",
+       "g"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.5
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "flow",
+     "at": 8,
+     "y": 520,
+     "gap": 200,
+     "nodes": [
+      {
+       "label": "Every service",
+       "color": "y",
+       "at": 8,
+       "dt": 0
+      },
+      {
+       "label": "Seasonal ones too",
+       "color": "w",
+       "at": 8,
+       "dt": 1.0
+      },
+      {
+       "label": "Add more in WordPress",
+       "color": "g",
+       "at": 9,
+       "dt": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "segs": [
+      [
+       "REAL TALK",
+       "y"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 700,
+     "segs": [
+      [
+       "IT BUILDS THE SITE.",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 900,
+     "segs": [
+      [
+       "IT DOESN'T",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.6
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1020,
+     "segs": [
+      [
+       "GUARANTEE RANKINGS.",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 700,
+     "segs": [
+      [
+       "BUILD ONE",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 850,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2
+    },
+    {
+     "type": "chip",
+     "at": 11,
+     "y": 1150,
+     "text": "Link in bio \u00b7 settorank.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 50,
+     "dt": 0.6
+    }
+   ]
+  }
+ ]
+}
