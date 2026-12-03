@@ -1,0 +1,17 @@
+SetToRank TikTok week (2026-12-03, covers 12-04..12-10), eps 31-37
+| date | time | TikTok | sound | Instagram | Facebook |
+|---|---|---|---|---|---|
+| 2026-12-04 | 23:00 | yes | High Energy - FASSounds | yes | yes |
+| 2026-12-05 | 23:00 | yes | Promotional - FlyFlyMusic | yes | yes |
+| 2026-12-06 | 23:00 | yes | Success Inspirational - StereojamMusic | yes | yes |
+| 2026-12-07 | 23:00 | yes | Upbeat Corporate Music - Ivan Luzan | yes | yes |
+| 2026-12-08 | 23:00 | yes | Energetic - FASSounds | yes | yes |
+| 2026-12-09 | 23:00 | yes | Upbeat Pop - ProLuxeStudio | yes | yes |
+| 2026-12-10 | 23:00 | yes | Upbeat and Inspiring Corporate - Morninglightmusic | yes | yes |
+Topics: 31 same name/number everywhere, 32 slow site/huge photos, 33 say your hours, 34 call the renter before renting, 35 seasonal pages a season early, 36 what happens after submit, 37 site not done on launch day.
+TikTok: all 7 verified in Studio Posts ('<date>, 11:00 PM (GMT+2) Jerusalem'). Unlimited library sounds (all new vs past weeks), -16 dB, voice 0 dB, AI label on. Browser deviceId f20bcc55 (settorank).
+Meta: Business Suite reels composer, deviceId 80c3e8de, asset Set To Rank ("Post to: Set To Rank and settorank"); "Reel scheduled ... on Facebook and ... on Instagram" dialog for each; Planner shows FB + IG at 11:00 PM for every day 12-04..12-10. Asset was already Set To Rank (no switch); left on Set To Rank.
+Note: on the Dec 9 reel a mis-click briefly unticked settorank in "Post to"; re-ticked before scheduling (dialog confirmed FB + IG).
+Voices: fetched in Chrome on elevenlabsusercontent.com, one bundle (JSON size header + mp3s) -> ~/Downloads/str_voices_ep31-37.bin (direct download from the elevenlabs tab worked this time; postMessage fallback also sent, may have left a duplicate "(1)" copy).
+Videos on the Mac: ~/Downloads/TikTok batch/SetToRank/2026-12-04..12-10.mp4.
+Research: buffer.com/resources/trending-songs-tiktok (Nov 2026), socialpilot.co/blog/tiktok-trends (Nov 2026), vidiq.com/trending-tiktok-sounds. Business account -> Unlimited library only.
