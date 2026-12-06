@@ -1,0 +1,560 @@
+{
+ "episode": 23,
+ "series": "PLAYER BREAKDOWN · MUSIALA",
+ "hook": "You found space. Then you wasted it.",
+ "voice": "../voices/ep23.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep23_bd10_musiala.mp4",
+ "music_vol": 0,
+ "lines": [
+  "You found space. Then you wasted it.",
+  "I watched Jamal Musiala for the last thirty minutes of a game. Three lessons.",
+  "One. Without the ball, he drops back to the midfield line.",
+  "He crowds the middle, so they can't play through it.",
+  "Two. In attack, he watches the centre-backs.",
+  "One steps out of the line? He runs straight into that space.",
+  "That's why he gets the ball in the box with so much time.",
+  "Three. This is the part he gets wrong.",
+  "He takes too many touches and slows the attack down.",
+  "By the time he decides, he's surrounded.",
+  "In the box, three touches max. Then shoot or pass.",
+  "So next game, find the gap, then play fast.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 600,
+     "size": 120,
+     "segs": [
+      [
+       "YOU FOUND",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 770,
+     "size": 140,
+     "segs": [
+      [
+       "SPACE.",
+       "dark"
+      ]
+     ],
+     "dt": -0.2,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 940,
+     "size": 110,
+     "segs": [
+      [
+       "THEN YOU",
+       "dark"
+      ]
+     ],
+     "dt": 0.3,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1090,
+     "size": 130,
+     "segs": [
+      [
+       "WASTED IT.",
+       "r"
+      ]
+     ],
+     "dt": 0.5,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1290,
+     "text": "MUSIALA · 3 LESSONS",
+     "fill": "dark",
+     "color": "y",
+     "size": 56,
+     "dt": 0.7
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "at": 1,
+     "y": 560,
+     "size": 90,
+     "segs": [
+      [
+       "Jamal Musiala",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 1,
+     "y": 820,
+     "text": "3",
+     "size": 240,
+     "color": "y",
+     "dt": 1.2
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "y": 1010,
+     "size": 64,
+     "segs": [
+      [
+       "lessons from 30 minutes",
+       "w"
+      ]
+     ],
+     "dt": 1.6
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "at": 2,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "1. No ball? ",
+       "w"
+      ],
+      [
+       "Drop in.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 2,
+     "y": 480,
+     "h": 900,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.5,
+       "y": 0.3,
+       "label": "MUSIALA",
+       "path": [
+        {
+         "to": [
+          0.5,
+          0.58
+         ],
+         "at": 2,
+         "dt": 0.6,
+         "dur": 1.0
+        }
+       ]
+      },
+      {
+       "id": "m1",
+       "team": "us",
+       "x": 0.32,
+       "y": 0.6
+      },
+      {
+       "id": "m2",
+       "team": "us",
+       "x": 0.68,
+       "y": 0.6
+      },
+      {
+       "id": "a",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.82,
+       "label": "BALL"
+      },
+      {
+       "id": "t1",
+       "team": "them",
+       "x": 0.45,
+       "y": 0.45
+      },
+      {
+       "id": "t2",
+       "team": "them",
+       "x": 0.7,
+       "y": 0.42
+      }
+     ],
+     "ball": {
+      "with": "a"
+     },
+     "arrows": [
+      {
+       "from": [
+        0.5,
+        0.79
+       ],
+       "to": [
+        0.48,
+        0.5
+       ],
+       "color": "r",
+       "at": 3,
+       "dt": 0.1,
+       "dashed": true,
+       "label": "BLOCKED"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 3,
+     "y": 1500,
+     "text": "Crowd the middle",
+     "fill": "y",
+     "color": "dark",
+     "size": 44,
+     "dt": 0.2
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "at": 4,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "2. Watch the ",
+       "w"
+      ],
+      [
+       "centre-backs.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 4,
+     "y": 480,
+     "h": 900,
+     "zoom": 0.78,
+     "players": [
+      {
+       "id": "cb1",
+       "team": "them",
+       "x": 0.4,
+       "y": 0.2,
+       "label": "CB",
+       "path": [
+        {
+         "to": [
+          0.42,
+          0.38
+         ],
+         "at": 5,
+         "dt": 0.1,
+         "dur": 0.8
+        }
+       ]
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.62,
+       "y": 0.2,
+       "label": "CB"
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.03
+      },
+      {
+       "id": "st",
+       "team": "us",
+       "x": 0.42,
+       "y": 0.42
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.55,
+       "y": 0.62
+      },
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.3,
+       "y": 0.38,
+       "label": "MUSIALA",
+       "path": [
+        {
+         "to": [
+          0.4,
+          0.15
+         ],
+         "at": 5,
+         "dt": 1.0,
+         "dur": 1.0
+        }
+       ]
+      }
+     ],
+     "ball": {
+      "with": "m",
+      "path": [
+       {
+        "with": "p",
+        "at": 5,
+        "dt": 1.8,
+        "dur": 0.6
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.31,
+        0.36
+       ],
+       "to": [
+        0.39,
+        0.18
+       ],
+       "color": "y",
+       "at": 5,
+       "dt": 0.9,
+       "dashed": true,
+       "label": "INTO THE GAP"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 6,
+     "y": 1460,
+     "size": 56,
+     "segs": [
+      [
+       "Ball in the box. ",
+       "w"
+      ],
+      [
+       "Time.",
+       "y"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 7,
+     "y": 300,
+     "text": "3. WHAT HE GETS WRONG",
+     "fill": "r",
+     "color": "w",
+     "size": 46
+    },
+    {
+     "type": "text",
+     "at": 8,
+     "y": 560,
+     "size": 72,
+     "segs": [
+      [
+       "Too many ",
+       "w"
+      ],
+      [
+       "touches.",
+       "r"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 8,
+     "y": 680,
+     "size": 60,
+     "segs": [
+      [
+       "Attack slows down.",
+       "w"
+      ]
+     ],
+     "dt": 1.2
+    },
+    {
+     "type": "bignum",
+     "at": 9,
+     "y": 900,
+     "text": "SURROUNDED.",
+     "size": 120,
+     "color": "r"
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "size": 72,
+     "segs": [
+      [
+       "In the box:",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 10,
+     "y": 760,
+     "text": "3 TOUCHES",
+     "size": 145,
+     "color": "y",
+     "dt": 0.8
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 920,
+     "size": 70,
+     "segs": [
+      [
+       "max.",
+       "y"
+      ]
+     ],
+     "dt": 1.3
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1080,
+     "size": 64,
+     "segs": [
+      [
+       "Then ",
+       "w"
+      ],
+      [
+       "shoot or pass.",
+       "y"
+      ]
+     ],
+     "dt": 1.9
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 560,
+     "size": 80,
+     "segs": [
+      [
+       "Find the gap.",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 11,
+     "y": 820,
+     "text": "PLAY FAST.",
+     "size": 170,
+     "color": "y",
+     "dt": 1.0
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "elements": [
+    {
+     "type": "text",
+     "at": 12,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 12,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,640 @@
+{
+ "episode": 25,
+ "series": "PLAYER BREAKDOWN · VARDY",
+ "hook": "Your run got ignored. Make it again.",
+ "voice": "../voices/ep25.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep25_bd11_vardy.mp4",
+ "music_vol": 0,
+ "lines": [
+  "Your run got ignored. Make it again.",
+  "I watched Jamie Vardy for a half. Four habits to copy.",
+  "One. He keeps running in behind.",
+  "Most of those runs, he never gets the ball.",
+  "But the one time he does, he scores.",
+  "Every ignored run is for that one ball.",
+  "Two. He doesn't chase the centre-back.",
+  "He steers him to one side, and blocks the pass into the middle.",
+  "Three. When he drops for the ball, his body goes first.",
+  "Between the centre-back and the ball. Now he can't get round you.",
+  "Four. They win the ball? He presses straight away.",
+  "So next game, make the run. Then make it again.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 600,
+     "size": 120,
+     "segs": [
+      [
+       "YOUR RUN GOT",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 770,
+     "size": 150,
+     "segs": [
+      [
+       "IGNORED.",
+       "r"
+      ]
+     ],
+     "dt": -0.2,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 950,
+     "size": 120,
+     "segs": [
+      [
+       "MAKE IT",
+       "dark"
+      ]
+     ],
+     "dt": 0.3,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1100,
+     "size": 120,
+     "segs": [
+      [
+       "AGAIN.",
+       "dark"
+      ]
+     ],
+     "dt": 0.5,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1300,
+     "text": "VARDY · 4 HABITS",
+     "fill": "dark",
+     "color": "y",
+     "size": 56,
+     "dt": 0.7
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "at": 1,
+     "y": 560,
+     "size": 90,
+     "segs": [
+      [
+       "Jamie Vardy",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 1,
+     "y": 820,
+     "text": "4",
+     "size": 240,
+     "color": "y",
+     "dt": 1.2
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "y": 1010,
+     "size": 64,
+     "segs": [
+      [
+       "habits to copy",
+       "w"
+      ]
+     ],
+     "dt": 1.5
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "at": 2,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "1. Keep running ",
+       "w"
+      ],
+      [
+       "in behind.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 2,
+     "y": 480,
+     "h": 900,
+     "zoom": 0.6,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.45,
+       "y": 0.4,
+       "label": "VARDY",
+       "path": [
+        {
+         "to": [
+          0.55,
+          0.12
+         ],
+         "at": 2,
+         "dt": 0.6,
+         "dur": 1.0
+        }
+       ]
+      },
+      {
+       "id": "cb1",
+       "team": "them",
+       "x": 0.4,
+       "y": 0.3
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.6,
+       "y": 0.3
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.03
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.5,
+       "y": 0.7
+      }
+     ],
+     "ball": {
+      "with": "m",
+      "path": [
+       {
+        "with": "p",
+        "at": 4,
+        "dt": 0.2,
+        "dur": 0.6
+       },
+       {
+        "to": [
+         0.45,
+         0.0
+        ],
+        "at": 4,
+        "dt": 1.0,
+        "dur": 0.5
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.46,
+        0.38
+       ],
+       "to": [
+        0.54,
+        0.14
+       ],
+       "color": "y",
+       "at": 2,
+       "dt": 0.5,
+       "dashed": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 1440,
+     "size": 56,
+     "segs": [
+      [
+       "Most runs: ",
+       "w"
+      ],
+      [
+       "no ball.",
+       "r"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 4,
+     "y": 1540,
+     "size": 56,
+     "segs": [
+      [
+       "The one that comes: ",
+       "w"
+      ],
+      [
+       "goal.",
+       "y"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "at": 5,
+     "y": 620,
+     "size": 72,
+     "segs": [
+      [
+       "Every ignored run",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 5,
+     "y": 740,
+     "size": 72,
+     "segs": [
+      [
+       "is for ",
+       "w"
+      ],
+      [
+       "that one ball.",
+       "y"
+      ]
+     ],
+     "dt": 1.0
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "text",
+     "at": 6,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "2. Steer. ",
+       "y"
+      ],
+      [
+       "Don't chase.",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 6,
+     "y": 480,
+     "h": 900,
+     "zoom": 0.7,
+     "players": [
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.45,
+       "y": 0.3,
+       "label": "CB"
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.55,
+       "label": "MID"
+      },
+      {
+       "id": "fb",
+       "team": "them",
+       "x": 0.1,
+       "y": 0.42
+      },
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.65,
+       "y": 0.5,
+       "label": "VARDY",
+       "path": [
+        {
+         "to": [
+          0.48,
+          0.43
+         ],
+         "at": 7,
+         "dt": 0.1,
+         "dur": 0.9
+        }
+       ]
+      }
+     ],
+     "ball": {
+      "with": "cb"
+     },
+     "arrows": [
+      {
+       "from": [
+        0.45,
+        0.33
+       ],
+       "to": [
+        0.48,
+        0.4
+       ],
+       "color": "r",
+       "at": 7,
+       "dt": 0.8,
+       "dashed": true
+      },
+      {
+       "from": [
+        0.43,
+        0.31
+       ],
+       "to": [
+        0.14,
+        0.41
+       ],
+       "color": "y",
+       "at": 7,
+       "dt": 1.4,
+       "dashed": true,
+       "label": "ONE SIDE"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 7,
+     "y": 1500,
+     "text": "Steer him wide",
+     "fill": "y",
+     "color": "dark",
+     "size": 44,
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "text",
+     "at": 8,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "3. Drop? ",
+       "w"
+      ],
+      [
+       "Body first.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 8,
+     "y": 480,
+     "h": 900,
+     "zoom": 0.6,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.5,
+       "y": 0.3,
+       "label": "VARDY",
+       "path": [
+        {
+         "to": [
+          0.5,
+          0.48
+         ],
+         "at": 8,
+         "dt": 0.5,
+         "dur": 0.8
+        }
+       ]
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.25,
+       "label": "CB",
+       "path": [
+        {
+         "to": [
+          0.5,
+          0.4
+         ],
+         "at": 8,
+         "dt": 0.7,
+         "dur": 0.8
+        }
+       ]
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.5,
+       "y": 0.8
+      }
+     ],
+     "ball": {
+      "with": "m",
+      "path": [
+       {
+        "with": "p",
+        "at": 9,
+        "dt": 0.5,
+        "dur": 0.7
+       }
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1460,
+     "size": 54,
+     "segs": [
+      [
+       "Between him and the ball.",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 9,
+     "y": 1570,
+     "text": "He can't get round you",
+     "fill": "y",
+     "color": "dark",
+     "size": 44,
+     "dt": 1.4
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "size": 72,
+     "segs": [
+      [
+       "4. They win it?",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 10,
+     "y": 760,
+     "text": "PRESS.",
+     "size": 220,
+     "color": "y",
+     "dt": 1.0
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 960,
+     "size": 70,
+     "segs": [
+      [
+       "Straight away.",
+       "y"
+      ]
+     ],
+     "dt": 1.5
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 560,
+     "size": 80,
+     "segs": [
+      [
+       "Make the run.",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 11,
+     "y": 820,
+     "text": "AGAIN.",
+     "size": 230,
+     "color": "y",
+     "dt": 1.5
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "elements": [
+    {
+     "type": "text",
+     "at": 12,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 12,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}
