@@ -1,0 +1,711 @@
+{
+ "episode": 27,
+ "series": "PLAYER BREAKDOWN · HAZARD",
+ "hook": "Let him come close. Then go.",
+ "voice": "../voices/ep27.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep27_bd12_hazard.mp4",
+ "music_vol": 0,
+ "lines": [
+  "Let him come close. Then go.",
+  "I studied Eden Hazard. Four habits to copy.",
+  "One. Protect the ball first.",
+  "His body goes between the defender and the ball. Only then does he dribble.",
+  "Two. He lets the defender come close.",
+  "The moment the defender stands still, he changes speed and goes past.",
+  "No big tricks. Just speed, direction and a body feint.",
+  "Three. He leaves the line and drifts inside.",
+  "The full-back can't follow him, so he's free between the lines.",
+  "Four. He drags players to him, then cuts it back.",
+  "Someone arrives at the edge of the box with time to shoot.",
+  "So next game, protect it, wait for him, then go.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 600,
+     "size": 120,
+     "segs": [
+      [
+       "LET HIM",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 780,
+     "size": 140,
+     "segs": [
+      [
+       "COME CLOSE.",
+       "r"
+      ]
+     ],
+     "dt": -0.2,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 980,
+     "size": 130,
+     "segs": [
+      [
+       "THEN GO.",
+       "dark"
+      ]
+     ],
+     "dt": 0.4,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1230,
+     "text": "HAZARD · 4 HABITS",
+     "fill": "dark",
+     "color": "y",
+     "size": 52,
+     "dt": 0.7
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "at": 1,
+     "y": 560,
+     "size": 90,
+     "segs": [
+      [
+       "Eden Hazard",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 1,
+     "y": 820,
+     "text": "4",
+     "size": 240,
+     "color": "y",
+     "dt": 1.2
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "y": 1010,
+     "size": 64,
+     "segs": [
+      [
+       "habits to copy",
+       "w"
+      ]
+     ],
+     "dt": 1.5
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "at": 2,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "1. Protect ",
+       "w"
+      ],
+      [
+       "the ball first.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 2,
+     "dt": 0.2,
+     "y": 480,
+     "h": 900,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.5,
+       "y": 0.55,
+       "label": "HAZARD"
+      },
+      {
+       "id": "d",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.4,
+       "label": "DEF",
+       "path": [
+        {
+         "to": [
+          0.5,
+          0.47
+         ],
+         "at": 3,
+         "dt": 0.0,
+         "dur": 0.6
+        }
+       ]
+      }
+     ],
+     "ball": {
+      "x": 0.5,
+      "y": 0.65,
+      "path": [
+       {
+        "with": "p",
+        "at": 2,
+        "dt": 0.5,
+        "dur": 0.4
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.53,
+        0.53
+       ],
+       "to": [
+        0.75,
+        0.32
+       ],
+       "color": "y",
+       "at": 3,
+       "dt": 2.3,
+       "dashed": true,
+       "label": "THEN GO"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 1440,
+     "size": 54,
+     "segs": [
+      [
+       "Body between him ",
+       "w"
+      ],
+      [
+       "and the ball.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 3,
+     "y": 1550,
+     "text": "Only then: dribble",
+     "fill": "y",
+     "color": "dark",
+     "size": 44,
+     "dt": 1.6
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "at": 4,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "2. Let him ",
+       "w"
+      ],
+      [
+       "come close.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 4,
+     "dt": 0.0,
+     "y": 480,
+     "h": 900,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.5,
+       "y": 0.7,
+       "label": "HAZARD",
+       "path": [
+        {
+         "to": [
+          0.72,
+          0.35
+         ],
+         "at": 5,
+         "dt": 1.2,
+         "dur": 0.9
+        }
+       ]
+      },
+      {
+       "id": "d",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.35,
+       "label": "DEF",
+       "path": [
+        {
+         "to": [
+          0.5,
+          0.58
+         ],
+         "at": 4,
+         "dt": 0.6,
+         "dur": 1.0
+        }
+       ]
+      }
+     ],
+     "ball": {
+      "with": "p"
+     },
+     "arrows": [
+      {
+       "from": [
+        0.53,
+        0.66
+       ],
+       "to": [
+        0.7,
+        0.38
+       ],
+       "color": "y",
+       "at": 5,
+       "dt": 1.0,
+       "dashed": true
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 5,
+     "y": 1450,
+     "text": "He stops? Change speed.",
+     "fill": "y",
+     "color": "dark",
+     "size": 40,
+     "dt": 0.6
+    },
+    {
+     "type": "text",
+     "at": 6,
+     "y": 1560,
+     "size": 52,
+     "segs": [
+      [
+       "No tricks. ",
+       "w"
+      ],
+      [
+       "Speed, direction, feint.",
+       "y"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "at": 7,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "3. Leave the line. ",
+       "w"
+      ],
+      [
+       "Drift inside.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 7,
+     "dt": 0.0,
+     "y": 480,
+     "h": 900,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.1,
+       "y": 0.6,
+       "label": "HAZARD",
+       "path": [
+        {
+         "to": [
+          0.35,
+          0.5
+         ],
+         "at": 7,
+         "dt": 0.8,
+         "dur": 1.0
+        }
+       ]
+      },
+      {
+       "id": "fb",
+       "team": "them",
+       "x": 0.15,
+       "y": 0.5,
+       "label": "FB"
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.38,
+       "y": 0.32
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.45,
+       "y": 0.72
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.55,
+       "y": 0.85
+      }
+     ],
+     "ball": {
+      "with": "m",
+      "path": [
+       {
+        "with": "p",
+        "at": 8,
+        "dt": 0.8,
+        "dur": 0.6
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.12,
+        0.58
+       ],
+       "to": [
+        0.33,
+        0.5
+       ],
+       "color": "y",
+       "at": 7,
+       "dt": 0.6,
+       "dashed": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 8,
+     "y": 1460,
+     "size": 54,
+     "segs": [
+      [
+       "The full-back ",
+       "w"
+      ],
+      [
+       "can't follow.",
+       "r"
+      ]
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 8,
+     "y": 1570,
+     "text": "Free between the lines",
+     "fill": "y",
+     "color": "dark",
+     "size": 44,
+     "dt": 1.2
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "at": 9,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "4. Drag them. ",
+       "w"
+      ],
+      [
+       "Cut it back.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 9,
+     "dt": 0.0,
+     "y": 480,
+     "h": 900,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.15,
+       "y": 0.25,
+       "label": "HAZARD",
+       "path": [
+        {
+         "to": [
+          0.2,
+          0.1
+         ],
+         "at": 9,
+         "dt": 0.3,
+         "dur": 0.8
+        }
+       ]
+      },
+      {
+       "id": "d1",
+       "team": "them",
+       "x": 0.25,
+       "y": 0.2,
+       "path": [
+        {
+         "to": [
+          0.22,
+          0.12
+         ],
+         "at": 9,
+         "dt": 0.6,
+         "dur": 0.8
+        }
+       ]
+      },
+      {
+       "id": "d2",
+       "team": "them",
+       "x": 0.35,
+       "y": 0.15,
+       "path": [
+        {
+         "to": [
+          0.27,
+          0.1
+         ],
+         "at": 9,
+         "dt": 0.8,
+         "dur": 0.8
+        }
+       ]
+      },
+      {
+       "id": "d3",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.12
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.02
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.5,
+       "y": 0.45,
+       "label": "RUNNER",
+       "path": [
+        {
+         "to": [
+          0.45,
+          0.28
+         ],
+         "at": 10,
+         "dt": 0.0,
+         "dur": 0.8
+        }
+       ]
+      }
+     ],
+     "ball": {
+      "with": "p",
+      "path": [
+       {
+        "with": "m",
+        "at": 10,
+        "dt": 0.8,
+        "dur": 0.6
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.2,
+        0.12
+       ],
+       "to": [
+        0.44,
+        0.27
+       ],
+       "color": "y",
+       "at": 10,
+       "dt": 0.6
+      }
+     ],
+     "zoom": 0.6
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1460,
+     "size": 54,
+     "segs": [
+      [
+       "Edge of the box: ",
+       "w"
+      ],
+      [
+       "time to shoot.",
+       "y"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 520,
+     "size": 80,
+     "segs": [
+      [
+       "Protect it.",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 640,
+     "size": 80,
+     "segs": [
+      [
+       "Wait for him.",
+       "w"
+      ]
+     ],
+     "dt": 0.8
+    },
+    {
+     "type": "bignum",
+     "at": 11,
+     "y": 880,
+     "text": "THEN GO.",
+     "size": 210,
+     "color": "y",
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "elements": [
+    {
+     "type": "text",
+     "at": 12,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 12,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,582 @@
+{
+ "episode": 29,
+ "series": "PLAYER BREAKDOWN · SANÉ",
+ "hook": "He's rushing at you. Spin him.",
+ "voice": "../voices/ep29.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep29_bd13_sane.mp4",
+ "music_vol": 0,
+ "lines": [
+  "He's rushing at you. Spin him.",
+  "I broke down Leroy Sané. Four habits to copy.",
+  "One. The full-back rushes in to press you.",
+  "Open your legs, let the ball run, and spin him.",
+  "Now the space behind him is yours.",
+  "Two. Lots of space? Push the ball out in front and run.",
+  "Tight space? Keep it close, with lots of small touches.",
+  "Three. The second your team wins it, sprint into the space.",
+  "Believe the ball will come.",
+  "Four. In the box, look for the shot yourself.",
+  "Good chance? Shoot, even if a teammate is in a better spot.",
+  "So next time he rushes you, don't panic. Spin him.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 600,
+     "size": 115,
+     "segs": [
+      [
+       "HE'S RUSHING",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 775,
+     "size": 130,
+     "segs": [
+      [
+       "AT YOU.",
+       "dark"
+      ]
+     ],
+     "dt": -0.2,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 965,
+     "size": 150,
+     "segs": [
+      [
+       "SPIN HIM.",
+       "r"
+      ]
+     ],
+     "dt": 0.4,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1235,
+     "text": "SANÉ · 4 HABITS",
+     "fill": "dark",
+     "color": "y",
+     "size": 52,
+     "dt": 0.7
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "at": 1,
+     "y": 560,
+     "size": 90,
+     "segs": [
+      [
+       "Leroy Sané",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 1,
+     "y": 820,
+     "text": "4",
+     "size": 240,
+     "color": "y",
+     "dt": 1.2
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "y": 1010,
+     "size": 64,
+     "segs": [
+      [
+       "habits to copy",
+       "w"
+      ]
+     ],
+     "dt": 1.5
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "at": 2,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "1. He rushes in? ",
+       "w"
+      ],
+      [
+       "Spin him.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 2,
+     "dt": 0.2,
+     "y": 480,
+     "h": 900,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.15,
+       "y": 0.6,
+       "label": "SANÉ",
+       "path": [
+        {
+         "to": [
+          0.22,
+          0.25
+         ],
+         "at": 3,
+         "dt": 1.0,
+         "dur": 1.0
+        }
+       ]
+      },
+      {
+       "id": "fb",
+       "team": "them",
+       "x": 0.18,
+       "y": 0.3,
+       "label": "FB",
+       "path": [
+        {
+         "to": [
+          0.16,
+          0.52
+         ],
+         "at": 2,
+         "dt": 0.6,
+         "dur": 0.8
+        }
+       ]
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.45,
+       "y": 0.75
+      }
+     ],
+     "ball": {
+      "with": "m",
+      "path": [
+       {
+        "with": "p",
+        "at": 2,
+        "dt": 0.2,
+        "dur": 0.6
+       },
+       {
+        "to": [
+         0.2,
+         0.4
+        ],
+        "at": 3,
+        "dt": 0.5,
+        "dur": 0.7
+       },
+       {
+        "with": "p",
+        "at": 3,
+        "dt": 1.6,
+        "dur": 0.4
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.17,
+        0.55
+       ],
+       "to": [
+        0.21,
+        0.28
+       ],
+       "color": "y",
+       "at": 3,
+       "dt": 0.8,
+       "dashed": true,
+       "label": "SPIN"
+      }
+     ],
+     "zoom": 0.7
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 1440,
+     "size": 52,
+     "segs": [
+      [
+       "Let the ball run ",
+       "w"
+      ],
+      [
+       "through your legs.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 4,
+     "y": 1550,
+     "text": "The space behind him is yours",
+     "fill": "y",
+     "color": "dark",
+     "size": 44
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "at": 5,
+     "y": 420,
+     "size": 72,
+     "segs": [
+      [
+       "2. Space?",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 5,
+     "y": 530,
+     "size": 64,
+     "segs": [
+      [
+       "Push it out in front.",
+       "y"
+      ]
+     ],
+     "dt": 0.8
+    },
+    {
+     "type": "text",
+     "at": 6,
+     "y": 800,
+     "size": 72,
+     "segs": [
+      [
+       "Tight?",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 6,
+     "y": 910,
+     "size": 64,
+     "segs": [
+      [
+       "Small touches. Keep it close.",
+       "y"
+      ]
+     ],
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "at": 7,
+     "y": 320,
+     "size": 62,
+     "segs": [
+      [
+       "3. Ball won? ",
+       "w"
+      ],
+      [
+       "Sprint.",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "pitch",
+     "at": 7,
+     "dt": 0.0,
+     "y": 480,
+     "h": 900,
+     "players": [
+      {
+       "id": "p",
+       "team": "me",
+       "x": 0.8,
+       "y": 0.85,
+       "label": "SANÉ",
+       "path": [
+        {
+         "to": [
+          0.75,
+          0.3
+         ],
+         "at": 7,
+         "dt": 0.8,
+         "dur": 1.4
+        }
+       ]
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.45,
+       "y": 0.9
+      },
+      {
+       "id": "d1",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.6
+      },
+      {
+       "id": "d2",
+       "team": "them",
+       "x": 0.3,
+       "y": 0.4
+      },
+      {
+       "id": "d3",
+       "team": "them",
+       "x": 0.55,
+       "y": 0.35
+      }
+     ],
+     "ball": {
+      "with": "m",
+      "path": [
+       {
+        "to": [
+         0.72,
+         0.34
+        ],
+        "at": 8,
+        "dt": 0.6,
+        "dur": 0.9
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.8,
+        0.82
+       ],
+       "to": [
+        0.76,
+        0.34
+       ],
+       "color": "y",
+       "at": 7,
+       "dt": 0.6,
+       "dashed": true
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "at": 8,
+     "y": 1480,
+     "text": "Believe the ball will come",
+     "fill": "y",
+     "color": "dark",
+     "size": 44,
+     "dt": 0.2
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "at": 9,
+     "y": 480,
+     "size": 72,
+     "segs": [
+      [
+       "4. In the box:",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 600,
+     "size": 72,
+     "segs": [
+      [
+       "look for the shot.",
+       "y"
+      ]
+     ],
+     "dt": 1.0
+    },
+    {
+     "type": "bignum",
+     "at": 10,
+     "y": 860,
+     "text": "SHOOT.",
+     "size": 220,
+     "color": "y",
+     "dt": 0.6
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1060,
+     "size": 54,
+     "segs": [
+      [
+       "Even if a teammate",
+       "w"
+      ]
+     ],
+     "dt": 1.6
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1140,
+     "size": 54,
+     "segs": [
+      [
+       "is in a better spot.",
+       "w"
+      ]
+     ],
+     "dt": 2.0
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 520,
+     "size": 72,
+     "segs": [
+      [
+       "He rushes you?",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 640,
+     "size": 72,
+     "segs": [
+      [
+       "Don't panic.",
+       "w"
+      ]
+     ],
+     "dt": 1.0
+    },
+    {
+     "type": "bignum",
+     "at": 11,
+     "y": 880,
+     "text": "SPIN HIM.",
+     "size": 190,
+     "color": "y",
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "elements": [
+    {
+     "type": "text",
+     "at": 12,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 12,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}

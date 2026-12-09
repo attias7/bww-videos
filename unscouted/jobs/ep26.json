@@ -1,0 +1,805 @@
+{
+ "episode": 26,
+ "series": "PAUSE & DECIDE · #13",
+ "hook": "Everyone's on this side. Look up.",
+ "voice": "../voices/ep26.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep26_pd13_switch.mp4",
+ "music_vol": 0,
+ "lines": [
+  "Everyone's on this side. Look up.",
+  "You're the left-back. Nil-one down, seventy-fifth minute.",
+  "You win the ball near the touchline.",
+  "Four of their players close in on your side.",
+  "On the far side, your winger is one-on-one.",
+  "Pause. What do you do?",
+  "A. Play it back to your centre-back.",
+  "B. Pass it short to the winger in front of you.",
+  "C. Switch it long to the far side.",
+  "Comment your answer.",
+  "I'd go C.",
+  "Their whole team has shifted over to your side.",
+  "Switch it, and your winger takes on his man with space.",
+  "A short pass walks straight into their press.",
+  "No perfect answer. If you can't hit it that far yet, play it back and let your centre-back switch it.",
+  "But always check the far side before you play.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 600,
+     "size": 110,
+     "segs": [
+      [
+       "EVERYONE'S ON",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 770,
+     "size": 150,
+     "segs": [
+      [
+       "THIS SIDE.",
+       "r"
+      ]
+     ],
+     "dt": -0.2,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 980,
+     "size": 130,
+     "segs": [
+      [
+       "LOOK UP.",
+       "dark"
+      ]
+     ],
+     "dt": 0.3,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1230,
+     "text": "Full-backs, watch this",
+     "fill": "dark",
+     "color": "y",
+     "size": 52,
+     "dt": 0.7
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "scoreboard",
+     "at": 1,
+     "y": 210,
+     "home": "YOU",
+     "away": "THEM",
+     "score": "0-1",
+     "minute": "75'"
+    },
+    {
+     "type": "pitch",
+     "at": 1,
+     "dt": 0.1,
+     "y": 470,
+     "h": 960,
+     "players": [
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.08,
+       "y": 0.88,
+       "label": "YOU"
+      },
+      {
+       "id": "t1",
+       "team": "them",
+       "x": 0.2,
+       "y": 0.8
+      },
+      {
+       "id": "t2",
+       "team": "them",
+       "x": 0.15,
+       "y": 0.96
+      },
+      {
+       "id": "t3",
+       "team": "them",
+       "x": 0.3,
+       "y": 0.88
+      },
+      {
+       "id": "t4",
+       "team": "them",
+       "x": 0.22,
+       "y": 0.62
+      },
+      {
+       "id": "lw",
+       "team": "us",
+       "x": 0.12,
+       "y": 0.6,
+       "label": "WINGER"
+      },
+      {
+       "id": "t5",
+       "team": "them",
+       "x": 0.15,
+       "y": 0.56
+      },
+      {
+       "id": "cm",
+       "team": "us",
+       "x": 0.4,
+       "y": 0.75
+      },
+      {
+       "id": "t6",
+       "team": "them",
+       "x": 0.45,
+       "y": 0.7
+      },
+      {
+       "id": "st",
+       "team": "us",
+       "x": 0.5,
+       "y": 0.4
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.33
+      },
+      {
+       "id": "rw",
+       "team": "us",
+       "x": 0.88,
+       "y": 0.48,
+       "label": "FAR WINGER"
+      },
+      {
+       "id": "rb",
+       "team": "them",
+       "x": 0.8,
+       "y": 0.42
+      }
+     ],
+     "ball": {
+      "x": 0.18,
+      "y": 0.86,
+      "path": [
+       {
+        "with": "me",
+        "at": 2,
+        "dt": 0.1,
+        "dur": 0.6
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.84,
+        0.5
+       ],
+       "to": [
+        0.86,
+        0.2
+       ],
+       "color": "y",
+       "at": 4,
+       "dt": 0.2,
+       "dashed": true,
+       "label": "1 v 1"
+      }
+     ],
+     "pause": {
+      "at": 5
+     }
+    },
+    {
+     "type": "chip",
+     "at": 3,
+     "y": 1500,
+     "text": "4 of them on your side",
+     "fill": "r",
+     "color": "w",
+     "size": 40,
+     "dt": 0.2
+    },
+    {
+     "type": "chip",
+     "at": 4,
+     "y": 1590,
+     "text": "Far side: 1 v 1",
+     "fill": "y",
+     "color": "dark",
+     "size": 40,
+     "dt": 0.3
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "text",
+     "at": 6,
+     "y": 500,
+     "size": 70,
+     "segs": [
+      [
+       "0-1, ",
+       "w"
+      ],
+      [
+       "75'",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "options",
+     "at": 6,
+     "y": 640,
+     "items": [
+      {
+       "key": "A",
+       "text": "Back to your centre-back",
+       "at": 6
+      },
+      {
+       "key": "B",
+       "text": "Short to your winger",
+       "at": 7
+      },
+      {
+       "key": "C",
+       "text": "Switch it long",
+       "at": 8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1250,
+     "size": 66,
+     "segs": [
+      [
+       "Comment ",
+       "w"
+      ],
+      [
+       "A, B or C",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "countdown",
+     "at": 9,
+     "dt": 0.2,
+     "y": 1500,
+     "n": 3,
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "size": 70,
+     "segs": [
+      [
+       "0-1, ",
+       "w"
+      ],
+      [
+       "75'",
+       "y"
+      ]
+     ],
+     "dt": -0.2
+    },
+    {
+     "type": "options",
+     "at": 10,
+     "y": 640,
+     "items": [
+      {
+       "key": "A",
+       "text": "Back to your centre-back",
+       "at": 10,
+       "dt": -0.2
+      },
+      {
+       "key": "B",
+       "text": "Short to your winger",
+       "at": 10,
+       "dt": -0.2
+      },
+      {
+       "key": "C",
+       "text": "Switch it long",
+       "at": 10,
+       "dt": -0.2
+      }
+     ],
+     "reveal": {
+      "at": 10,
+      "dt": 0.15,
+      "correct": "C"
+     }
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1250,
+     "size": 96,
+     "segs": [
+      [
+       "C. ",
+       "y"
+      ],
+      [
+       "Switch it.",
+       "w"
+      ]
+     ],
+     "dt": 0.3
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 11,
+     "y": 260,
+     "text": "Switch it long",
+     "fill": "y",
+     "color": "dark",
+     "size": 44
+    },
+    {
+     "type": "pitch",
+     "at": 11,
+     "dt": -0.1,
+     "y": 440,
+     "h": 960,
+     "players": [
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.08,
+       "y": 0.88,
+       "label": "YOU"
+      },
+      {
+       "id": "t1",
+       "team": "them",
+       "x": 0.2,
+       "y": 0.8
+      },
+      {
+       "id": "t2",
+       "team": "them",
+       "x": 0.15,
+       "y": 0.96
+      },
+      {
+       "id": "t3",
+       "team": "them",
+       "x": 0.3,
+       "y": 0.88
+      },
+      {
+       "id": "t4",
+       "team": "them",
+       "x": 0.22,
+       "y": 0.62
+      },
+      {
+       "id": "lw",
+       "team": "us",
+       "x": 0.12,
+       "y": 0.6,
+       "label": "WINGER"
+      },
+      {
+       "id": "t5",
+       "team": "them",
+       "x": 0.15,
+       "y": 0.56
+      },
+      {
+       "id": "cm",
+       "team": "us",
+       "x": 0.4,
+       "y": 0.75
+      },
+      {
+       "id": "t6",
+       "team": "them",
+       "x": 0.45,
+       "y": 0.7
+      },
+      {
+       "id": "st",
+       "team": "us",
+       "x": 0.5,
+       "y": 0.4
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.33
+      },
+      {
+       "id": "rw",
+       "team": "us",
+       "x": 0.88,
+       "y": 0.48,
+       "label": "FAR WINGER",
+       "path": [
+        {
+         "to": [
+          0.85,
+          0.2
+         ],
+         "at": 12,
+         "dt": 0.9,
+         "dur": 1.2
+        }
+       ]
+      },
+      {
+       "id": "rb",
+       "team": "them",
+       "x": 0.8,
+       "y": 0.42
+      }
+     ],
+     "ball": {
+      "with": "me",
+      "path": [
+       {
+        "with": "rw",
+        "at": 12,
+        "dt": 0.1,
+        "dur": 0.9
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.1,
+        0.86
+       ],
+       "to": [
+        0.86,
+        0.5
+       ],
+       "color": "y",
+       "at": 12,
+       "dt": 0.0
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 1480,
+     "size": 56,
+     "segs": [
+      [
+       "Their whole team ",
+       "w"
+      ],
+      [
+       "shifted over.",
+       "y"
+      ]
+     ],
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1580,
+     "size": 56,
+     "segs": [
+      [
+       "Your winger: ",
+       "w"
+      ],
+      [
+       "1 v 1 with space.",
+       "y"
+      ]
+     ],
+     "dt": 0.3
+    }
+   ]
+  },
+  {
+   "from": 13,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 13,
+     "y": 260,
+     "text": "Short pass?",
+     "fill": "r",
+     "color": "w",
+     "size": 44
+    },
+    {
+     "type": "pitch",
+     "at": 13,
+     "dt": -0.1,
+     "y": 440,
+     "h": 960,
+     "players": [
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.08,
+       "y": 0.88,
+       "label": "YOU"
+      },
+      {
+       "id": "t1",
+       "team": "them",
+       "x": 0.2,
+       "y": 0.8
+      },
+      {
+       "id": "t2",
+       "team": "them",
+       "x": 0.15,
+       "y": 0.96
+      },
+      {
+       "id": "t3",
+       "team": "them",
+       "x": 0.3,
+       "y": 0.88
+      },
+      {
+       "id": "t4",
+       "team": "them",
+       "x": 0.22,
+       "y": 0.62
+      },
+      {
+       "id": "lw",
+       "team": "us",
+       "x": 0.12,
+       "y": 0.6,
+       "label": "WINGER"
+      },
+      {
+       "id": "t5",
+       "team": "them",
+       "x": 0.15,
+       "y": 0.56
+      },
+      {
+       "id": "cm",
+       "team": "us",
+       "x": 0.4,
+       "y": 0.75
+      },
+      {
+       "id": "t6",
+       "team": "them",
+       "x": 0.45,
+       "y": 0.7
+      },
+      {
+       "id": "st",
+       "team": "us",
+       "x": 0.5,
+       "y": 0.4
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.33
+      },
+      {
+       "id": "rw",
+       "team": "us",
+       "x": 0.88,
+       "y": 0.48,
+       "label": "FAR WINGER"
+      },
+      {
+       "id": "rb",
+       "team": "them",
+       "x": 0.8,
+       "y": 0.42
+      }
+     ],
+     "ball": {
+      "with": "me",
+      "path": [
+       {
+        "to": [
+         0.14,
+         0.66
+        ],
+        "at": 13,
+        "dt": 0.2,
+        "dur": 0.6
+       },
+       {
+        "with": "t4",
+        "at": 13,
+        "dt": 0.9,
+        "dur": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "at": 13,
+     "y": 1480,
+     "size": 60,
+     "segs": [
+      [
+       "Straight into ",
+       "w"
+      ],
+      [
+       "their press.",
+       "r"
+      ]
+     ],
+     "dt": 1.2
+    }
+   ]
+  },
+  {
+   "from": 14,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 14,
+     "y": 480,
+     "text": "NO PERFECT ANSWER",
+     "fill": "r",
+     "color": "w",
+     "size": 46
+    },
+    {
+     "type": "text",
+     "at": 14,
+     "y": 680,
+     "size": 62,
+     "segs": [
+      [
+       "Can't hit it that far yet?",
+       "w"
+      ]
+     ],
+     "dt": 1.0
+    },
+    {
+     "type": "text",
+     "at": 14,
+     "y": 780,
+     "size": 62,
+     "segs": [
+      [
+       "Back to your centre-back.",
+       "y"
+      ]
+     ],
+     "dt": 2.5
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 1000,
+     "size": 68,
+     "segs": [
+      [
+       "Before you play,",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 15,
+     "y": 1200,
+     "text": "LOOK UP.",
+     "size": 190,
+     "color": "y",
+     "dt": 0.8
+    }
+   ]
+  },
+  {
+   "from": 16,
+   "elements": [
+    {
+     "type": "text",
+     "at": 16,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 16,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 16,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}

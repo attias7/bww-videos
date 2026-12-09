@@ -1,0 +1,741 @@
+{
+ "episode": 28,
+ "series": "PAUSE & DECIDE · #14",
+ "hook": "Cross is coming. Where do you run?",
+ "voice": "../voices/ep28.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep28_pd14_cross.mp4",
+ "music_vol": 0,
+ "lines": [
+  "Cross is coming. Where do you run?",
+  "You're the striker. Nil-nil, sixtieth minute.",
+  "Your winger is past his man on the right.",
+  "Their centre-back is next to you at the penalty spot.",
+  "He's watching the ball, not you.",
+  "Pause. What do you do?",
+  "A. Stay at the penalty spot.",
+  "B. Sprint to the near post.",
+  "C. Drift to the back post.",
+  "Comment your answer.",
+  "I'd go B.",
+  "He's ball-watching. Get across him before he reacts.",
+  "A low, hard ball to the near post, and you only need one touch.",
+  "Stay on the spot, and he's right there with you.",
+  "No perfect answer. If your winger lifts his head for a high ball, the back post is yours.",
+  "But when he's watching the ball, attack the space in front of him.",
+  "Follow for the next one. The free analysis test is in my bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 600,
+     "size": 120,
+     "segs": [
+      [
+       "CROSS IS",
+       "dark"
+      ]
+     ],
+     "dt": -0.5,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 780,
+     "size": 150,
+     "segs": [
+      [
+       "COMING.",
+       "r"
+      ]
+     ],
+     "dt": -0.2,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 990,
+     "size": 110,
+     "segs": [
+      [
+       "WHERE DO",
+       "dark"
+      ]
+     ],
+     "dt": 0.3,
+     "bg": "y"
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1160,
+     "size": 110,
+     "segs": [
+      [
+       "YOU RUN?",
+       "dark"
+      ]
+     ],
+     "dt": 0.5,
+     "bg": "y"
+    },
+    {
+     "type": "chip",
+     "at": 0,
+     "y": 1390,
+     "text": "Strikers, watch this",
+     "fill": "dark",
+     "color": "y",
+     "size": 52,
+     "dt": 0.7
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "scoreboard",
+     "at": 1,
+     "y": 210,
+     "home": "YOU",
+     "away": "THEM",
+     "score": "0-0",
+     "minute": "60'"
+    },
+    {
+     "type": "pitch",
+     "at": 1,
+     "dt": 0.1,
+     "y": 470,
+     "h": 960,
+     "players": [
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.5,
+       "y": 0.2,
+       "label": "YOU"
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.44,
+       "y": 0.19,
+       "label": "CB"
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.6,
+       "y": 0.14
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.03
+      },
+      {
+       "id": "w",
+       "team": "us",
+       "x": 0.85,
+       "y": 0.2,
+       "label": "WINGER",
+       "path": [
+        {
+         "to": [
+          0.88,
+          0.08
+         ],
+         "at": 2,
+         "dt": 0.3,
+         "dur": 1.0
+        }
+       ]
+      },
+      {
+       "id": "fb",
+       "team": "them",
+       "x": 0.8,
+       "y": 0.28
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.4,
+       "y": 0.42
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.48,
+       "y": 0.36
+      }
+     ],
+     "ball": {
+      "with": "w"
+     },
+     "arrows": [
+      {
+       "from": [
+        0.46,
+        0.17
+       ],
+       "to": [
+        0.82,
+        0.1
+       ],
+       "color": "r",
+       "at": 4,
+       "dt": 0.0,
+       "dashed": true,
+       "label": "WATCHING"
+      }
+     ],
+     "pause": {
+      "at": 5
+     },
+     "zoom": 0.6
+    },
+    {
+     "type": "chip",
+     "at": 3,
+     "y": 1500,
+     "text": "CB next to you",
+     "fill": "r",
+     "color": "w",
+     "size": 40,
+     "dt": 0.2
+    },
+    {
+     "type": "chip",
+     "at": 4,
+     "y": 1590,
+     "text": "He's watching the ball",
+     "fill": "y",
+     "color": "dark",
+     "size": 40,
+     "dt": 0.3
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "text",
+     "at": 6,
+     "y": 500,
+     "size": 70,
+     "segs": [
+      [
+       "0-0, ",
+       "w"
+      ],
+      [
+       "60'",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "options",
+     "at": 6,
+     "y": 640,
+     "items": [
+      {
+       "key": "A",
+       "text": "Stay at the penalty spot",
+       "at": 6
+      },
+      {
+       "key": "B",
+       "text": "Sprint to the near post",
+       "at": 7
+      },
+      {
+       "key": "C",
+       "text": "Drift to the back post",
+       "at": 8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1250,
+     "size": 66,
+     "segs": [
+      [
+       "Comment ",
+       "w"
+      ],
+      [
+       "A, B or C",
+       "y"
+      ]
+     ]
+    },
+    {
+     "type": "countdown",
+     "at": 9,
+     "dt": 0.2,
+     "y": 1500,
+     "n": 3,
+     "dur": 0.45
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "size": 70,
+     "segs": [
+      [
+       "0-0, ",
+       "w"
+      ],
+      [
+       "60'",
+       "y"
+      ]
+     ],
+     "dt": -0.2
+    },
+    {
+     "type": "options",
+     "at": 10,
+     "y": 640,
+     "items": [
+      {
+       "key": "A",
+       "text": "Stay at the penalty spot",
+       "at": 10,
+       "dt": -0.2
+      },
+      {
+       "key": "B",
+       "text": "Sprint to the near post",
+       "at": 10,
+       "dt": -0.2
+      },
+      {
+       "key": "C",
+       "text": "Drift to the back post",
+       "at": 10,
+       "dt": -0.2
+      }
+     ],
+     "reveal": {
+      "at": 10,
+      "dt": 0.15,
+      "correct": "B"
+     }
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1250,
+     "size": 96,
+     "segs": [
+      [
+       "B. ",
+       "y"
+      ],
+      [
+       "Near post.",
+       "w"
+      ]
+     ],
+     "dt": 0.3
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 11,
+     "y": 260,
+     "text": "Attack the near post",
+     "fill": "y",
+     "color": "dark",
+     "size": 44
+    },
+    {
+     "type": "pitch",
+     "at": 11,
+     "dt": -0.1,
+     "y": 440,
+     "h": 960,
+     "players": [
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.5,
+       "y": 0.2,
+       "label": "YOU",
+       "path": [
+        {
+         "to": [
+          0.62,
+          0.07
+         ],
+         "at": 11,
+         "dt": 0.5,
+         "dur": 0.9
+        }
+       ]
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.44,
+       "y": 0.19,
+       "label": "CB"
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.6,
+       "y": 0.14
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.03
+      },
+      {
+       "id": "w",
+       "team": "us",
+       "x": 0.88,
+       "y": 0.08,
+       "label": "WINGER"
+      },
+      {
+       "id": "fb",
+       "team": "them",
+       "x": 0.8,
+       "y": 0.28
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.4,
+       "y": 0.42
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.48,
+       "y": 0.36
+      }
+     ],
+     "ball": {
+      "with": "w",
+      "path": [
+       {
+        "to": [
+         0.62,
+         0.07
+        ],
+        "at": 12,
+        "dt": 0.1,
+        "dur": 0.6
+       },
+       {
+        "to": [
+         0.55,
+         0.0
+        ],
+        "at": 12,
+        "dt": 0.9,
+        "dur": 0.4
+       }
+      ]
+     },
+     "arrows": [
+      {
+       "from": [
+        0.5,
+        0.19
+       ],
+       "to": [
+        0.61,
+        0.09
+       ],
+       "color": "y",
+       "at": 11,
+       "dt": 0.3,
+       "dashed": true
+      }
+     ],
+     "zoom": 0.6
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 1480,
+     "size": 56,
+     "segs": [
+      [
+       "Get across him ",
+       "w"
+      ],
+      [
+       "before he reacts.",
+       "y"
+      ]
+     ],
+     "dt": 0.6
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 1580,
+     "size": 56,
+     "segs": [
+      [
+       "Low, hard ball. ",
+       "w"
+      ],
+      [
+       "One touch.",
+       "y"
+      ]
+     ],
+     "dt": 0.3
+    }
+   ]
+  },
+  {
+   "from": 13,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 13,
+     "y": 260,
+     "text": "Stay on the spot?",
+     "fill": "r",
+     "color": "w",
+     "size": 44
+    },
+    {
+     "type": "pitch",
+     "at": 13,
+     "dt": -0.1,
+     "y": 440,
+     "h": 960,
+     "players": [
+      {
+       "id": "me",
+       "team": "me",
+       "x": 0.5,
+       "y": 0.2,
+       "label": "YOU"
+      },
+      {
+       "id": "cb",
+       "team": "them",
+       "x": 0.44,
+       "y": 0.19,
+       "label": "CB"
+      },
+      {
+       "id": "cb2",
+       "team": "them",
+       "x": 0.6,
+       "y": 0.14
+      },
+      {
+       "id": "gk",
+       "team": "them",
+       "x": 0.5,
+       "y": 0.03
+      },
+      {
+       "id": "w",
+       "team": "us",
+       "x": 0.88,
+       "y": 0.08,
+       "label": "WINGER"
+      },
+      {
+       "id": "fb",
+       "team": "them",
+       "x": 0.8,
+       "y": 0.28
+      },
+      {
+       "id": "m",
+       "team": "us",
+       "x": 0.4,
+       "y": 0.42
+      },
+      {
+       "id": "dm",
+       "team": "them",
+       "x": 0.48,
+       "y": 0.36
+      }
+     ],
+     "ball": {
+      "with": "w",
+      "path": [
+       {
+        "to": [
+         0.5,
+         0.19
+        ],
+        "at": 13,
+        "dt": 0.2,
+        "dur": 0.8
+       }
+      ]
+     },
+     "zoom": 0.6
+    },
+    {
+     "type": "text",
+     "at": 13,
+     "y": 1480,
+     "size": 60,
+     "segs": [
+      [
+       "He's right there ",
+       "w"
+      ],
+      [
+       "with you.",
+       "r"
+      ]
+     ],
+     "dt": 1.0
+    }
+   ]
+  },
+  {
+   "from": 14,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 14,
+     "y": 480,
+     "text": "NO PERFECT ANSWER",
+     "fill": "r",
+     "color": "w",
+     "size": 46
+    },
+    {
+     "type": "text",
+     "at": 14,
+     "y": 680,
+     "size": 62,
+     "segs": [
+      [
+       "Winger looks up for a high ball?",
+       "w"
+      ]
+     ],
+     "dt": 1.0
+    },
+    {
+     "type": "text",
+     "at": 14,
+     "y": 780,
+     "size": 66,
+     "segs": [
+      [
+       "Back post is yours.",
+       "y"
+      ]
+     ],
+     "dt": 3.0
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 1000,
+     "size": 62,
+     "segs": [
+      [
+       "He's watching the ball?",
+       "w"
+      ]
+     ]
+    },
+    {
+     "type": "bignum",
+     "at": 15,
+     "y": 1200,
+     "text": "GO NEAR.",
+     "size": 190,
+     "color": "y",
+     "dt": 1.4
+    }
+   ]
+  },
+  {
+   "from": 16,
+   "elements": [
+    {
+     "type": "text",
+     "at": 16,
+     "y": 700,
+     "size": 90,
+     "segs": [
+      [
+       "Follow for the ",
+       "w"
+      ],
+      [
+       "next one.",
+       "y"
+      ]
+     ],
+     "dt": -0.1
+    },
+    {
+     "type": "chip",
+     "at": 16,
+     "y": 1000,
+     "text": "Free analysis test · link in bio",
+     "fill": "y",
+     "color": "dark",
+     "size": 42,
+     "dt": 0.6,
+     "pad": 40
+    },
+    {
+     "type": "text",
+     "at": 16,
+     "y": 1160,
+     "size": 44,
+     "segs": [
+      [
+       "UNSCOUTED",
+       "grey"
+      ]
+     ],
+     "dt": 1.0,
+     "weight": "medium"
+    }
+   ]
+  }
+ ]
+}
