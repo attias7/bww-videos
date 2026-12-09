@@ -1,0 +1,17 @@
+Remodel in 360 TikTok week 2026-12-10..12-16 (scheduled 2026-12-09, cloud run)
+| date | time | TikTok scheduled | sound | Instagram | Facebook |
+|---|---|---|---|---|---|
+| 2026-12-10 | 23:00 | yes | Fading Light on Still Water - Mudfoot Drummer Melody Mover | yes | yes |
+| 2026-12-11 | 23:00 | yes | Whispers of a Distant Horizon - Sam the Scribe | yes | yes |
+| 2026-12-12 | 23:00 | yes | Late Spring - Official Sound Studio | yes | yes |
+| 2026-12-13 | 23:00 | yes | Salt On Cedar - Sandy Plains | yes | yes |
+| 2026-12-14 | 23:00 | yes | Canyons - Official Sound Studio | yes | yes |
+| 2026-12-15 | 23:00 | yes | Give - DJ BAI | yes | yes |
+| 2026-12-16 | 23:00 | yes | Canticle of Rust - Wrenching Notes | yes | yes |
+Sounds from Studio "Unlimited" (commercial) tab, all new this week and >= video length, -16 dB, voice 0 dB, AI-generated label on. TikTok remodelin360 = Chrome deviceId 80c3e8de-1095-4508-b1c3-c00ce71edfb6 (named "Browser 4"/"Browser 1" during the run).
+Waited for "Content check lite" before each Schedule click. 12-14 check errored once ("Something went wrong") - Retry fixed it. Two upload tabs used in parallel to overlap the ~10 min checks.
+Instagram + Facebook: 7/7 Reels scheduled 23:00 Asia/Jerusalem via Meta Business Suite in Chrome deviceId 9bc520a9-11f0-4aea-b2b1-738a6cb90c88 (named "Browser 1"/"Browser 3"), asset Remodel in 360 + remodelin360 already selected, Hebrew UI; "Reel scheduled" dialog confirmed both platforms each time; Scheduled list checked (FB + IG at 23:00 Dec 10-16). No music on IG/FB.
+Topics d045-d051: year-end lost-estimate math, bid shown to a friend, ballpark then vanished, TBD allowances, late-night "what will it look like" texts, they picture your plan wrong, crew idle two weeks.
+Research: SocialPilot TikTok trends Dec 2026, vidIQ trending sounds (14-day), Buffer "find trending sounds" (sounds themselves picked from the commercial library, as the account is Business). ElevenLabs flow qGJHTh9V66WP6ArSSgcf (~5,280 credits).
+Voices downloaded as one concatenated bundle in one Chrome tab (sizes 722684,728535,688411,812545,741074,711399,719758), split by bytes.
+Note: the cloud container restarted mid-run (builds d048-d050 were lost and rebuilt); no effect on output.
