@@ -28,6 +28,9 @@ One line: *Unscouted helps players outside academies think and play like pros, u
 - Lose it here, and it's a goal. ✅ *used: Ep 14 (PD #7, centre-back)*
 - It's two on one. Don't waste it. ✅ *used: Ep 18 (PD #9, winger overlap)*
 - One wrong press, and they're through. ✅ *used: Ep 22 (PD #11, striker press)*
+- Your run got ignored. Make it again. ✅ *used: Ep 25 (Vardy)*
+- You found space. Then you wasted it. ✅ *used: Ep 23 (Musiala)*
+- You saved it. Don't just hold it. ✅ *used: Ep 24 (PD #12, keeper)*
 
 ### Command / contrarian
 - Losing with five minutes left? Stop passing. ✅ *used: PD #2*
@@ -41,6 +44,9 @@ One line: *Unscouted helps players outside academies think and play like pros, u
 - Stop running where defenders can see you. ✅ *used: Ep 17 (Henry)*
 - Stop waiting for the perfect chance. ✅ *used: Ep 21 (Palmer)*
 - Nobody's pressing you. So why pass? ✅ *used: Ep 20 (PD #10, midfielder carry)*
+- Everyone's on this side. Look up. ✅ *used: Ep 26 (PD #13, full-back switch)*
+- Let him come close. Then go. ✅ *used: Ep 27 (Hazard)*
+- He's rushing at you. Spin him. ✅ *used: Ep 29 (Sané)*
 
 ### Curiosity gap (pros vs you)
 - Pros make this decision before the ball even arrives. ✅ *used: PD #3*
@@ -65,6 +71,7 @@ One line: *Unscouted helps players outside academies think and play like pros, u
 - Your coach is watching. Pick one.
 - You've got one second. Find the gap. ✅ *used: Ep 10 (PD #5, No.10)*
 - You're through on goal. Now what? ✅ *used: Ep 12 (PD #6, striker)*
+- Cross is coming. Where do you run? ✅ *used: Ep 28 (PD #14, striker cross run)*
 
 ### Transformation / story
 - I failed a Barcelona academy trial at 15. Here's what they told me.

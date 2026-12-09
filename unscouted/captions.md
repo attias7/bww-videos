@@ -216,3 +216,47 @@ Free analysis test in bio.
 ## Carousel · Ep 19 Yamal — 2026-12-06 12:00 (scheduled)
 IG: Your defender has a weakness. Find it. Swipe → / Yamal's four habits: study your full-back, cut in and slip the runner, track back with your full-back, keep it simple in your own third. / Save this for your next game. / #winger hashtags
 TT: same first line / 4 habits from watching Yamal. / 7 hashtags
+
+## Carousel · Ep 25 Vardy — 2026-12-10 12:00 (scheduled)
+IG: Your run got ignored. Make it again. Swipe → / Vardy's four habits: keep running in behind, steer the centre-back to one side, body between him and the ball when you drop, press the second you lose it. / Save this for your next game. / #striker hashtags
+TT: same first line / 4 habits from watching Vardy. / 7 hashtags
+
+## Ep 26 · PD #13 · Full-back switch — 2026-12-10 19:00 (scheduled)
+Everyone's on this side. Look up.
+You're the left-back, 0-1 down, 75 minutes in. You win it on the touchline, four of them close in, and your far-side winger is one-on-one.
+Back to the centre-back, short to your winger, or switch it? Comment A, B or C 👇
+Free analysis test in bio.
+#football #soccer #footballtips #footballtraining #soccerplayer #footballiq #fullback #unscouted
+
+## Carousel · Ep 26 full-back switch — 2026-12-11 12:00 (scheduled)
+IG: Everyone's on this side. Look up. Swipe → / 0-1, 75th minute, you're the left-back and four of them are on your side. Decide before slide 4. A, B or C? 👇 / Save this for your next game. / #fullback hashtags
+TT: same first line / A, B or C? Decide before slide 4. / 7 hashtags
+
+## Ep 27 · PLAYER BREAKDOWN · Hazard — 2026-12-11 19:00
+Let him come close. Then go.
+I studied Eden Hazard. Four habits you can copy: protect the ball first, let the defender come close and change speed when he stops, leave the line and drift inside, and drag players to you before cutting it back.
+Which one do you need most? Comment 1, 2, 3 or 4 👇
+Free analysis test in bio.
+#football #soccer #footballtips #footballtraining #soccerplayer #footballiq #dribbling #unscouted
+
+## Carousel · Ep 27 Hazard — 2026-12-12 12:00
+IG: Let him come close. Then go. Swipe → / Hazard's four habits: protect it first, let him come close then change speed, drift inside off the line, drag them and cut it back. / Save this for your next game. / #dribbling hashtags
+TT: same first line / 4 habits from watching Hazard. / 7 hashtags
+
+## Ep 28 · PD #14 · Striker cross run — 2026-12-12 19:00 (scheduled)
+Cross is coming. Where do you run?
+You're the striker, 0-0, 60 minutes in. Your winger is past his man, and their centre-back next to you is watching the ball, not you.
+Stay on the spot, near post, or back post? Comment A, B or C 👇
+Free analysis test in bio.
+#football #soccer #footballtips #footballtraining #soccerplayer #footballiq #striker #unscouted
+
+## Carousel · Ep 28 striker cross run — 2026-12-13 12:00 (scheduled)
+IG: Cross is coming. Where do you run? Swipe → / 0-0, 60th minute, their centre-back is next to you and watching the ball. Decide before slide 4. A, B or C? 👇 / Save this for your next game. / #striker hashtags
+TT: same first line / A, B or C? Decide before slide 4. / 7 hashtags
+
+## Ep 29 · PLAYER BREAKDOWN · Sané — 2026-12-13 19:00 (scheduled)
+He's rushing at you. Spin him.
+I broke down Leroy Sané. Four habits you can copy: spin the full-back when he rushes in, push the ball out in front when there's space (small touches when it's tight), sprint into space the second you win it, and look for the shot yourself in the box.
+Which one do you need most? Comment 1, 2, 3 or 4 👇
+Free analysis test in bio.
+#football #soccer #footballtips #footballtraining #soccerplayer #footballiq #winger #unscouted
