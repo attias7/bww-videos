@@ -1,0 +1,521 @@
+{
+ "episode": "d048",
+ "series": "KITCHEN & BATH CONTRACTORS",
+ "hook": "Your bid says TBD three times. That's three reasons to wait.",
+ "accent": [
+  255,
+  128,
+  82
+ ],
+ "voice": "../voices/d048.mp3",
+ "atempo": 1.05,
+ "music_vol": 0,
+ "out": "../out/d048_tbd_allowances.mp4",
+ "lines": [
+  "Your bid says TBD three times. That's three reasons to wait.",
+  "Tile allowance, TBD. Fixtures, TBD. Lighting, TBD.",
+  "To you, that's normal. Selections come later.",
+  "To them, it's three blanks in a thirty-thousand-dollar decision.",
+  "Say each blank is worth two thousand. That's six thousand they can't picture.",
+  "So they wait. And waiting is where bids go quiet.",
+  "Real talk, allowances are the honest way to bid.",
+  "But a blank line doesn't feel honest. It feels open-ended.",
+  "People don't sign what they can't see.",
+  "Show them their own bathroom, finished, with real picks in it.",
+  "Our own remodeling company went from three in ten to five or six in ten.",
+  "Your first tour is free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "chip",
+     "y": 420,
+     "text": "KITCHEN & BATH CONTRACTORS",
+     "fill": "dark",
+     "color": "w",
+     "size": 40,
+     "dt": 0.0,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 580,
+     "segs": [
+      [
+       "YOUR BID SAYS",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "TBD 3 TIMES.",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 860,
+     "segs": [
+      [
+       "THAT'S 3 REASONS",
+       "dark"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1000,
+     "segs": [
+      [
+       "TO WAIT.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "y": 650,
+     "segs": [
+      [
+       "TILE: TBD",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 790,
+     "segs": [
+      [
+       "FIXTURES: TBD",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.3,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 930,
+     "segs": [
+      [
+       "LIGHTING: TBD",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.5,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "TO YOU:",
+       "grey"
+      ]
+     ],
+     "size": 70,
+     "dt": 0.0,
+     "at": 2
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "NORMAL.",
+       "g"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.4,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "text",
+     "y": 560,
+     "segs": [
+      [
+       "TO THEM",
+       "grey"
+      ]
+     ],
+     "size": 64,
+     "dt": 0.0,
+     "at": 3
+    },
+    {
+     "type": "bignum",
+     "y": 780,
+     "text": "3 BLANKS",
+     "size": 190,
+     "color": "r",
+     "dt": 0.2,
+     "at": 3
+    },
+    {
+     "type": "text",
+     "y": 1000,
+     "segs": [
+      [
+       "IN A $30K DECISION",
+       "w"
+      ]
+     ],
+     "size": 76,
+     "dt": 0.4,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "y": 560,
+     "segs": [
+      [
+       "3 \u00d7 $2,000",
+       "grey"
+      ]
+     ],
+     "size": 64,
+     "dt": 0.0,
+     "at": 4
+    },
+    {
+     "type": "bignum",
+     "y": 780,
+     "text": "$6,000",
+     "size": 210,
+     "color": "r",
+     "dt": 0.2,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "y": 1000,
+     "segs": [
+      [
+       "THEY CAN'T PICTURE",
+       "w"
+      ]
+     ],
+     "size": 76,
+     "dt": 0.4,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "SO THEY WAIT.",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "BIDS GO QUIET.",
+       "r"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.4,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 560,
+     "text": "REAL TALK",
+     "fill": "w",
+     "color": "dark",
+     "size": 52,
+     "dt": 0.0,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 780,
+     "segs": [
+      [
+       "ALLOWANCES ARE",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.3,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 910,
+     "segs": [
+      [
+       "THE HONEST WAY.",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.5,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "A BLANK LINE FEELS",
+       "w"
+      ]
+     ],
+     "size": 86,
+     "dt": 0.0,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "OPEN-ENDED.",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.4,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "THEY DON'T SIGN",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "WHAT THEY CAN'T SEE.",
+       "r"
+      ]
+     ],
+     "size": 80,
+     "dt": 0.4,
+     "at": 8
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "y": 600,
+     "segs": [
+      [
+       "THEIR BATHROOM,",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.0,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 750,
+     "segs": [
+      [
+       "FINISHED,",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "WITH REAL PICKS.",
+       "w"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.6,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "y": 420,
+     "segs": [
+      [
+       "OUR OWN REMODELING COMPANY",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "3 / 10",
+     "size": 200,
+     "color": "w",
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 1050,
+     "text": "5\u20136 / 10",
+     "size": 187,
+     "color": "y",
+     "dt": 1.6,
+     "at": 10
+    },
+    {
+     "type": "text",
+     "y": 1300,
+     "segs": [
+      [
+       "CLOSE RATE",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 1.8,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "FIRST TOUR",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 11
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2,
+     "at": 11
+    },
+    {
+     "type": "chip",
+     "y": 1180,
+     "text": "Link in bio \u00b7 remodelin360.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 48,
+     "dt": 0.6,
+     "at": 11
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "episode": "d047",
+ "series": "KITCHEN & BATH CONTRACTORS",
+ "hook": "They asked for a ballpark. Then they vanished.",
+ "accent": [
+  255,
+  128,
+  82
+ ],
+ "voice": "../voices/d047.mp3",
+ "atempo": 1.05,
+ "music_vol": 0,
+ "out": "../out/d047_ballpark_then_vanished.mp4",
+ "lines": [
+  "They asked for a ballpark. Then they vanished.",
+  "On the phone: \"Just give me a rough number.\"",
+  "You say forty to fifty thousand for the kitchen.",
+  "They hear fifty. And they picture a basic kitchen.",
+  "Say fifteen leads a month ask for a ballpark.",
+  "Five go quiet after the number? That's sixty visits a year, gone.",
+  "Real talk, some of them really can't afford it.",
+  "But many just never saw what fifty thousand buys.",
+  "A number with no picture sounds like a loss.",
+  "Show them their own kitchen, finished, next to the number.",
+  "Our own remodeling company went from three in ten to five or six in ten.",
+  "Your first tour is free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "chip",
+     "y": 420,
+     "text": "KITCHEN & BATH CONTRACTORS",
+     "fill": "dark",
+     "color": "w",
+     "size": 40,
+     "dt": 0.0,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 580,
+     "segs": [
+      [
+       "THEY ASKED",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "FOR A BALLPARK.",
+       "dark"
+      ]
+     ],
+     "size": 103,
+     "dt": 0.0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 860,
+     "segs": [
+      [
+       "THEN THEY",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1000,
+     "segs": [
+      [
+       "VANISHED.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 520,
+     "text": "ON THE PHONE",
+     "fill": "y",
+     "color": "dark",
+     "size": 54,
+     "dt": 0.0,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "\"JUST A ROUGH",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "NUMBER.\"",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.5,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "y": 560,
+     "segs": [
+      [
+       "YOU SAY",
+       "grey"
+      ]
+     ],
+     "size": 64,
+     "dt": 0.0,
+     "at": 2
+    },
+    {
+     "type": "bignum",
+     "y": 780,
+     "text": "$40-50K",
+     "size": 200,
+     "color": "w",
+     "dt": 0.2,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "THEY HEAR $50K.",
+       "r"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 3
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "THEY PICTURE BASIC.",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "15",
+     "size": 280,
+     "color": "w",
+     "dt": 0.0,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "y": 940,
+     "segs": [
+      [
+       "BALLPARK ASKS A MONTH",
+       "w"
+      ]
+     ],
+     "size": 72,
+     "dt": 0.3,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "text",
+     "y": 560,
+     "segs": [
+      [
+       "5 GO QUIET A MONTH",
+       "grey"
+      ]
+     ],
+     "size": 60,
+     "dt": 0.0,
+     "at": 5
+    },
+    {
+     "type": "bignum",
+     "y": 780,
+     "text": "60",
+     "size": 260,
+     "color": "r",
+     "dt": 0.2,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "y": 1000,
+     "segs": [
+      [
+       "VISITS A YEAR, GONE",
+       "w"
+      ]
+     ],
+     "size": 72,
+     "dt": 0.4,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 560,
+     "text": "REAL TALK",
+     "fill": "w",
+     "color": "dark",
+     "size": 52,
+     "dt": 0.0,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 780,
+     "segs": [
+      [
+       "SOME REALLY",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.3,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 910,
+     "segs": [
+      [
+       "CAN'T AFFORD IT.",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.5,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "MANY NEVER SAW",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "WHAT $50K BUYS.",
+       "y"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.4,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "A NUMBER, NO PICTURE,",
+       "w"
+      ]
+     ],
+     "size": 76,
+     "dt": 0.0,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "SOUNDS LIKE A LOSS.",
+       "r"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4,
+     "at": 8
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "y": 600,
+     "segs": [
+      [
+       "THEIR KITCHEN,",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 750,
+     "segs": [
+      [
+       "FINISHED,",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "NEXT TO THE NUMBER.",
+       "w"
+      ]
+     ],
+     "size": 78,
+     "dt": 0.6,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "y": 420,
+     "segs": [
+      [
+       "OUR OWN REMODELING COMPANY",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "3 / 10",
+     "size": 200,
+     "color": "w",
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 1050,
+     "text": "5\u20136 / 10",
+     "size": 187,
+     "color": "y",
+     "dt": 1.6,
+     "at": 10
+    },
+    {
+     "type": "text",
+     "y": 1300,
+     "segs": [
+      [
+       "CLOSE RATE",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 1.8,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "FIRST TOUR",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 11
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2,
+     "at": 11
+    },
+    {
+     "type": "chip",
+     "y": 1180,
+     "text": "Link in bio \u00b7 remodelin360.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 48,
+     "dt": 0.6,
+     "at": 11
+    }
+   ]
+  }
+ ]
+}

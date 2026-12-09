@@ -1,0 +1,502 @@
+{
+ "episode": "d050",
+ "series": "KITCHEN & BATH CONTRACTORS",
+ "hook": "They picture your plan. Just not the way you do.",
+ "accent": [
+  255,
+  128,
+  82
+ ],
+ "voice": "../voices/d050.mp3",
+ "atempo": 1.05,
+ "music_vol": 0,
+ "out": "../out/d050_they_picture_it_wrong.mp4",
+ "lines": [
+  "They picture your plan. Just not the way you do.",
+  "You say \"open shelving and a quartz island.\"",
+  "You see a bright, finished kitchen.",
+  "They see their old kitchen with the cabinets ripped off.",
+  "Say you bid ten kitchens a month.",
+  "If four can't picture it, that's four decisions on the wrong picture.",
+  "Real talk, some people are great at picturing things.",
+  "Most homeowners aren't. That's not their job.",
+  "When the picture is wrong, any price feels too high.",
+  "Show them their own kitchen, finished, so you both see the same thing.",
+  "Our own remodeling company went from three in ten to five or six in ten.",
+  "Your first tour is free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "chip",
+     "y": 420,
+     "text": "KITCHEN & BATH CONTRACTORS",
+     "fill": "dark",
+     "color": "w",
+     "size": 40,
+     "dt": 0.0,
+     "at": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 580,
+     "segs": [
+      [
+       "THEY PICTURE",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "YOUR PLAN.",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 860,
+     "segs": [
+      [
+       "JUST NOT THE",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 1000,
+     "segs": [
+      [
+       "WAY YOU DO.",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.6
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "\"OPEN SHELVING,",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 1
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "QUARTZ ISLAND.\"",
+       "y"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.4,
+     "at": 1
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 520,
+     "text": "YOU SEE",
+     "fill": "g",
+     "color": "dark",
+     "size": 54,
+     "dt": 0.0,
+     "at": 2
+    },
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "BRIGHT.",
+       "w"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 2
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FINISHED.",
+       "g"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.5,
+     "at": 2
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 520,
+     "text": "THEY SEE",
+     "fill": "r",
+     "color": "w",
+     "size": 54,
+     "dt": 0.0,
+     "at": 3
+    },
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "THEIR OLD KITCHEN,",
+       "w"
+      ]
+     ],
+     "size": 88,
+     "dt": 0.3,
+     "at": 3
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "RIPPED OPEN.",
+       "r"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.5,
+     "at": 3
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "10",
+     "size": 280,
+     "color": "w",
+     "dt": 0.0,
+     "at": 4
+    },
+    {
+     "type": "text",
+     "y": 940,
+     "segs": [
+      [
+       "KITCHEN BIDS A MONTH",
+       "w"
+      ]
+     ],
+     "size": 74,
+     "dt": 0.3,
+     "at": 4
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "4",
+     "size": 280,
+     "color": "r",
+     "dt": 0.0,
+     "at": 5
+    },
+    {
+     "type": "text",
+     "y": 940,
+     "segs": [
+      [
+       "DECIDED ON THE WRONG PICTURE",
+       "w"
+      ]
+     ],
+     "size": 56,
+     "dt": 0.3,
+     "at": 5
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "chip",
+     "y": 560,
+     "text": "REAL TALK",
+     "fill": "w",
+     "color": "dark",
+     "size": 52,
+     "dt": 0.0,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 780,
+     "segs": [
+      [
+       "SOME PEOPLE ARE",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.3,
+     "at": 6
+    },
+    {
+     "type": "text",
+     "y": 910,
+     "segs": [
+      [
+       "GREAT AT PICTURING.",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0.5,
+     "at": 6
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "MOST AREN'T.",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 7
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "NOT THEIR JOB.",
+       "y"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.4,
+     "at": 7
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "text",
+     "y": 700,
+     "segs": [
+      [
+       "WRONG PICTURE,",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 8
+    },
+    {
+     "type": "text",
+     "y": 850,
+     "segs": [
+      [
+       "EVERY PRICE IS HIGH.",
+       "r"
+      ]
+     ],
+     "size": 80,
+     "dt": 0.4,
+     "at": 8
+    }
+   ]
+  },
+  {
+   "from": 9,
+   "elements": [
+    {
+     "type": "text",
+     "y": 600,
+     "segs": [
+      [
+       "THEIR KITCHEN,",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0.0,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 750,
+     "segs": [
+      [
+       "FINISHED.",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3,
+     "at": 9
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "SAME PICTURE.",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.6,
+     "at": 9
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "y": 420,
+     "segs": [
+      [
+       "OUR OWN REMODELING COMPANY",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 700,
+     "text": "3 / 10",
+     "size": 200,
+     "color": "w",
+     "dt": 0.0,
+     "at": 10
+    },
+    {
+     "type": "bignum",
+     "y": 1050,
+     "text": "5\u20136 / 10",
+     "size": 187,
+     "color": "y",
+     "dt": 1.6,
+     "at": 10
+    },
+    {
+     "type": "text",
+     "y": 1300,
+     "segs": [
+      [
+       "CLOSE RATE",
+       "grey"
+      ]
+     ],
+     "size": 50,
+     "dt": 1.8,
+     "at": 10
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "y": 760,
+     "segs": [
+      [
+       "FIRST TOUR",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.0,
+     "at": 11
+    },
+    {
+     "type": "text",
+     "y": 900,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2,
+     "at": 11
+    },
+    {
+     "type": "chip",
+     "y": 1180,
+     "text": "Link in bio \u00b7 remodelin360.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 48,
+     "dt": 0.6,
+     "at": 11
+    }
+   ]
+  }
+ ]
+}
