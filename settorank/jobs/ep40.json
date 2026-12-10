@@ -1,0 +1,369 @@
+{
+ "episode": 40,
+ "series": "RANK & RENT \u00b7 BUILD FASTER",
+ "hook": "Small jobs can't pay the rent.",
+ "accent": [
+  64,
+  200,
+  255
+ ],
+ "voice": "../voices/ep40.mp3",
+ "atempo": 1.08,
+ "music_vol": 0,
+ "out": "../out/ep40_small_jobs_cant_pay_rent.mp4",
+ "lines": [
+  "Small jobs can't pay the rent.",
+  "Picking a niche? Look at the size of the job.",
+  "If every call is a quick, cheap fix,",
+  "the business can't pay much for a lead.",
+  "Bigger jobs are different.",
+  "Roofs. Remodels. Foundations. New heating systems.",
+  "One job can cover a lot of rent.",
+  "So the owner actually wants the calls.",
+  "SetToRank builds the site for whatever niche you pick.",
+  "Pick a city and a service list, and see it before you pay.",
+  "Real talk. It builds the site. It doesn't guarantee rankings.",
+  "Build one free. Link in bio."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 560,
+     "segs": [
+      [
+       "SMALL JOBS",
+       "dark"
+      ]
+     ],
+     "size": 124,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 720,
+     "segs": [
+      [
+       "CAN'T PAY",
+       "dark"
+      ]
+     ],
+     "size": 124,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 890,
+     "segs": [
+      [
+       "THE RENT.",
+       "w"
+      ]
+     ],
+     "size": 124,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "text",
+     "at": 1,
+     "y": 600,
+     "segs": [
+      [
+       "PICKING A NICHE?",
+       "w"
+      ]
+     ],
+     "size": 92,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "y": 740,
+     "segs": [
+      [
+       "LOOK AT THE JOB SIZE.",
+       "y"
+      ]
+     ],
+     "size": 76,
+     "dt": 0.5
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 2,
+     "y": 560,
+     "text": "Quick, cheap fix",
+     "fill": "w",
+     "color": "dark",
+     "size": 60,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 800,
+     "segs": [
+      [
+       "THE OWNER CAN'T PAY",
+       "w"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 920,
+     "segs": [
+      [
+       "MUCH FOR A LEAD.",
+       "r"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "at": 4,
+     "y": 460,
+     "segs": [
+      [
+       "BIGGER JOBS:",
+       "g"
+      ]
+     ],
+     "size": 96,
+     "dt": 0
+    },
+    {
+     "type": "checklist",
+     "at": 5,
+     "y": 600,
+     "items": [
+      {
+       "text": "Roofs",
+       "ok": true,
+       "at": 5,
+       "dt": 0
+      },
+      {
+       "text": "Remodels",
+       "ok": true,
+       "at": 5,
+       "dt": 0.4
+      },
+      {
+       "text": "Foundations",
+       "ok": true,
+       "at": 5,
+       "dt": 0.8
+      },
+      {
+       "text": "New heating systems",
+       "ok": true,
+       "at": 5,
+       "dt": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "text",
+     "at": 6,
+     "y": 600,
+     "segs": [
+      [
+       "ONE JOB",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 6,
+     "y": 750,
+     "segs": [
+      [
+       "COVERS A LOT OF RENT.",
+       "w"
+      ]
+     ],
+     "size": 76,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 980,
+     "segs": [
+      [
+       "SO THEY WANT THE CALLS.",
+       "g"
+      ]
+     ],
+     "size": 76,
+     "dt": 0
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "flow",
+     "at": 8,
+     "y": 520,
+     "gap": 200,
+     "nodes": [
+      {
+       "label": "Your niche",
+       "color": "y",
+       "at": 8,
+       "dt": 0
+      },
+      {
+       "label": "Your city + services",
+       "color": "w",
+       "at": 8,
+       "dt": 1.0
+      },
+      {
+       "label": "See it before you pay",
+       "color": "g",
+       "at": 9,
+       "dt": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 500,
+     "segs": [
+      [
+       "REAL TALK",
+       "y"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 700,
+     "segs": [
+      [
+       "IT BUILDS THE SITE.",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 900,
+     "segs": [
+      [
+       "IT DOESN'T",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.6
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 1020,
+     "segs": [
+      [
+       "GUARANTEE RANKINGS.",
+       "grey"
+      ]
+     ],
+     "size": 72,
+     "dt": 1.8
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 700,
+     "segs": [
+      [
+       "BUILD ONE",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 850,
+     "segs": [
+      [
+       "FREE.",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2
+    },
+    {
+     "type": "chip",
+     "at": 11,
+     "y": 1150,
+     "text": "Link in bio \u00b7 settorank.com",
+     "fill": "y",
+     "color": "dark",
+     "size": 50,
+     "dt": 0.6
+    }
+   ]
+  }
+ ]
+}
