@@ -260,3 +260,15 @@ I broke down Leroy Sané. Four habits you can copy: spin the full-back when he r
 Which one do you need most? Comment 1, 2, 3 or 4 👇
 Free analysis test in bio.
 #football #soccer #footballtips #footballtraining #soccerplayer #footballiq #winger #unscouted
+
+## Carousel · Ep 29 Sané — 2026-12-14 12:00 (scheduled)
+IG: He's rushing at you. Spin him. Swipe → / Sané's four habits: spin the full-back who rushes in, push it out in front when there's space (small touches when it's tight), sprint into space when you win it, look for the shot in the box. / Save this for your next game. / #winger hashtags
+TT: same first line / 4 habits from watching Sané. / 7 hashtags
+
+## Carousel · Ep 22 striker press — 2026-12-15 12:00 (scheduled; reel-less day, spare carousel)
+IG: One wrong press, and they're through. Swipe → / 1-0 up, 85th minute, you're the striker, their centre-back has the ball and their DM is free. Decide before slide 4. A, B or C? 👇 / Save this for your next game. / #striker hashtags
+TT: same first line / A, B or C? Decide before slide 4. / 7 hashtags
+
+## Carousel · Ep 21 Palmer — 2026-12-16 12:00 (scheduled; reel-less day, spare carousel)
+IG: Stop waiting for the perfect chance. Swipe → / Palmer's four habits: come and get the ball, shoot when you're near goal (even a bad chance), don't get rattled when a dribble fails, don't always cut inside onto the same foot. / Save this for your next game. / #shooting hashtags
+TT: same first line / 4 habits from watching Palmer. / 7 hashtags
