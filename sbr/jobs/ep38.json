@@ -1,0 +1,569 @@
+{
+ "episode": 38,
+ "series": "NO COLD CALLS · EP. 38",
+ "hook": "I tell contractors: only pay me if the job closes.",
+ "voice": "../voices/ep38.mp3",
+ "atempo": 1.1,
+ "out": "../out/ep38_pay_only_if_it_closes.mp4",
+ "lines": [
+  "I tell contractors: only pay me if the job closes.",
+  "Sounds like a bad deal, right?",
+  "I'm twenty-two, I'm an introvert, and I won't cold call.",
+  "So why would I give up all the leverage?",
+  "I thought the hard part was getting a yes.",
+  "Wrong. When they only pay if it closes, there's barely anything to pitch.",
+  "No sales call. Just a message.",
+  "The hard part is getting a homeowner to find my site first.",
+  "My first lead took one to three months.",
+  "Months of building pages nobody visits.",
+  "And when a lead finally comes in, sometimes the job doesn't close.",
+  "So I get nothing. Sounds like the downside, right?",
+  "It's actually why this works.",
+  "The contractor never had to trust me upfront.",
+  "And I never had to sell anything.",
+  "Episode thirty-nine: how I pick a town where that wait is shorter."
+ ],
+ "spans": [
+  [
+   0.0,
+   3.28
+  ],
+  [
+   3.48,
+   4.893
+  ],
+  [
+   5.093,
+   8.047
+  ],
+  [
+   8.247,
+   10.297
+  ],
+  [
+   10.497,
+   12.571
+  ],
+  [
+   12.771,
+   16.725
+  ],
+  [
+   16.925,
+   18.899
+  ],
+  [
+   19.099,
+   22.399
+  ],
+  [
+   22.599,
+   24.616
+  ],
+  [
+   24.816,
+   27.067
+  ],
+  [
+   27.267,
+   31.089
+  ],
+  [
+   31.289,
+   33.955
+  ],
+  [
+   34.155,
+   35.772
+  ],
+  [
+   35.972,
+   38.372
+  ],
+  [
+   38.572,
+   40.184
+  ],
+  [
+   40.384,
+   44.098
+  ]
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 560,
+     "segs": [
+      [
+       "ONLY PAY ME",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 700,
+     "segs": [
+      [
+       "IF THE JOB",
+       "dark"
+      ]
+     ],
+     "size": 104,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 850,
+     "segs": [
+      [
+       "CLOSES",
+       "r"
+      ]
+     ],
+     "size": 140,
+     "dt": 0.9
+    },
+    {
+     "type": "chip",
+     "at": 1,
+     "y": 1150,
+     "text": "Bad deal?",
+     "fill": "dark",
+     "color": "y",
+     "size": 60,
+     "dt": 0
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "text",
+     "at": 2,
+     "y": 420,
+     "segs": [
+      [
+       "22 · ",
+       "w"
+      ],
+      [
+       "INTROVERT",
+       "y"
+      ]
+     ],
+     "size": 84,
+     "dt": 0
+    },
+    {
+     "type": "crossphone",
+     "at": 2,
+     "y": 620,
+     "dt": 0.8
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 1150,
+     "segs": [
+      [
+       "WHY GIVE UP",
+       "w"
+      ]
+     ],
+     "size": 88,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 3,
+     "y": 1270,
+     "segs": [
+      [
+       "THE LEVERAGE?",
+       "y"
+      ]
+     ],
+     "size": 88,
+     "dt": 0.4
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "at": 4,
+     "y": 420,
+     "segs": [
+      [
+       "THE HARD PART?",
+       "y"
+      ]
+     ],
+     "size": 84,
+     "dt": 0
+    },
+    {
+     "type": "steps",
+     "at": 4,
+     "y": 600,
+     "items": [
+      {
+       "text": "Getting a yes",
+       "at": 4,
+       "dt": 0.0
+      }
+     ],
+     "strike_at": 5,
+     "strike_dt": 0
+    },
+    {
+     "type": "text",
+     "at": 5,
+     "y": 1050,
+     "segs": [
+      [
+       "PAY ONLY IF IT CLOSES",
+       "g"
+      ]
+     ],
+     "size": 70,
+     "dt": 0.1
+    },
+    {
+     "type": "text",
+     "at": 5,
+     "y": 1160,
+     "segs": [
+      [
+       "= BARELY ANYTHING TO PITCH",
+       "w"
+      ]
+     ],
+     "size": 58,
+     "dt": 0.9
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "text",
+     "at": 6,
+     "y": 400,
+     "segs": [
+      [
+       "NO SALES CALL. ",
+       "w"
+      ],
+      [
+       "JUST A MESSAGE.",
+       "y"
+      ]
+     ],
+     "size": 58,
+     "dt": 0
+    },
+    {
+     "type": "chat",
+     "at": 6,
+     "y": 540,
+     "dt": -0.1,
+     "name": "Roofer (example)",
+     "sub": "Smalltown",
+     "messages": [
+      "I send you homeowners asking\nfor a roof quote in Smalltown.\nYou only pay if the job closes."
+     ]
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "text",
+     "at": 7,
+     "y": 330,
+     "segs": [
+      [
+       "HOMEOWNER FINDS ",
+       "w"
+      ],
+      [
+       "YOU FIRST",
+       "y"
+      ]
+     ],
+     "size": 62,
+     "dt": 0
+    },
+    {
+     "type": "google_phone",
+     "at": 7,
+     "y": 460,
+     "dt": 0.1,
+     "query": "roof repair smalltown"
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "text",
+     "at": 8,
+     "y": 460,
+     "segs": [
+      [
+       "FIRST LEAD",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 8,
+     "y": 610,
+     "segs": [
+      [
+       "1–3 MONTHS",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.4
+    },
+    {
+     "type": "calendar",
+     "at": 8,
+     "y": 880,
+     "dt": 0.8,
+     "labels": [
+      "M1",
+      "M2",
+      "M3"
+     ]
+    },
+    {
+     "type": "text",
+     "at": 9,
+     "y": 1450,
+     "segs": [
+      [
+       "PAGES NOBODY VISITS",
+       "r"
+      ]
+     ],
+     "size": 70,
+     "dt": 0
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 330,
+     "segs": [
+      [
+       "A LEAD COMES IN...",
+       "w"
+      ]
+     ],
+     "size": 64,
+     "dt": 0
+    },
+    {
+     "type": "form",
+     "at": 10,
+     "y": 420,
+     "dt": -0.1,
+     "title": "Get a free roof quote",
+     "fields": [
+      [
+       "Name",
+       "J. ••••••"
+      ],
+      [
+       "Phone",
+       "(•••) •••-••••"
+      ],
+      [
+       "What's going on?",
+       "Leak over the kitchen"
+      ]
+     ],
+     "notif": [
+      "New lead!",
+      "Roof repair · Smalltown (example)"
+     ]
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 480,
+     "segs": [
+      [
+       "JOB DOESN'T CLOSE?",
+       "w"
+      ]
+     ],
+     "size": 80,
+     "dt": 0
+    },
+    {
+     "type": "bignum",
+     "at": 11,
+     "y": 800,
+     "text": "$0",
+     "size": 300,
+     "color": "r",
+     "dt": 0.4
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 1150,
+     "segs": [
+      [
+       "THE DOWNSIDE?",
+       "grey"
+      ]
+     ],
+     "size": 70,
+     "dt": 1.4
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "elements": [
+    {
+     "type": "text",
+     "at": 12,
+     "y": 420,
+     "segs": [
+      [
+       "THAT'S WHY",
+       "w"
+      ]
+     ],
+     "size": 100,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 560,
+     "segs": [
+      [
+       "IT WORKS",
+       "g"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3
+    },
+    {
+     "type": "checklist",
+     "at": 13,
+     "y": 800,
+     "items": [
+      {
+       "text": "Contractor: no upfront trust",
+       "ok": true,
+       "at": 13,
+       "dt": 0
+      },
+      {
+       "text": "Me: no selling",
+       "ok": true,
+       "at": 14,
+       "dt": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": 15,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 15,
+     "y": 520,
+     "segs": [
+      [
+       "EP. 39",
+       "dark"
+      ]
+     ],
+     "size": 140,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 720,
+     "segs": [
+      [
+       "PICKING A TOWN",
+       "dark"
+      ]
+     ],
+     "size": 90,
+     "dt": 0.6
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 850,
+     "segs": [
+      [
+       "WHERE THE WAIT",
+       "dark"
+      ]
+     ],
+     "size": 90,
+     "dt": 1.2
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 980,
+     "segs": [
+      [
+       "IS SHORTER",
+       "r"
+      ]
+     ],
+     "size": 100,
+     "dt": 1.8
+    }
+   ]
+  }
+ ]
+}
