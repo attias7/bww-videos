@@ -8,10 +8,15 @@ Nothing fake, no mockups. The form was typed into but never sent.
 ## Caption
 This isn't a contractor's website. Nobody behind it owns a hammer.
 It's a rank & rent site: it ranks for "kitchen remodeling Reno", the leads go to a real remodeler, and they pay rent for it.
-Honest part: my real one has 1M+ impressions and only 609 clicks. Ranking is slow. Results vary.
+One of mine has 1M+ impressions on Google. Another has 235K. Now picture yours.
 Comment a niche + a city 👇 I'll build it on camera.
 
 #rankandrent #localseo #sidehustle #onlinebusiness #seo #leadgeneration #boringbusiness #buildinpublic
+
+## Version b (USE THIS ONE): real01b_not_a_contractors_website.mp4
+Same Reel with the dream ending: 1.04M impressions -> "And this one? Another 235,000" (Site 2 card, also public on settorank.com)
+-> "Now picture yours" -> comment CTA. No clicks / position numbers shown. Voice tail 83 credits.
+Rebuild: VER=b python3 compose.py
 
 ## Before posting
 - [ ] "I've built fifty of these": true.

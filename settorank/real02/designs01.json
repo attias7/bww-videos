@@ -1,0 +1,183 @@
+{
+ "voice": "../voices/designs01.mp3",
+ "words": "designs01_words.json",
+ "shots": "designs01_shots.json",
+ "tempo": 1.1,
+ "out": "../out/designs01_same_city_8_websites.mp4",
+ "caption_y": 1480,
+ "flip": 6.32,
+ "timeline": [
+  {
+   "t0": 0,
+   "t1": 6.32,
+   "type": "grid",
+   "clips": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8"
+   ],
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "t0": 6.32,
+   "t1": 7.04,
+   "type": "clip",
+   "clip": "D1"
+  },
+  {
+   "t0": 7.04,
+   "t1": 7.76,
+   "type": "clip",
+   "clip": "D2"
+  },
+  {
+   "t0": 7.76,
+   "t1": 8.56,
+   "type": "clip",
+   "clip": "D3"
+  },
+  {
+   "t0": 8.56,
+   "t1": 9.28,
+   "type": "clip",
+   "clip": "D4"
+  },
+  {
+   "t0": 9.28,
+   "t1": 10.0,
+   "type": "clip",
+   "clip": "D5"
+  },
+  {
+   "t0": 10.0,
+   "t1": 10.72,
+   "type": "clip",
+   "clip": "D6"
+  },
+  {
+   "t0": 10.72,
+   "t1": 11.44,
+   "type": "clip",
+   "clip": "D7"
+  },
+  {
+   "t0": 11.44,
+   "t1": 12.2,
+   "type": "clip",
+   "clip": "D8"
+  },
+  {
+   "t0": 12.2,
+   "t1": 18.0,
+   "type": "grid",
+   "clips": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8"
+   ],
+   "labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  }
+ ],
+ "badges": [
+  [
+   6.32,
+   7.04,
+   "1"
+  ],
+  [
+   7.04,
+   7.76,
+   "2"
+  ],
+  [
+   7.76,
+   8.56,
+   "3"
+  ],
+  [
+   8.56,
+   9.28,
+   "4"
+  ],
+  [
+   9.28,
+   10.0,
+   "5"
+  ],
+  [
+   10.0,
+   10.72,
+   "6"
+  ],
+  [
+   10.72,
+   11.44,
+   "7"
+  ],
+  [
+   11.44,
+   12.2,
+   "8"
+  ]
+ ],
+ "boxes": [
+  [
+   0,
+   6.32,
+   "Same business. Same city.\n8 websites.",
+   190
+  ],
+  [
+   14.85,
+   99,
+   "Comment your number",
+   190
+  ]
+ ],
+ "key": [
+  "EIGHT",
+  "CALL",
+  "ONE",
+  "TWO",
+  "THREE",
+  "FOUR",
+  "FIVE",
+  "SIX",
+  "SEVEN",
+  "SAME",
+  "TOOL",
+  "NUMBER",
+  "WINNER"
+ ],
+ "force": [
+  "websites."
+ ]
+}

@@ -10,10 +10,12 @@ KIT = os.path.join(HERE, "..", "..", "sbr", "kit")
 FONTS = os.path.join(HERE, "..", "..", "kit", "fonts")
 FB = os.path.join(FONTS, "Poppins-Bold.ttf")
 W, H, FPS = 1080, 1920, 30
-spec = json.load(open(os.path.join(HERE, "shots.json")))
+VER = os.environ.get("VER", "")          # "" = original cut, "b" = dream ending (no clicks/position)
+spec = json.load(open(os.path.join(HERE, "shots_b.json" if VER == "b" else "shots.json")))
 TEMPO = spec["tempo"]
-VOICE = os.path.join(HERE, "..", "voices", "real01.mp3")
-OUT = os.path.join(HERE, "..", "out", "real01_not_a_contractors_website.mp4")
+VOICE = os.path.join(HERE, "..", "voices", "real01b.mp3" if VER == "b" else "real01.mp3")
+OUT = os.path.join(HERE, "..", "out", "real01b_not_a_contractors_website.mp4" if VER == "b" else "real01_not_a_contractors_website.mp4")
+CLIPS = {"L": "clips_b"} if VER == "b" else {}
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 
 def S(t): return t / TEMPO           # voice time -> video time
@@ -27,7 +29,7 @@ def eio(x): x = max(0, min(1, x)); return 4 * x ** 3 if x < .5 else 1 - (-2 * x 
 
 # ---------------- timeline ----------------
 shots = [dict(s) for s in spec["shots"]]
-shots.insert([i for i, s in enumerate(shots) if s["id"] == "J"][0] + 1, {"id": "K", "t0": 35.30, "t1": 43.30})
+shots.insert([i for i, s in enumerate(shots) if s["id"] == "J"][0] + 1, {"id": "K", "t0": 35.30, "t1": 41.55 if VER == "b" else 43.30})
 for s in shots: s["a"], s["b"] = S(s["t0"]), S(s["t1"])
 DUR = shots[-1]["b"]
 
@@ -60,36 +62,41 @@ def apply_zoom(img, s, cx, cy):
 # ---------------- GSC proof shot (K) ----------------
 GSC = Image.open(os.path.join(HERE, "gsc1.png")).convert("RGB")
 GW, GH = GSC.size
+GSC2 = Image.open(os.path.join(HERE, "gsc2.png")).convert("RGB")
 # tiles in image px: clicks 0-173, impressions 173-347, position 520-694; tile rows 0-104
 TILES = {"all": (0, 0, GW, GH), "impr": (173, 0, 347, 104), "clicks": (0, 0, 173, 104), "pos": (520, 0, 694, 104)}
+TILES.update({"all2": (0, 0, GSC2.size[0], GSC2.size[1]), "impr2": (174, 0, 347, 102)})
 KKEY = [(35.30, "all"), (35.9, "impr"), (37.55, "impr"), (37.85, "clicks"), (39.6, "clicks"), (39.9, "pos"), (43.3, "pos")]
+if VER == "b":
+    KKEY = [(35.30, "all"), (35.9, "impr"), (37.70, "impr"), (37.701, "all2"), (38.3, "all2"), (38.9, "impr2"), (41.55, "impr2")]
 def gsc_frame(vt):
     # choose target box (interpolate between keyframes)
     def box_of(n):
         x0, y0, x1, y1 = TILES[n]
-        if n == "all": return (x0, y0, x1, y1)
+        if n in ("all", "all2"): return (x0, y0, x1, y1)
         pad = 30; return (x0 - pad, y0 - pad, x1 + pad, y1 + pad * 3)
-    bx = box_of(KKEY[0][1])
+    bx = box_of(KKEY[0][1]); card = KKEY[0][1]
     for (t0, n0), (t1, n1) in zip(KKEY, KKEY[1:]):
         if t0 <= vt <= t1:
-            a, b = box_of(n0), box_of(n1); u = eio((vt - t0) / (t1 - t0)); bx = tuple(a[i] + (b[i] - a[i]) * u for i in range(4)); break
+            a, b = box_of(n0), box_of(n1); u = eio((vt - t0) / (t1 - t0)); bx = tuple(a[i] + (b[i] - a[i]) * u for i in range(4)); card = n1 if u > 0.5 else n0; break
     else:
-        if vt > KKEY[-1][0]: bx = box_of(KKEY[-1][1])
+        if vt > KKEY[-1][0]: bx = box_of(KKEY[-1][1]); card = KKEY[-1][1]
+    src = GSC2 if card.endswith("2") else GSC
     # fit box width into 1000 px, centred at y=820
     bw = bx[2] - bx[0]; sc = 1000 / bw
     img = Image.new("RGB", (W, H), (245, 246, 248))
-    big = GSC.resize((int(GW * sc), int(GH * sc)), Image.BICUBIC)
+    big = src.resize((int(src.size[0] * sc), int(src.size[1] * sc)), Image.BICUBIC)
     cx = (bx[0] + bx[2]) / 2 * sc; cy = (bx[1] + bx[3]) / 2 * sc
     img.paste(big, (int(W / 2 - cx), int(820 - cy)))
     d = ImageDraw.Draw(img)
     d.text((W / 2, 300), "Google Search Console", font=font(54), fill=(60, 64, 67), anchor="mm")
-    d.text((W / 2, 370), "one of my real rank & rent sites", font=font(40), fill=(120, 124, 130), anchor="mm")
+    d.text((W / 2, 370), "my second rank & rent site" if src is GSC2 else "one of my real rank & rent sites", font=font(40), fill=(120, 124, 130), anchor="mm")
     return img
 
 # ---------------- captions ----------------
-words = json.load(open(os.path.join(HERE, "words.json")))
+words = json.load(open(os.path.join(HERE, "words_b.json" if VER == "b" else "words.json")))
 words = [[w, S(a), S(b)] for w, a, b in words if w]
-words[[i for i, w in enumerate(words) if w[0] == "600"][0]][0] = "600"
+
 FORCE = {"called", "city", "it", "remodeler"}   # break after these words
 HOLD = {"rank", "and", "its", "own", "for", "cost", "600", "of", "the"}   # never break after these
 chunks, cur = [], []
@@ -138,9 +145,10 @@ BOXES = [  # (voice a, voice b, text, y)
     (0.0, 4.24, "This isn't a contractor's\nwebsite.", 1075),
     (25.52, 28.26, "Lead  >  real local remodeler", 330),
     (28.26, 30.0, "Remodeler pays rent\nfor the site", 330),
+] + ([(43.55, 99, "Comment a niche + a city", 330)] if VER == "b" else [
     (40.8, 43.3, "Average position: page 4", 1110),
     (43.36, 99, "Comment a niche + a city", 330),
-]
+])
 
 # ---------------- render ----------------
 def reader(path):
@@ -164,7 +172,7 @@ for i in range(N):
     s = shots[si]
     if s["id"] == "K": img = gsc_frame(vt)
     else:
-        if s["id"] not in readers: readers[s["id"]] = reader(os.path.join(HERE, "clips", s["id"] + ".mp4"))
+        if s["id"] not in readers: readers[s["id"]] = reader(os.path.join(HERE, CLIPS.get(s["id"], "clips"), s["id"] + ".mp4"))
         img = next(readers[s["id"]]).copy()
         sc, cx, cy = zoom_at(s["id"], vt)
         since = t - s["a"]

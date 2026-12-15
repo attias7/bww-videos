@@ -1,0 +1,132 @@
+{
+ "voice": "../voices/spot01.mp3",
+ "words": "spot01_words.json",
+ "shots": "spot01_shots.json",
+ "tempo": 1.1,
+ "out": "../out/spot01_which_page_was_ai.mp4",
+ "caption_y": 1530,
+ "flip": 7.6,
+ "timeline": [
+  {
+   "t0": 0,
+   "t1": 10.0,
+   "type": "split",
+   "clips": [
+    "A",
+    "B"
+   ],
+   "labels": [
+    "A",
+    "B"
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 16.8,
+   "type": "clip",
+   "clip": "B",
+   "zoom": [
+    [
+     10.0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     16.8,
+     1.08,
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "t0": 16.8,
+   "t1": 19.3,
+   "type": "clip",
+   "clip": "A",
+   "zoom": [
+    [
+     16.8,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     19.3,
+     1.08,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "t0": 19.3,
+   "t1": 26.2,
+   "type": "split",
+   "clips": [
+    "A",
+    "B"
+   ],
+   "labels": [
+    "A",
+    "B"
+   ]
+  }
+ ],
+ "boxes": [
+  [
+   0,
+   6.9,
+   "One was written by AI.\nWhich one?",
+   230
+  ],
+  [
+   7.5,
+   10.0,
+   "Trick question:\nboth were AI",
+   230
+  ],
+  [
+   16.8,
+   19.3,
+   "Swap \"Sparks\" for any city.\nNothing changes.",
+   330
+  ],
+  [
+   23.4,
+   99,
+   "Comment A or B",
+   230
+  ]
+ ],
+ "key": [
+  "AI.",
+  "AI",
+  "BOTH",
+  "TOWN",
+  "CENSUS",
+  "PERMIT",
+  "PRICES",
+  "ANY",
+  "NOTHING",
+  "HONEST"
+ ],
+ "force": [
+  "one?",
+  "in."
+ ],
+ "hold": [
+  "a",
+  "the",
+  "and",
+  "of",
+  "to",
+  "for",
+  "your",
+  "or",
+  "A",
+  "be",
+  "Be"
+ ]
+}

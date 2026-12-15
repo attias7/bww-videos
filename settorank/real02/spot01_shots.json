@@ -1,0 +1,87 @@
+{
+ "tempo": 1.1,
+ "fps": 30,
+ "base": "https://settorank.com",
+ "shots": [
+  {
+   "id": "A",
+   "t0": 0,
+   "t1": 26.2,
+   "url": "file:///home/user/bww-videos/settorank/real02/pageA.html",
+   "path": [
+    [
+     0,
+     0
+    ],
+    [
+     6.9,
+     200
+    ],
+    [
+     16.8,
+     200
+    ],
+    [
+     19.3,
+     1500
+    ],
+    [
+     26.2,
+     1700
+    ]
+   ]
+  },
+  {
+   "id": "B",
+   "t0": 0,
+   "t1": 26.2,
+   "url": "/showcase-photo/service-areas/sparks/",
+   "path": [
+    [
+     0,
+     0
+    ],
+    [
+     6.9,
+     180
+    ],
+    [
+     10.3,
+     180
+    ],
+    [
+     11.1,
+     "text=Working in Sparks@-140"
+    ],
+    [
+     12.6,
+     "text=Working in Sparks@-140"
+    ],
+    [
+     13.1,
+     "text=Sparks homes at a glance@-100"
+    ],
+    [
+     14.0,
+     "text=Sparks homes at a glance@-100"
+    ],
+    [
+     14.5,
+     "text=Sparks factors that affect your kitchen@-100"
+    ],
+    [
+     19.0,
+     "text=Sparks factors that affect your kitchen@-100"
+    ],
+    [
+     20.2,
+     "text=Sparks homes at a glance@-100"
+    ],
+    [
+     26.2,
+     "text=Sparks homes at a glance@-100"
+    ]
+   ]
+  }
+ ]
+}

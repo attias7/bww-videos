@@ -1,0 +1,88 @@
+{
+ "voice": "../voices/scroll01.mp3",
+ "words": "scroll01_words.json",
+ "shots": "scroll01_shots.json",
+ "tempo": 1.1,
+ "out": "../out/scroll01_basement_builds_as_you_scroll.mp4",
+ "caption_y": 600,
+ "flip": 12.2,
+ "timeline": [
+  {
+   "t0": 0,
+   "t1": 20.9,
+   "type": "clip",
+   "clip": "S",
+   "punch": false,
+   "zoom": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     4.9,
+     1.06,
+     0.5,
+     0.5
+    ],
+    [
+     5.3,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ],
+ "boxes": [
+  [
+   0,
+   4.9,
+   "Watch this website\nwhen you scroll",
+   330
+  ],
+  [
+   19.6,
+   99,
+   "Comment SCROLL",
+   330
+  ]
+ ],
+ "taps": [
+  [
+   16.96,
+   305,
+   1475
+  ]
+ ],
+ "key": [
+  "WEIRD",
+  "SCROLL",
+  "FRAMED",
+  "WIRED",
+  "CLOSED",
+  "FLOORS",
+  "READY",
+  "LIVE",
+  "FREE",
+  "ESTIMATE",
+  "NICHE",
+  "FINISHED"
+ ],
+ "force": [
+  "website...",
+  "call..."
+ ],
+ "hold": [
+  "a",
+  "the",
+  "and",
+  "of",
+  "to",
+  "for",
+  "your",
+  "live",
+  "is"
+ ]
+}
