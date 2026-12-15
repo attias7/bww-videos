@@ -344,11 +344,35 @@ def el_versus(d, img, t, st, e):
             d.text((x, y + 50), txt, font=f, fill=mix(BG, COL["w"], ease_out(q)), anchor="mm")
         d.line((W // 2, y, W // 2, y + 100), fill=EDGE, width=3)
 
+def el_ringing(d, img, t, st, e):
+    """Incoming call that keeps ringing (shakes + pulse rings). keys: y, name, sub."""
+    p = prog(t, st, 0.3)
+    if p <= 0: return
+    s = ease_back(p); shake = math.sin(t * 40) * 6 if int(t * 2) % 2 == 0 else 0
+    pw, ph = 420 * s, 640 * s; px, py = W / 2 - pw / 2 + shake, e["y"]
+    for k in range(3):
+        ph_ = ((t - st) * 1.4 + k / 3) % 1; r = 230 + ph_ * 220
+        d.ellipse((W / 2 - r, py + ph / 2 - r, W / 2 + r, py + ph / 2 + r), outline=mix(BG, COL["g"], (1 - ph_) * 0.8), width=6)
+    rrect(d, (px, py, px + pw, py + ph), int(60 * s), fill=(28, 30, 38), outline=(60, 63, 75), width=6)
+    if s < 0.8: return
+    cx = px + pw / 2
+    d.text((cx, py + 110), "Incoming call", font=font(FM, 34), fill=COL["grey"], anchor="mm")
+    d.text((cx, py + 175), e.get("name", "Homeowner"), font=font(FB, 46), fill=COL["w"], anchor="mm")
+    d.text((cx, py + 230), e.get("sub", "via your website"), font=font(FM, 32), fill=COL["g"], anchor="mm")
+    d.ellipse((cx - 70, py + 290, cx + 70, py + 430), fill=(50, 53, 64))
+    d.text((cx, py + 360), "?", font=font(FB, 70), fill=COL["w"], anchor="mm")
+    by = py + 540
+    d.ellipse((cx - 150, by - 50, cx - 50, by + 50), fill=COL["r"])
+    d.line((cx - 118, by - 18, cx - 82, by + 18), fill=COL["w"], width=8); d.line((cx - 118, by + 18, cx - 82, by - 18), fill=COL["w"], width=8)
+    pulse = 1 + 0.12 * math.sin(t * 10)
+    d.ellipse((cx + 100 - 50 * pulse, by - 50 * pulse, cx + 100 + 50 * pulse, by + 50 * pulse), fill=COL["g"])
+    d.arc((cx + 75, by - 25, cx + 125, by + 25), 200, 340, fill=COL["w"], width=8)
+
 ELEMENTS = {"text": el_text, "chip": el_chip, "bignum": el_bignum, "search": el_search, "arrow": el_arrow,
             "crossphone": el_crossphone, "phone_call": el_phone_call, "steps": el_steps, "battery": el_battery,
             "browser": el_browser, "mappin": el_mappin, "flow": el_flow, "google_phone": el_google_phone,
             "results": el_results, "form": el_form, "chat": el_chat, "cards": el_cards, "calendar": el_calendar,
-            "shield": el_shield, "checklist": el_checklist, "versus": el_versus}
+            "shield": el_shield, "ringing": el_ringing, "checklist": el_checklist, "versus": el_versus}
 
 # ------------------------------------------------------------------ timing
 def run(cmd): return subprocess.run(cmd, shell=True, capture_output=True, text=True)
