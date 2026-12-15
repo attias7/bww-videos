@@ -349,10 +349,10 @@ def el_ringing(d, img, t, st, e):
     p = prog(t, st, 0.3)
     if p <= 0: return
     s = ease_back(p); shake = math.sin(t * 40) * 6 if int(t * 2) % 2 == 0 else 0
-    pw, ph = 420 * s, 640 * s; px, py = W / 2 - pw / 2 + shake, e["y"]
+    pw, ph = 420 * s, 640 * s; CX = e.get("x", W / 2); px, py = CX - pw / 2 + shake, e["y"]
     for k in range(3):
         ph_ = ((t - st) * 1.4 + k / 3) % 1; r = 230 + ph_ * 220
-        d.ellipse((W / 2 - r, py + ph / 2 - r, W / 2 + r, py + ph / 2 + r), outline=mix(BG, COL["g"], (1 - ph_) * 0.8), width=6)
+        d.ellipse((CX - r, py + ph / 2 - r, CX + r, py + ph / 2 + r), outline=mix(BG, COL["g"], (1 - ph_) * 0.8), width=6)
     rrect(d, (px, py, px + pw, py + ph), int(60 * s), fill=(28, 30, 38), outline=(60, 63, 75), width=6)
     if s < 0.8: return
     cx = px + pw / 2
@@ -368,11 +368,42 @@ def el_ringing(d, img, t, st, e):
     d.ellipse((cx + 100 - 50 * pulse, by - 50 * pulse, cx + 100 + 50 * pulse, by + 50 * pulse), fill=COL["g"])
     d.arc((cx + 75, by - 25, cx + 125, by + 25), 200, 340, fill=COL["w"], width=8)
 
+_HOST = {}
+def el_host(d, img, t, st, e):
+    """Mascot PNG (RGBA cut-out). keys: src (relative to job), x (centre), y (feet baseline), h (height px),
+    pop (true: bounce in), flip, sign {text, color, box:[x0,y0,x1,y1] as 0-1 fractions of the PNG}, size."""
+    key = (e["_src"], e.get("h", 700), e.get("flip", False))
+    if key not in _HOST:
+        im = Image.open(e["_src"]).convert("RGBA"); k = e.get("h", 700) / im.height
+        im = im.resize((max(1, int(im.width * k)), e.get("h", 700)), Image.LANCZOS)
+        if e.get("flip"): im = im.transpose(Image.FLIP_LEFT_RIGHT)
+        sg = e.get("sign")
+        if sg:
+            dd = ImageDraw.Draw(im); bx = [sg["box"][0] * im.width, sg["box"][1] * im.height, sg["box"][2] * im.width, sg["box"][3] * im.height]
+            lines = sg["text"].split("\n"); sz = sg.get("size", 60)
+            f = font(FB, sz)
+            while max(dd.textlength(l, font=f) for l in lines) > (bx[2] - bx[0]) * 0.86 or sz * 1.15 * len(lines) > (bx[3] - bx[1]) * 0.86:
+                sz -= 2; f = font(FB, sz)
+            cy = (bx[1] + bx[3]) / 2 - (len(lines) - 1) * sz * 0.575
+            for j, l in enumerate(lines):
+                dd.text(((bx[0] + bx[2]) / 2, cy + j * sz * 1.15), l, font=f, fill=C(sg.get("color", "dark")), anchor="mm")
+        _HOST[key] = im
+    im = _HOST[key]
+    p = prog(t, st, 0.35) if e.get("pop", True) else 1.0
+    if p <= 0: return
+    s = ease_back(p) if e.get("pop", True) else 1.0
+    bob = math.sin((t - st) * 3.2) * 6
+    sq = 1 + 0.015 * math.sin((t - st) * 6.4)
+    w2, h2 = max(1, int(im.width * s / sq ** 0.5)), max(1, int(im.height * s * sq))
+    im2 = im if (w2, h2) == im.size else im.resize((w2, h2), Image.BILINEAR)
+    x = int(e.get("x", W // 2) - w2 / 2); y = int(e.get("y", 1880) - h2 + bob)
+    img.paste(im2, (x, y), im2)
+
 ELEMENTS = {"text": el_text, "chip": el_chip, "bignum": el_bignum, "search": el_search, "arrow": el_arrow,
             "crossphone": el_crossphone, "phone_call": el_phone_call, "steps": el_steps, "battery": el_battery,
             "browser": el_browser, "mappin": el_mappin, "flow": el_flow, "google_phone": el_google_phone,
             "results": el_results, "form": el_form, "chat": el_chat, "cards": el_cards, "calendar": el_calendar,
-            "shield": el_shield, "ringing": el_ringing, "checklist": el_checklist, "versus": el_versus}
+            "shield": el_shield, "ringing": el_ringing, "host": el_host, "checklist": el_checklist, "versus": el_versus}
 
 # ------------------------------------------------------------------ timing
 def run(cmd): return subprocess.run(cmd, shell=True, capture_output=True, text=True)
@@ -455,6 +486,7 @@ def main(jobpath):
                     if isinstance(it, dict): it["_t"] = T(it) if "at" in it else e["_st"] + it.get("dt", 0)
             if "decline_at" in e: e["_decline"] = starts[e["decline_at"]] + e.get("decline_dt", 0.3)
             if e.get("type") == "phone_call" and "_decline" not in e: e["_decline"] = e["_st"] + 2.0
+            if "src" in e: e["_src"] = e["src"] if os.path.isabs(e["src"]) else os.path.join(jdir, e["src"])
             if "strike_at" in e: e["_strike"] = starts[e["strike_at"]] + e.get("strike_dt", 0.2)
     cuts = [sc["_s"] for sc in scenes[1:]]
     flash = [sc["_s"] for sc in scenes if sc.get("bg") == "yellow"]

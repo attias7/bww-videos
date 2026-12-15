@@ -1,0 +1,806 @@
+{
+ "episode": "viral01m",
+ "series": "REAL SITES \u00b7 BUILT IN PUBLIC",
+ "hook": "Plumbers will pay you every month for this.",
+ "accent": [
+  64,
+  200,
+  255
+ ],
+ "voice": "../voices/viral01.mp3",
+ "atempo": 1.1,
+ "out": "../out/viral01m_plumbers_pay_rent_mascot.mp4",
+ "lines": [
+  "Plumbers will pay you every month for this.",
+  "Not a course. Not an app.",
+  "Two a.m. A pipe bursts in some small town.",
+  "The homeowner googles emergency plumber.",
+  "So who gets the call?",
+  "You'd think the biggest plumber in town.",
+  "Nope. Whoever shows up first on Google.",
+  "Sometimes that's a small site, built by someone who isn't a plumber.",
+  "The calls go to a real local plumber,",
+  "who pays the site owner every month.",
+  "It's called rank and rent.",
+  "But here's the part nobody posts.",
+  "I've built fifty of these sites.",
+  "I thought building them was the hard part.",
+  "Wrong. Google takes months to trust a new site.",
+  "Then Google's spam update hit some of my pages.",
+  "So why keep going?",
+  "Because one of them, in Reno, sends a contractor five to seven leads a month.",
+  "Next: a wheel picks a random town, and I build one live."
+ ],
+ "scenes": [
+  {
+   "from": 0,
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "y": 330,
+     "segs": [
+      [
+       "PLUMBERS WILL PAY YOU",
+       "w"
+      ]
+     ],
+     "size": 78,
+     "dt": -0.3
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 450,
+     "segs": [
+      [
+       "EVERY MONTH",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": -0.1
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "y": 575,
+     "segs": [
+      [
+       "FOR THIS.",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.15
+    },
+    {
+     "type": "ringing",
+     "at": 0,
+     "y": 760,
+     "name": "Homeowner",
+     "sub": "from your website",
+     "x": 660
+    },
+    {
+     "type": "host",
+     "at": 0,
+     "src": "../mascot/poses/point.png",
+     "x": 250,
+     "y": 1900,
+     "h": 600,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 1,
+   "elements": [
+    {
+     "type": "checklist",
+     "at": 1,
+     "y": 560,
+     "items": [
+      {
+       "text": "A course",
+       "ok": false,
+       "at": 1,
+       "dt": 0
+      },
+      {
+       "text": "An app",
+       "ok": false,
+       "at": 1,
+       "dt": 0.7
+      }
+     ]
+    },
+    {
+     "type": "host",
+     "at": 1,
+     "src": "../mascot/poses/thinking.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 2,
+   "elements": [
+    {
+     "type": "bignum",
+     "at": 2,
+     "y": 620,
+     "text": "2:00 AM",
+     "size": 200,
+     "color": "w"
+    },
+    {
+     "type": "text",
+     "at": 2,
+     "y": 860,
+     "segs": [
+      [
+       "PIPE BURST.",
+       "b"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.8
+    },
+    {
+     "type": "text",
+     "at": 2,
+     "y": 1010,
+     "segs": [
+      [
+       "SMALL TOWN.",
+       "grey"
+      ]
+     ],
+     "size": 80,
+     "dt": 1.2
+    },
+    {
+     "type": "host",
+     "at": 2,
+     "src": "../mascot/poses/shocked.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 3,
+   "elements": [
+    {
+     "type": "google_phone",
+     "at": 3,
+     "y": 380,
+     "query": "emergency plumber near me"
+    }
+   ]
+  },
+  {
+   "from": 4,
+   "elements": [
+    {
+     "type": "text",
+     "at": 4,
+     "y": 640,
+     "segs": [
+      [
+       "SO WHO GETS",
+       "w"
+      ]
+     ],
+     "size": 104,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 4,
+     "y": 800,
+     "segs": [
+      [
+       "THE CALL?",
+       "y"
+      ]
+     ],
+     "size": 140,
+     "dt": 0.3
+    },
+    {
+     "type": "host",
+     "at": 4,
+     "src": "../mascot/poses/thinking.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 5,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 5,
+     "y": 600,
+     "text": "The biggest plumber in town?",
+     "fill": "w",
+     "color": "dark",
+     "size": 56,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 5,
+     "y": 820,
+     "segs": [
+      [
+       "(that's what I thought)",
+       "grey"
+      ]
+     ],
+     "size": 56,
+     "dt": 0.6
+    },
+    {
+     "type": "host",
+     "at": 5,
+     "src": "../mascot/poses/thinking.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": false
+    }
+   ]
+  },
+  {
+   "from": 6,
+   "elements": [
+    {
+     "type": "results",
+     "at": 6,
+     "y": 330,
+     "query": "emergency plumber near me",
+     "mine": 0,
+     "label": "#1",
+     "items": [
+      [
+       "smalltown-emergencyplumber.com",
+       "24/7 Emergency Plumber",
+       "Smalltown \u00b7 Call now"
+      ],
+      [
+       "angi.com",
+       "Top 10 Plumbers Near You",
+       "Directory"
+      ],
+      [
+       "yelp.com",
+       "Best Plumbers in Smalltown",
+       "Directory"
+      ],
+      [
+       "facebook.com",
+       "Joe's Plumbing",
+       "Facebook page"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "from": 7,
+   "elements": [
+    {
+     "type": "browser",
+     "at": 7,
+     "y": 360,
+     "url": "smalltown-emergencyplumber.com",
+     "title": "Emergency Plumber",
+     "button": "Call now"
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 1350,
+     "segs": [
+      [
+       "BUILT BY SOMEONE",
+       "w"
+      ]
+     ],
+     "size": 70,
+     "dt": 0.8
+    },
+    {
+     "type": "text",
+     "at": 7,
+     "y": 1450,
+     "segs": [
+      [
+       "WHO ISN'T A PLUMBER.",
+       "y"
+      ]
+     ],
+     "size": 70,
+     "dt": 1.2
+    }
+   ]
+  },
+  {
+   "from": 8,
+   "elements": [
+    {
+     "type": "flow",
+     "at": 8,
+     "y": 420,
+     "gap": 260,
+     "nodes": [
+      {
+       "label": "The website",
+       "color": "w",
+       "at": 8,
+       "dt": 0
+      },
+      {
+       "label": "Real local plumber",
+       "color": "b",
+       "at": 8,
+       "dt": 0.8
+      },
+      {
+       "label": "Pays the site owner monthly",
+       "color": "g",
+       "at": 9,
+       "dt": 0
+      }
+     ]
+    },
+    {
+     "type": "host",
+     "at": 9,
+     "src": "../mascot/poses/thumbsup.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 10,
+   "bg": "yellow",
+   "elements": [
+    {
+     "type": "text",
+     "at": 10,
+     "y": 640,
+     "segs": [
+      [
+       "IT'S CALLED",
+       "dark"
+      ]
+     ],
+     "size": 100,
+     "dt": -0.2
+    },
+    {
+     "type": "text",
+     "at": 10,
+     "y": 800,
+     "segs": [
+      [
+       "RANK & RENT.",
+       "w"
+      ]
+     ],
+     "size": 140,
+     "dt": 0.2
+    },
+    {
+     "type": "host",
+     "at": 10,
+     "src": "../mascot/poses/sign.png",
+     "x": 540,
+     "y": 1890,
+     "h": 880,
+     "pop": true,
+     "sign": {
+      "text": "RANK\n& RENT",
+      "color": "dark",
+      "box": [
+       0.03,
+       0.43,
+       0.97,
+       0.665
+      ],
+      "size": 80
+     }
+    }
+   ]
+  },
+  {
+   "from": 11,
+   "elements": [
+    {
+     "type": "text",
+     "at": 11,
+     "y": 640,
+     "segs": [
+      [
+       "THE PART",
+       "w"
+      ]
+     ],
+     "size": 110,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 11,
+     "y": 800,
+     "segs": [
+      [
+       "NOBODY POSTS.",
+       "r"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.3
+    },
+    {
+     "type": "host",
+     "at": 11,
+     "src": "../mascot/poses/point.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 12,
+   "elements": [
+    {
+     "type": "bignum",
+     "at": 12,
+     "y": 680,
+     "text": "50",
+     "size": 360,
+     "color": "y"
+    },
+    {
+     "type": "text",
+     "at": 12,
+     "y": 950,
+     "segs": [
+      [
+       "SITES BUILT.",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.4
+    },
+    {
+     "type": "host",
+     "at": 12,
+     "src": "../mascot/poses/thumbsup.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 13,
+   "elements": [
+    {
+     "type": "text",
+     "at": 13,
+     "y": 600,
+     "segs": [
+      [
+       "THE HARD PART:",
+       "w"
+      ]
+     ],
+     "size": 88,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 13,
+     "y": 740,
+     "segs": [
+      [
+       "BUILDING IT?",
+       "grey"
+      ]
+     ],
+     "size": 110,
+     "dt": 0.4
+    },
+    {
+     "type": "host",
+     "at": 13,
+     "src": "../mascot/poses/thinking.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 14,
+   "elements": [
+    {
+     "type": "text",
+     "at": 14,
+     "y": 470,
+     "segs": [
+      [
+       "WRONG.",
+       "r"
+      ]
+     ],
+     "size": 150,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 14,
+     "y": 640,
+     "segs": [
+      [
+       "GOOGLE TAKES",
+       "w"
+      ]
+     ],
+     "size": 84,
+     "dt": 0.6
+    },
+    {
+     "type": "text",
+     "at": 14,
+     "y": 750,
+     "segs": [
+      [
+       "MONTHS.",
+       "y"
+      ]
+     ],
+     "size": 120,
+     "dt": 0.9
+    },
+    {
+     "type": "calendar",
+     "at": 14,
+     "y": 1060,
+     "labels": [
+      "M1",
+      "M2",
+      "M3"
+     ],
+     "dt": 1.2
+    },
+    {
+     "type": "host",
+     "at": 14,
+     "src": "../mascot/poses/shocked.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 15,
+   "elements": [
+    {
+     "type": "chip",
+     "at": 15,
+     "y": 560,
+     "text": "GOOGLE SPAM UPDATE",
+     "fill": "r",
+     "color": "w",
+     "size": 60,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 780,
+     "segs": [
+      [
+       "SOME OF MY PAGES:",
+       "w"
+      ]
+     ],
+     "size": 80,
+     "dt": 0.5
+    },
+    {
+     "type": "text",
+     "at": 15,
+     "y": 930,
+     "segs": [
+      [
+       "GONE.",
+       "r"
+      ]
+     ],
+     "size": 150,
+     "dt": 1.0
+    },
+    {
+     "type": "host",
+     "at": 15,
+     "src": "../mascot/poses/shocked.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": false
+    }
+   ]
+  },
+  {
+   "from": 16,
+   "elements": [
+    {
+     "type": "text",
+     "at": 16,
+     "y": 640,
+     "segs": [
+      [
+       "SO WHY",
+       "w"
+      ]
+     ],
+     "size": 120,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 16,
+     "y": 800,
+     "segs": [
+      [
+       "KEEP GOING?",
+       "y"
+      ]
+     ],
+     "size": 130,
+     "dt": 0.2
+    },
+    {
+     "type": "host",
+     "at": 16,
+     "src": "../mascot/poses/thinking.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 17,
+   "elements": [
+    {
+     "type": "cards",
+     "at": 17,
+     "y": 520,
+     "items": [
+      {
+       "head": "ONE SITE \u00b7 RENO",
+       "big": "5\u20137",
+       "sub": "leads a month to a contractor",
+       "color": "g",
+       "at": 17,
+       "dt": 0.4
+      }
+     ]
+    },
+    {
+     "type": "host",
+     "at": 17,
+     "src": "../mascot/poses/thumbsup.png",
+     "x": 250,
+     "y": 1890,
+     "h": 560,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "from": 18,
+   "elements": [
+    {
+     "type": "text",
+     "at": 18,
+     "y": 480,
+     "segs": [
+      [
+       "NEXT:",
+       "y"
+      ]
+     ],
+     "size": 100,
+     "dt": 0
+    },
+    {
+     "type": "text",
+     "at": 18,
+     "y": 640,
+     "segs": [
+      [
+       "A WHEEL PICKS",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.3
+    },
+    {
+     "type": "text",
+     "at": 18,
+     "y": 770,
+     "segs": [
+      [
+       "A RANDOM TOWN.",
+       "w"
+      ]
+     ],
+     "size": 96,
+     "dt": 0.6
+    },
+    {
+     "type": "text",
+     "at": 18,
+     "y": 960,
+     "segs": [
+      [
+       "I BUILD IT LIVE.",
+       "g"
+      ]
+     ],
+     "size": 100,
+     "dt": 1.6
+    },
+    {
+     "type": "chip",
+     "at": 18,
+     "y": 1200,
+     "text": "Follow so you see if it gets a call",
+     "fill": "w",
+     "color": "dark",
+     "size": 46,
+     "dt": 2.4
+    },
+    {
+     "type": "host",
+     "at": 18,
+     "src": "../mascot/poses/wave.png",
+     "x": 540,
+     "y": 1890,
+     "h": 600,
+     "pop": true
+    }
+   ]
+  }
+ ]
+}
