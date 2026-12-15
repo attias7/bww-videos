@@ -1,0 +1,99 @@
+{
+ "episode": 1,
+ "series": "BUILT LIVE · EP. 1",
+ "hook": "Plumbers will pay you every month for this.",
+ "voice": "../voices/str_ep01.mp3",
+ "atempo": 1.08,
+ "out": "../out/str_ep01_plumbers_pay_rent.mp4",
+ "lines": [
+  "Plumbers will pay you every month for this.",
+  "And it's not ads, a course, or an app.",
+  "So what are they paying for?",
+  "At two a.m., a pipe bursts in some small town.",
+  "The homeowner grabs their phone and types: emergency plumber.",
+  "They tap the first real local website they see.",
+  "You'd think that site belongs to the plumber.",
+  "It doesn't. Someone else built it.",
+  "The calls go to a real plumber, who pays rent for the site.",
+  "It's called rank and rent.",
+  "but here's the catch.",
+  "A site nobody finds is worth nothing.",
+  "Google has to rank it first, and that takes months.",
+  "So the real question is: can you build a site Google actually wants?",
+  "Most people think it's about more pages.",
+  "Google buried my thin city pages this year.",
+  "What ranks now is real local info. Costs. Permits. The actual town.",
+  "Next: I let a wheel pick a niche and a city, and build one live."
+ ],
+ "scenes": [
+  {"from": 0, "bg": "yellow", "elements": [
+    {"type": "text", "at": 0, "dt": -0.3, "y": 560, "segs": [["PLUMBERS WILL", "dark"]], "size": 100},
+    {"type": "text", "at": 0, "dt": 0.2, "y": 700, "segs": [["PAY YOU", "dark"]], "size": 120},
+    {"type": "text", "at": 0, "dt": 0.6, "y": 860, "segs": [["EVERY MONTH", "r"]], "size": 120},
+    {"type": "text", "at": 0, "dt": 1.0, "y": 1010, "segs": [["FOR THIS", "dark"]], "size": 100}
+  ]},
+  {"from": 1, "elements": [
+    {"type": "steps", "at": 1, "y": 560, "items": [{"text": "Ads", "at": 1}, {"text": "A course", "at": 1, "dt": 0.4}, {"text": "An app", "at": 1, "dt": 0.8}], "strike_at": 1, "strike_dt": 1.3}
+  ]},
+  {"from": 2, "elements": [
+    {"type": "text", "at": 2, "y": 720, "segs": [["SO WHAT ARE THEY", "w"]], "size": 90},
+    {"type": "text", "at": 2, "dt": 0.3, "y": 870, "segs": [["PAYING FOR?", "y"]], "size": 120}
+  ]},
+  {"from": 3, "elements": [
+    {"type": "bignum", "at": 3, "y": 700, "text": "2:00 AM", "size": 200, "color": "r"},
+    {"type": "text", "at": 3, "dt": 0.6, "y": 960, "segs": [["A PIPE BURSTS", "w"]], "size": 90},
+    {"type": "chip", "at": 3, "dt": 1.0, "y": 1130, "text": "some small town", "fill": "grey", "color": "dark", "size": 48}
+  ]},
+  {"from": 4, "elements": [
+    {"type": "google_phone", "at": 4, "y": 380, "query": "emergency plumber"}
+  ]},
+  {"from": 5, "elements": [
+    {"type": "results", "at": 5, "y": 330, "query": "emergency plumber smalltown", "mine": 0, "label": "local site",
+     "items": [["smalltown-plumbing.com", "Emergency Plumber Smalltown", "Open 24/7 · Call now"], ["directory.example", "Top 10 Plumbers Near You", "Directory listing"], ["leads.example", "Compare Plumbing Quotes", "Lead marketplace"]]}
+  ]},
+  {"from": 6, "elements": [
+    {"type": "text", "at": 6, "y": 560, "segs": [["YOU'D THINK IT'S", "w"]], "size": 86},
+    {"type": "text", "at": 6, "dt": 0.3, "y": 700, "segs": [["THE PLUMBER'S SITE", "w"]], "size": 86},
+    {"type": "text", "at": 7, "y": 900, "segs": [["IT'S NOT.", "r"]], "size": 140},
+    {"type": "text", "at": 7, "dt": 0.6, "y": 1080, "segs": [["SOMEONE ELSE ", "w"], ["BUILT IT", "y"]], "size": 80}
+  ]},
+  {"from": 8, "elements": [
+    {"type": "flow", "at": 8, "y": 500, "gap": 260, "nodes": [
+      {"label": "Homeowner calls", "color": "w", "at": 8},
+      {"label": "Real plumber answers", "color": "y", "at": 8, "dt": 0.7},
+      {"label": "Plumber pays rent", "color": "g", "at": 8, "dt": 1.5}
+    ]}
+  ]},
+  {"from": 9, "elements": [
+    {"type": "text", "at": 9, "y": 620, "segs": [["IT'S CALLED", "grey"]], "size": 70},
+    {"type": "text", "at": 9, "dt": 0.2, "y": 780, "segs": [["RANK & RENT", "y"]], "size": 130},
+    {"type": "chip", "at": 10, "y": 1020, "text": "but here's the catch", "fill": "r", "color": "w", "size": 56}
+  ]},
+  {"from": 11, "elements": [
+    {"type": "text", "at": 11, "y": 480, "segs": [["NOBODY FINDS IT =", "w"]], "size": 84},
+    {"type": "text", "at": 11, "dt": 0.4, "y": 620, "segs": [["WORTH NOTHING", "r"]], "size": 96},
+    {"type": "calendar", "at": 12, "y": 860, "labels": ["M1", "M2", "M3"]},
+    {"type": "text", "at": 12, "dt": 0.8, "y": 1400, "segs": [["RANKING TAKES ", "w"], ["MONTHS", "y"]], "size": 70}
+  ]},
+  {"from": 13, "elements": [
+    {"type": "text", "at": 13, "y": 680, "segs": [["CAN YOU BUILD A SITE", "w"]], "size": 80},
+    {"type": "text", "at": 13, "dt": 0.6, "y": 830, "segs": [["GOOGLE ", "y"], ["WANTS?", "y"]], "size": 120}
+  ]},
+  {"from": 14, "elements": [
+    {"type": "text", "at": 14, "y": 400, "segs": [["MOST PEOPLE: MORE PAGES", "grey"]], "size": 64},
+    {"type": "steps", "at": 14, "dt": 0.3, "y": 560, "items": [{"text": "plumber town A", "at": 14, "dt": 0.3}, {"text": "plumber town B", "at": 14, "dt": 0.7}, {"text": "... x 100 copies", "at": 14, "dt": 1.1}], "strike_at": 15, "strike_dt": 0.2},
+    {"type": "text", "at": 15, "dt": 0.5, "y": 1250, "segs": [["BURIED THIS YEAR", "r"]], "size": 84}
+  ]},
+  {"from": 16, "elements": [
+    {"type": "text", "at": 16, "y": 420, "segs": [["WHAT RANKS NOW", "g"]], "size": 96},
+    {"type": "checklist", "at": 16, "y": 600, "items": [{"text": "Real local costs", "ok": true, "at": 16, "dt": 0.8}, {"text": "Local permits", "ok": true, "at": 16, "dt": 1.4}, {"text": "The actual town", "ok": true, "at": 16, "dt": 2.0}]}
+  ]},
+  {"from": 17, "elements": [
+    {"type": "text", "at": 17, "y": 460, "segs": [["NEXT:", "grey"]], "size": 70},
+    {"type": "text", "at": 17, "dt": 0.2, "y": 590, "segs": [["A WHEEL PICKS", "w"]], "size": 96},
+    {"type": "text", "at": 17, "dt": 0.6, "y": 730, "segs": [["NICHE + CITY", "y"]], "size": 110},
+    {"type": "mappin", "at": 17, "dt": 1.0, "y": 1080},
+    {"type": "chip", "at": 17, "dt": 1.6, "y": 1420, "text": "built live", "fill": "g", "color": "dark", "size": 56}
+  ]}
+ ]
+}
