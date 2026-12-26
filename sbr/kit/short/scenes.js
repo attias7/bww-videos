@@ -1,0 +1,138 @@
+const SC={
+1(){head(0,'NEVER BUILT<br>A <y>WEBSITE?</y>',104);caps(at('watch'));
+ const b=browser(80,480,920,790,'yourtowntreeremoval.com');
+ const ghost=(x,y,w,h,ph,off)=>fx(el(x,y,w,h,'','','border:5px dashed #b9bfd2;border-radius:22px;background:#f3f4f9',b),t=>({o:off&&t>off?0:1,s:1+.02*Math.sin(t*7+ph)}));
+ const tH=at('headline'),tP=at('photo'),tS=at('services'),tF=at('quote'),tL=at('lead');
+ ghost(36,96,500,250,0,tH);ghost(560,96,324,250,1,tP);[0,1,2].forEach(i=>ghost(36+i*290,372,268,150,2+i,tS));ghost(36,548,848,210,5,tF);
+ const h=el(36,96,510,250,'','','font-size:62px;line-height:1.08;color:#14161f',b);h.T.push([tH-.05,'fade',.1]);SFX.push([tH,'type']);
+ fx(h,t=>{const s='Tree Removal in Your Town',n=Math.floor(cl((t-tH)/.9)*s.length);h.innerHTML=s.slice(0,n)+(t<tH+1.1?'<span style="color:#4a6cf7">|</span>':'')+(t>at('where')?'<div class=m style="font-size:30px;color:#667;margin-top:14px">What you do + where ✓</div>':'')});
+ show(el(560,96,324,250,tree,'','border-radius:22px;overflow:hidden',b),tP,'right');
+ [['🌳','Tree removal'],['🪵','Stump grinding'],['⛈️','Storm cleanup']].forEach((s,i)=>show(el(36+i*290,372,268,150,`<div><div style="font-size:56px;line-height:70px">${s[0]}</div><div style="font-size:30px">${s[1]}</div></div>`,'c','background:#EEF1FF;border-radius:22px;color:#14161f',b),tS-.12+i*.14));
+ const f=show(el(36,548,848,210,`<div style="display:flex;gap:18px;margin-bottom:18px"><div class="m" style="flex:1;background:#fff;border-radius:14px;padding:14px 20px;color:#889;font-size:30px">Name</div><div class="m" style="flex:1;background:#fff;border-radius:14px;padding:14px 20px;color:#889;font-size:30px">Phone</div></div><div class=yb style="font-size:42px;padding:14px;text-align:center">Get a free quote</div>`,'','background:#14161f;border-radius:22px;padding:26px',b),tF,'up');
+ fx(b,t=>{const k=cl((t-tL)/.2);b.style.boxShadow=`0 0 ${90*k}px ${14*k}px #3DDC84aa,0 30px 80px #0009`;return{y:Math.sin(t*2)*6,s:(1+.035*Math.sin(cl((t-tL)/.35)*Math.PI)),o:1}});
+ head(tL-.05,'THAT’S A<br><g>LEAD SITE</g>',104);
+ const nc=hide(show(el(120,700,840,170,'<s style="text-decoration-color:#FF5A4F;text-decoration-thickness:10px">&lt;div class="hero"&gt;</s>','c card','font-family:monospace;font-size:56px;background:#0c0d12f2'),at('no')),at('a-i')-.05);
+ const ai=hide(show(el(90,640,900,290,`<div style="text-align:left;width:100%"><div style="font-size:34px;color:#FFD23F">✨ AI</div><div class=m style="font-size:44px;line-height:1.25">“Write a homepage for a tree removal company in…”</div></div>`,'c card','padding:0 50px;background:#1a1d2bf5'),at('a-i')),at('getting')-.05);
+ const dim=show(el(0,440,1080,870,'','','background:#0c0d12d9'),at('getting'),'fade',.2,0);
+ const s=show(gsearch(110,520,860,'tree removal near me',null),at('getting'),'down');
+ head(at('getting')-.03,'RANKING IT?<br><r>MONTHS.</r>',104);
+ const mm=months(170,720,at('that')-.1);const pill=show(el(140,1010,800,120,'Slow. Not hard.','c yb','font-size:58px'),at('months'));
+ const ts=at('so');[dim,s,...mm,pill].forEach(z=>hide(z,ts));head(ts,'START <y>TONIGHT</y> 🌙',104);
+ // page resets to ghost for the loop
+ [...b.children].filter(c=>c.T&&!c.style.border.includes('dashed')).forEach((c,i)=>hide(c,at('tonight')+i*.09));
+ [...b.children].filter(c=>c.style.border.includes('dashed')).forEach(c=>{const F=c.F;c.F=t=>t>at('tonight')+.35?{o:1,s:1+.02*Math.sin(t*7)}:F(t)});
+
+ const cu=el(0,0,70,70,'<svg viewBox="0 0 24 24" width=70 height=70><path d="M4 2l16 11-7 1.4L17 22l-3.4 1.6-3.8-7.6L4 21z" fill="#14161f" stroke="#fff" stroke-width=1.6 /></svg>','','z-index:9');const kp=[[0,820,1150],[.5,250,700],[tH-.1,170,640],[tP-.1,790,740],[tS,300,930],[tF,500,1130],[tL,700,1190]];
+ fx(cu,t=>{let i=0;while(i<kp.length-2&&t>kp[i+1][0])i++;const a=kp[i],b=kp[i+1],k=cl((t-a[0])/(b[0]-a[0])),e=k*k*(3-2*k);return{x:lerp(a[1],b[1],e),y:lerp(a[2],b[2],e),o:t<at('no')?1:0}});
+},
+2(){head(0,'22 AND <y>STUCK</y><br>IN A JOB?',108);caps(at('you'));
+ // clock + week
+ const tT=at('town')-.35;
+ const ck=hide(el(265,480,550,550,'','','border-radius:50%;background:#fff;border:22px solid #343a55'),tT);
+ fx(ck,t=>{const a=t*420,b=t*60;ck.innerHTML=[...Array(12)].map((_,i)=>`<div style="position:absolute;left:243px;top:20px;width:18px;height:44px;background:#c5cad9;border-radius:9px;transform-origin:9px 233px;transform:rotate(${i*30}deg)"></div>`).join('')+`<div style="position:absolute;left:241px;top:60px;width:22px;height:193px;background:#14161f;border-radius:11px;transform-origin:11px 193px;transform:rotate(${a}deg)"></div><div style="position:absolute;left:239px;top:130px;width:26px;height:123px;background:#FF5A4F;border-radius:13px;transform-origin:13px 123px;transform:rotate(${270+b}deg)"></div>`;return{r:Math.sin(t*9)*1.5}});
+ ['MON','TUE','WED','THU','FRI'].forEach((d,i)=>{const e=hide(el(70+i*192,1100,172,130,d,'c card','font-size:48px'),tT);fx(e,t=>{const on=Math.floor(t*4.5)%5==i;e.style.background=on?'#FF5A4F':'#1a1d2b';return{s:on?1.08:1}})});
+ head(at('you',2)-.03,'YOU NEED<br>3 <y>SMALL</y> THINGS',100);
+ const row=(i,t,n,ic,tx,sub)=>show(el(90,480+i*262,900,232,`<div style="display:flex;align-items:center;gap:36px;width:100%"><div class="yb c" style="width:150px;height:150px;font-size:84px;flex:none">${ic}</div><div style="text-align:left"><div style="font-size:58px;line-height:1.1">${tx}</div><div class=m style="font-size:36px;color:#9aa0b8">${sub}</div></div></div>`,'c card','padding:0 40px'),t,'left');
+ const R=[row(0,tT,1,'📍','1 small town','not New York'),row(1,at('one',2),2,'🍂','1 boring service','like gutter cleaning'),row(2,at('one',3),3,'📄','1 simple page','made to be found')];
+ const tG=at('shows');R.forEach(r=>hide(r,tG));
+ const g=[show(gsearch(90,490,900,'gutter cleaning near me',tG,at('googles')),tG,'down')];
+ const res=(y,u,ti,mine,t)=>show(el(90,y,900,190,`<div style="text-align:left;width:100%"><div class=m style="font-size:30px;color:#2c7a43">${u}</div><div style="font-size:46px;color:#1a3fbf">${ti}</div></div>`,'c w',`padding:0 40px;${mine?'border:9px solid #FFD23F':'opacity:.8'}`),t,'up');
+ g.push(res(640,'yourtowngutters.com','Gutter Cleaning in Your Town',1,at('googles')-.1),show(el(690,600,280,76,'YOUR PAGE','c yb','font-size:38px'),at('googles')+.2),res(850,'bigdirectory.com','Gutter cleaners near you',0,at('googles')),res(1060,'forum.example.com','anyone know a gutter guy?',0,at('googles')+.1));
+ const tC=at('local')-.05;head(tG-.03,'SOMEBODY<br><y>GOOGLES IT</y>',108);head(tC-.02,'A CONTRACTOR<br><g>TAKES THE JOB</g>',98);head(at('never')-.1,'ZERO <r>COLD CALLS</r>',96);g.forEach(x=>hide(x,tC));
+ const F=[show(el(190,490,700,150,'🏠 “Can I get a quote?”','c w','font-size:48px'),tC,'down'),show(el(480,650,120,110,'↓','c','font-size:110px;color:#FFD23F'),tC+.2),show(el(190,775,700,150,'👷 Local contractor','c gb','font-size:54px'),at('contractor'),'pop')];
+ F.push(show(el(190,1000,700,220,'📞 Cold calls'+cross(700,220),'c card','font-size:62px'),at('never')));
+ const tM=at('it',2)-.05;F.forEach(x=>hide(x,tM));head(tM,'<y>MONTHS.</y><br>NOT DAYS.',112);
+ const mm=months(170,640,tM);mm.forEach(x=>hide(x,at('but')));
+ head(at('but')-.03,'BUT YOU’VE<br>GOT <y>EVENINGS</y>',104);
+ const wn=show(el(190,490,700,760,'','','background:#141a3a;border:20px solid #343a55;border-radius:36px;overflow:hidden'),at('but')-.03,'pop');
+ fx(wn,t=>{wn.innerHTML=`<div style="position:absolute;left:430px;top:60px;width:150px;height:150px;border-radius:50%;background:#FFE9A8;box-shadow:0 0 90px #FFE9A8"></div>`+[[80,90],[210,200],[330,80],[120,300],[560,300]].map(([x,y],i)=>`<div style="position:absolute;left:${x}px;top:${y}px;width:10px;height:10px;border-radius:5px;background:#fff;opacity:${.5+.5*Math.sin(t*5+i)}"></div>`).join('')+`<div style="position:absolute;left:0;bottom:0;width:100%;height:120px;background:#3a2b22"></div><div style="position:absolute;left:170px;bottom:120px;width:320px;height:220px;border-radius:18px;background:#fff;border:12px solid #c5cad9;box-shadow:0 0 120px #7fa2ff;padding:16px"><div style="height:44px;background:#14161f;border-radius:8px"></div><div style="height:26px;background:#d5d9e6;margin-top:14px;border-radius:8px;width:${40+30*Math.abs(Math.sin(t*3))}%"></div><div style="height:46px;background:#FFD23F;margin-top:14px;border-radius:8px;width:50%"></div></div><div style="position:absolute;left:130px;bottom:98px;width:400px;height:26px;border-radius:12px;background:#9aa0b8"></div>`});
+},
+3(){head(0,'SIDE HUSTLES<br>RANKED BY <y>TALKING</y>',92);caps(at('closing'));
+ const L=[['☎️','Sales closer',1,'ALL DAY','#FF5A4F','all'],['💼','Agency',.78,'EVERY WEEK','#FF7B4F','every'],['💻','Freelancing',.6,'EVERY CLIENT','#FFA03F','every2'],['📦','Dropshipping',.2,'BARELY + ADS 💸','#FFD23F','barely'],['📍','Rank & rent',.1,'A FEW MESSAGES','#3DDC84','few']];
+ const names=['closing','running','freelancing','dropshipping','rank'],vals=[at('all'),at('every'),at('every',2),at('barely'),at('few')];
+ L.forEach((l,i)=>{const n=names[i]=='rank'?at('rank'):at(names[i]);const r=el(60,470+i*166,960,148,'','card','padding:16px 26px');
+  fx(r,t=>{const act=t>=n-.05&&t<(i<4?(names[i+1]=='rank'?at('rank'):at(names[i+1]))-.05:at('which'));const k=eo((t-vals[i])/.45);const wob=t<n?(.35+.3*Math.sin(t*6+i*1.4)):0;const w=t<vals[i]?wob*.5:l[2]*k;
+   r.style.borderColor=act?'#FFD23F':'#343a55';r.innerHTML=`<div style="display:flex;justify-content:space-between;font-size:46px;line-height:58px"><span>${l[0]} ${l[1]}</span><span style="color:${l[4]};font-size:36px">${t>=vals[i]?l[3]:'?'}</span></div><div style="height:34px;margin-top:10px;border-radius:17px;background:#0c0d12;overflow:hidden"><div style="height:100%;width:${Math.max(3,w*100)}%;border-radius:17px;background:${t<vals[i]?'#4a5070':l[4]}"></div></div>`;
+   return{s:act?1.04:1,o:t>n||t<at('closing')?1:.75}});SFX.push([vals[i],'pop'])});
+ const ct=at('catch');head(ct-.25,'THE CATCH? <y>SLOW</y><br>TO START.',96);
+ const cv=hide(show(el(90,700,900,340,'<div><div style="font-size:120px;line-height:140px">🐢</div><div style="font-size:54px">Google takes months</div></div>','c card','background:#1a1d2bf7;border-color:#FFD23F'),ct),at('which')-.05);
+ head(at('which')-.03,'WHICH ONE<br>ARE <y>YOU?</y>',112);
+},
+4(){head(0,'3 MISTAKES THAT<br><r>KILL</r> A LEAD SITE',94);caps(at('picking'));
+ const t1=at('one'),t2=at('two'),t3=at('three',2),tq=at('my');
+ [0,1,2].forEach(i=>{const e=hide(el(60+i*330,560,300,520,'','c card','font-size:230px;color:#FF5A4F'),t1);e.innerHTML=i+1;fx(e,t=>({y:18*Math.sin(t*6+i*1.2),r:3*Math.sin(t*8+i*2),s:1+.05*Math.max(0,Math.sin(t*5-i*1.4))}))});
+ const num=(t,n,h)=>head(t-.04,`<r>#${n}</r> ${h}`,96);
+ num(t1,1,'BIG CITY');
+ const sky=hide(show(el(60,480,960,340,`<svg viewBox="0 0 960 340" width=960 height=340>${[[0,140],[90,220],[190,170],[280,300],[390,240],[480,330],[590,200],[680,280],[790,180],[870,240]].map(([x,h],i)=>`<rect x=${x} y=${340-h} width=84 height=${h} fill="${i%2?'#39405f':'#2a3050'}"/>`+[...Array(Math.floor(h/46))].map((_,k)=>`<rect x=${x+16} y=${340-h+18+k*42} width=18 height=20 fill="#FFD23F"/><rect x=${x+48} y=${340-h+18+k*42} width=18 height=20 fill="${(k+i)%3?'#FFD23F':'#555c80'}"/>`).join('')).join('')}</svg>`),t1,'up'),t2);
+ ['Joe’s Roofing','Roofers R Us','City Roof Pros','Top 10 Roofers','A+ Roofing','Best Roofs Inc','Metro Roofing','Roof Kings'].forEach((n,i)=>hide(show(el(60+(i%2)*490,840+Math.floor(i/2)*108,470,94,n,'c w','font-size:38px;border-radius:20px'),at('fighting')-.25+i*.09),t2));
+ num(t2,2,'10 SERVICES');
+ const b=browser(90,480,900,780,'wedoeverything.com');show(b,t2,'pop');hide(b,t3);
+ ['Roofing','Plumbing','Painting','Tree removal','HVAC','Pools','Moving','Fencing','Pest control','Windows'].forEach((n,i)=>{const e=show(el(36+(i%2)*420,96+Math.floor(i/2)*132,408,112,n,'c','background:#EEF1FF;border-radius:20px;font-size:42px;color:#14161f',b),at('ten')-.1+i*.06,'pop',.2,i%3==0);const pk=at('pick');fx(e,t=>{if(t<pk)return{r:Math.sin(t*9+i)*1.6};if(n=='Tree removal'){const k=eo((t-pk)/.35);e.style.background='#3DDC84';e.style.zIndex=3;return{x:-210*k,y:130*k,s:1+.9*k}}return{o:1-cl((t-pk)/.2)}})});
+ num(t3,3,'QUITTING');
+ const M=months(170,520,t3+.1);const x=show(el(170,520,220,220,cross(220,220),''),at('month'),'slam');const qb=show(el(300,820,480,140,'“It doesn’t work.”','c rb','font-size:46px'),at('month'));
+ hide(x,tq);hide(qb,tq);hide(M[0],99);
+ head(tq-.04,'MY FIRST LEAD:<br><y>1–3 MONTHS</y>',98);
+ const bar=show(el(150,800,780,60,'','card','overflow:hidden;border-radius:30px'),tq);fx(bar,t=>{bar.innerHTML=`<div style="height:100%;width:${100*eo((t-at('took'))/1.1)}%;background:#3DDC84;border-radius:30px"></div>`});
+ const ld=show(el(190,910,700,170,'🔔 New quote request','c gb','font-size:54px'),at('three',3));
+ const tw=at('which');[...M,bar,ld].forEach(z=>hide(z,tw));head(tw-.03,'WHICH ONE<br>WOULD’VE <y>GOT YOU?</y>',92);
+ ['Big city','10 services','Quitting early'].forEach((n,i)=>show(el(110,500+i*250,860,215,`<r style="font-size:110px;margin-right:36px">${i+1}</r> ${n}`,'c card','font-size:68px'),tw+i*.1,'left'));
+},
+5(){head(0,'GOOD TOWN OR<br><r>BAD TOWN?</r>',104);caps(at("you've"));
+ const tR=at('good',2);
+ const q=gsearch(80,470,920,'tree removal in smalltown',null);
+ const D=[['bigdirectory.com','Top 10 tree services near you','DIRECTORY','directory'],['facebook.com','Mike’s Tree Work · 41 likes','FACEBOOK PAGE','facebook'],['mikes-trees.example','WELCOME TO OUR HOMEPAGE!!! ©2014','OLD SITE','site']];
+ const cs0=at('three');const tN=at('nobody');const rows=D.map((d,i)=>{const e=el(80,610+i*215,920,190,`<div style="text-align:left;width:100%"><div class=m style="font-size:30px;color:#2c7a43">${d[0]}</div><div style="font-size:42px;color:#1a3fbf;white-space:nowrap">${d[1]}</div></div>`,'c w','padding:0 36px');const tk=at(d[3]);fx(e,t=>{const act=t>=tk-.05&&t<(i<2?at(D[i+1][3]):tN)-.05;e.style.outline=act?'10px solid #FFD23F':'none';const k=eo((t-at('nobody'))/.35);return{y:k*215+(t<cs0?7*Math.sin(t*7-i*1.1):0),s:act?1.04:1,o:i==2&&k>0?1-k:(t>tR+.6&&t<tN&&!act)?.55:(k>0?.6:1)}});
+  hide(show(el(560,585+i*215,420,76,d[2],'c rb','font-size:40px'),tk+.05,'pop'),at('nobody')-.1);return e});
+ // countdown ring
+ const c0=at('one')+.45,ring=el(390,1010,300,300,'','c','border-radius:50%;background:#0c0d12ee;font-size:190px;color:#FFD23F');const cs=at('three');show(ring,cs,'pop');hide(ring,tR-.1);
+ fx(ring,t=>{const k=cl((t-cs)/(tR-.15-cs)),n=3-Math.min(2,Math.floor(k*3));ring.innerHTML=`<svg style="position:absolute" width=300 height=300 viewBox="0 0 100 100"><circle cx=50 cy=50 r=45 fill=none stroke="#343a55" stroke-width=8 /><circle cx=50 cy=50 r=45 fill=none stroke="#FFD23F" stroke-width=8 stroke-dasharray="283" stroke-dashoffset=${283*k} transform="rotate(-90 50 50)"/></svg><span>${n}</span>`});
+ for(let i=0;i<3;i++)SFX.push([cs+(tR-.15-cs)*i/3,'tick']);
+ const stp=hide(show(el(140,760,800,240,'GOOD TOWN ✓','c gb','font-size:104px;transform-origin:center;box-shadow:0 30px 90px #000'),tR,'slam',.22),at('directory')-.12);stp.F=t=>({r:-6});SFX.push([tR,'ding']);
+ head(tR-.03,'WHY? LOOK AT<br><y>PAGE ONE</y>',104);head(at('nobody')-.03,'THAT’S YOUR<br><g>GAP</g>',116);
+ const mine=show(el(80,610,920,190,`<div style="width:100%;text-align:left"><div class=m style="font-size:30px;color:#2c7a43">yoursite.com</div><div style="font-size:48px;color:#1a3fbf">Tree Removal in Smalltown</div></div>`,'c w','padding:0 36px;border:10px dashed #3DDC84'),at('page',3)-.1,'left');
+ show(el(640,575,330,80,'YOUR PAGE','c gb','font-size:44px'),at('exact'));
+ head(at('so')-.03,'WHAT TOWN WOULD<br><y>YOU</y> CHECK?',94);
+},
+6(){head(0,'10,000 VIEWS OR<br><y>1 SEARCH?</y>',100);caps(at('which'));
+ const tS=at('so');
+ const ph=(x)=>el(x,480,455,790,'','card','border-width:10px;border-radius:52px;overflow:hidden;background:#11131d');
+ const a=hide(ph(60),tS),b=hide(ph(565),tS);
+ const em=['🐶','🍕','💃','🏀','🎮','🐱','🚗','😂'];
+ fx(a,t=>{const o=(t*620)%(8*300);a.innerHTML=[...Array(6)].map((_,i)=>{const k=(Math.floor(o/300)+i)%8;return `<div class=c style="position:absolute;left:18px;top:${i*300-o%300}px;width:400px;height:284px;border-radius:26px;background:hsl(${k*47},45%,34%);font-size:130px">${em[k]}</div>`}).join('')+`<div class="rb c" style="position:absolute;left:40px;bottom:30px;width:354px;height:92px;font-size:46px">👁 ${Math.floor(10000*eo(.35+t/1.1)).toLocaleString()}</div>`;const g=t>at('ten',2);a.style.filter=g?`grayscale(${cl((t-at('ten',2))*3)})`:'';const l=t>at('this');return{s:t>at('ten',2)&&!l?1.04:1,o:l?.35:1}});
+ fx(b,t=>{const l=t>at('this');const dr=(t*1.6)%1;const Q='roof leaking who to call';const n=Math.floor(cl((t+.25)/1.5)*Q.length);
+  b.innerHTML=`<div style="position:absolute;left:18px;right:18px;top:30px;min-height:96px;border-radius:40px;background:#fff;color:#14161f;font-size:36px;font-weight:500;padding:20px 26px;line-height:1.2">🔎 ${Q.slice(0,n)}<span style="color:#4a6cf7">|</span></div><div style="position:absolute;left:0;top:240px;width:100%;height:46px;background:#4b5273"></div><div style="position:absolute;left:130px;top:286px;width:170px;height:30px;border-radius:0 0 80px 80px;background:#3b6fd6"></div><div style="position:absolute;left:204px;top:${310+dr*250}px;width:24px;height:38px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:#5aa2ff;opacity:${1-dr*.3}"></div><div style="position:absolute;left:204px;top:${310+((dr+.5)%1)*250}px;width:24px;height:38px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:#5aa2ff"></div><div style="position:absolute;left:110px;top:560px;width:210px;height:150px;background:#c5cad9;clip-path:polygon(0 0,100% 0,86% 100%,14% 100%)"></div><div style="position:absolute;left:110px;top:560px;width:210px;height:26px;background:#5aa2ff;border-radius:50%"></div>`;b.style.borderColor=l?'#FFD23F':'#343a55';return{s:l?1.05:1}});
+ head(at('ten',2)-.03,'JUST<br><q>SCROLLING</q>',112);head(at('this')-.03,'NEEDS A ROOFER<br><y>TODAY</y>',104);
+ head(tS-.03,'I DON’T CHASE<br><r>FOLLOWERS</r>',104);
+ const f=show(el(190,560,700,420,'<div><div class=m style="font-size:50px;color:#9aa0b8">followers</div><div style="font-size:170px;line-height:200px">+1,204</div></div>'+'','c card',''),tS,'pop');const x=show(el(190,560,700,420,cross(700,420)),at('chase'),'slam');
+ const tB=at('i',2)-.04;[f,x].forEach(z=>hide(z,tB));head(tB,'I BUILD <y>SMALL SITES</y>',84);
+ const P=[show(gsearch(90,470,900,'roof repair near me',tB,at('people',2)),tB,'down')];
+ P.push(show(el(90,610,900,200,`<div style="width:100%;text-align:left"><div class=m style="font-size:30px;color:#2c7a43">smalltownroofing.example</div><div style="font-size:48px;color:#1a3fbf">Roof Repair in Smalltown</div></div>`,'c w','padding:0 40px;border:9px solid #FFD23F'),at('small'),'up'),show(el(480,820,120,110,'↓','c','font-size:110px;color:#FFD23F'),at('people',2)),show(el(190,945,700,150,'🏠 Homeowner','c w','font-size:56px'),at('people',2)),show(el(190,1120,700,150,'“Can someone come out?”','c gb','font-size:48px'),at('already')));
+ const tE=at('in');P.forEach(z=>hide(z,tE));head(tE-.03,'IN <y>2027</y>',120);
+ show(el(90,500,900,340,'GET<br>FOUND','c gb','font-size:140px;line-height:1.05'),at('get'),'slam',.2);const nf=show(el(90,890,900,300,'not followed','c card','font-size:104px;color:#8b90a5'),at('not'),'up');
+ const sk=el(130,1035,820,14,'','','background:#FF5A4F;border-radius:7px;transform-origin:left');sk.T.push([at('followed'),'fade',.05]);
+},
+7(){head(0,'HATE CALLING<br><y>BUSINESS OWNERS?</y>',92);caps(at('send'));
+ const tH=at('hi');
+ const pc=hide(el(240,490,600,720,'','c','background:#1a1d2b;border:14px solid #343a55;border-radius:70px'),at('send')-.03);
+ pc.innerHTML=`<div><div class=m style="font-size:38px;color:#9aa0b8">calling…</div><div style="font-size:56px;margin:14px 0 40px">Business Owner</div><div style="font-size:190px;line-height:200px">📞</div><div class="rb c" style="width:150px;height:150px;border-radius:50%;font-size:70px;margin:50px auto 0">✕</div></div>`;fx(pc,t=>({r:Math.sin(t*38)*2.2*(Math.sin(t*5)>-.3?1:0),s:1+.015*Math.sin(t*20)}));
+ const px=hide(show(el(240,490,600,720,cross(600,720)),at('owners')+.12,'slam'),at('send')-.03);
+ head(at('send')-.03,'SEND <y>THIS</y> INSTEAD 👇',88);
+ const box=show(el(60,470,960,800,'','card','border-radius:50px;background:#11131d'),at('send')-.03,'up');
+ el(0,28,954,90,'<div><div style="font-size:42px">Local Tree Service</div></div>','c','border-bottom:3px solid #343a55',box);
+ const segs=['Hi. ','I run a small tree removal website for your town. ','When somebody asks for a quote, can I send it to you? ','You only pay if you get the job.'];
+ const words=W.filter(w=>w.s>=tH-.01&&w.s<at("that's"));
+ const bb=el(50,160,850,560,'','','background:#2f6bff;border-radius:44px 44px 10px 44px;padding:38px 42px;font-size:56px;line-height:1.24;font-weight:500;height:auto;transform-origin:right top',box);show(bb,tH,'pop');
+ fx(bb,t=>{bb.innerHTML=words.map((w,i)=>{const on=t>=w.s-.04;const key=i>=words.length-8;return `<span style="opacity:${on?1:.16};${key&&on?'color:#FFE27a;font-weight:800':''}">${w.t}</span>`}).join(' ')});
+ words.forEach((w,i)=>i%3==0&&SFX.push([w.s,'type1']));
+ CAPS.forEach(c=>{});CAPS=CAPS.filter(c=>c.s<tH-.1||c.s>=at("that's")-.1);CAPS.forEach((c,i)=>{if(c.s<tH-.1)c.e=Math.min(c.e,tH-.05)});
+ const ft=el(60,1330,960,110,'','c','font-size:64px;color:#9aa0b8');ft.innerHTML='word for word ☝️';show(ft,tH+.3,'fade',.2,0);hide(ft,at("that's")-.1);
+ const tN=at('no');const tw=at('some');
+ const n1=hide(show(el(90,1120,430,140,'✕ No pitch','c rb','font-size:58px'),tN),tw),n2=hide(show(el(560,1120,430,140,'✕ No call','c rb','font-size:58px'),at('no',2)),tw);
+ hide(box,tw-.05);head(tw-.03,'SOME WON’T<br><q>REPLY</q>',108);
+ const S=[...Array(8)].map((_,i)=>{const e=show(el(90+(i%2)*460,490+Math.floor(i/2)*195,440,170,'','c card','font-size:44px'),tw-.05+i*.05,'pop',.2,i%3==0);const one=i==5;fx(e,t=>{const on=one&&t>=at('you',4)-.05;e.innerHTML=on?'✓ just one':'<span class=m style="color:#8b90a5">Sent · no reply</span>';e.style.background=on?'#FFD23F':'#1a1d2b';e.style.color=on?'#14161f':'#fff';e.style.zIndex=on?3:1;return{s:on?lerp(1,1.14,bk((t-at('you',4))/.25)):1,o:!one&&t>at('you',4)?.4:1}});return e});
+ head(at('you',4)-.05,'YOU ONLY<br>NEED <y>ONE</y>',116);
+ const tE=at('screenshot')-.05;S.forEach(z=>hide(z,tE,.1));head(tE,'📸 <y>SCREENSHOT</y> IT',92);
+ show(el(60,470,960,740,'<div>Hi. I run a small tree removal website for your town.<br><br>When somebody asks for a quote, can I send it to you?<br><br><b style="color:#FFE27a">You only pay if you get the job.</b></div>','c','background:#2f6bff;border-radius:50px;font-size:60px;line-height:1.22;font-weight:500;padding:30px 50px'),tE,'pop',.2);
+ const fl=el(0,0,1080,1920,'','','background:#fff;z-index:20');fx(fl,t=>({o:t<tE?0:Math.max(0,.85*(1-(t-tE)/.22))}));SFX.push([tE,'snap']);
+}};
+function start(n,w,d){W=w;DUR=d;SC[n]();SFX.sort((a,b)=>a[0]-b[0]);render(0);return SFX}
