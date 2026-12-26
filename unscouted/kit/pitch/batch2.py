@@ -24,7 +24,7 @@ def tracks(players, start, moves, t0, key_from=0):
 
 
 def decision(name, tagtxt, question, answer, view, players, ball, main, opts, correct, wrongs, caps, win, end,
-             timerpos=(W / 2, PY0 + PH - 120), opening="whoosh"):
+             timerpos=(W / 2, PY0 + PH - 120), opening="whoosh", stampy=PY0 + PH - 100):
     """players {k:(color,label,start,freeze)}; ball (start,freeze); main {k:[(dt,x,y)],'ball':[..]};
     opts {L:(from,to)}; wrongs [(L, moves, caption, stamp|None, dt_sfx)]; caps [intro, options, why1, why2]; win (dt,text,color,sfx)"""
     FZ, T0, RV, W1 = 2.0, 3.0, 6.0, 9.3
@@ -85,8 +85,8 @@ def decision(name, tagtxt, question, answer, view, players, ball, main, opts, co
             s = W1 + i * step
             mark(cr, view, *opts[w[0]][1], False, t, s + 0.35 + w[4], s + step)
             if w[3]:
-                stamp(cr, t, s + 0.45 + w[4], s + step, w[3], RED, cy=PY0 + PH - 100, size=84)
-        stamp(cr, t, RV + win[0], W1 - 0.05, win[1], LIME, cy=PY0 + PH - 100, size=92)
+                stamp(cr, t, s + 0.45 + w[4], s + step, w[3], RED, cy=stampy, size=84)
+        stamp(cr, t, RV + win[0], W1 - 0.05, win[1], LIME, cy=stampy, size=92)
         timer(cr, t, T0, cx=timerpos[0], cy=timerpos[1], k=0.8)
         note(cr, "Animated illustration")
         caption(cr, t, -0.5, FZ, caps[0])
@@ -106,7 +106,7 @@ def decision(name, tagtxt, question, answer, view, players, ball, main, opts, co
     return name, dur, f, ev, [(FZ, RV)]
 
 
-def twohalf(name, tagtxt, titles, view, first, second, caps, banners, stamps, sfxs, end, cones=None, B=6.2, E=12.2):
+def twohalf(name, tagtxt, titles, view, first, second, caps, banners, stamps, sfxs, end, cones=None, B=6.2, E=12.2, stampy=PY0 + PH - 100):
     """first/second = (players {k:(color,label,start)}, moves {k:[(dt,x,y)],...}, ball_start)"""
     dur = E + 2.4
     pitch = draw_pitch(view)
@@ -124,9 +124,9 @@ def twohalf(name, tagtxt, titles, view, first, second, caps, banners, stamps, sf
         draw_ball(cr, view, [(t0, *half[2])] + [(t0 + d, x, y) for d, x, y in half[1]["ball"]], t)
         banner(cr, banners[0 if t < B else 1], RED if t < B else LIME)
         d, s = stamps[0]
-        stamp(cr, t, d, B - 0.05, s, RED, cy=PY0 + PH - 100, size=92)
+        stamp(cr, t, d, B - 0.05, s, RED, cy=stampy, size=92)
         d, s = stamps[1]
-        stamp(cr, t, B + d, E, s, LIME, cy=PY0 + PH - 100, size=92)
+        stamp(cr, t, B + d, E, s, LIME, cy=stampy, size=92)
         note(cr, "Animated illustration")
         for a, b, c in caps:
             caption(cr, t, a, b, c)
